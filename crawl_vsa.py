@@ -4,10 +4,13 @@ Crawl Vietnamese Auditing Standards (VSA/VSQC/VSRE/VSAE/VSRS/Ethics) and Glossar
 from https://thuvien.kreston.vn/kiem-toan/chuan-muc-kiem-toan/
 and convert them into clean Markdown files ready for NotebookLM import.
 
-Outputs:
-  - individual/*.md   (47 standards + glossary = 48 files; fits NotebookLM's 50-source limit)
-  - grouped/*.md      (10 category-grouped files; ideal for NotebookLM free tier)
-  - 00_MUC_LUC_TONG_HOP.md (master index with metadata & word counts)
+Features:
+  - Auto-discovers standard URLs from the index page (picks up new standards automatically).
+  - Idempotent: only writes files whose content actually changed.
+  - Outputs:
+      * individual/*.md   (47+ standards + glossary)
+      * grouped/*.md      (10 category-grouped files; ideal for NotebookLM free tier)
+      * 00_MUC_LUC_TONG_HOP.md (master index with metadata & word counts)
 """
 
 import concurrent.futures
@@ -16,7 +19,6 @@ import os
 import re
 import time
 import urllib.request
-import zipfile
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -28,76 +30,33 @@ INDIV_DIR = OUT_DIR / "individual"
 GROUP_DIR = OUT_DIR / "grouped"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; NotebookLM-StudyCrawler/1.0)"
+    "User-Agent": "Mozilla/5.0 (compatible; NotebookLM-StudyCrawler/1.1)"
 }
 
-# Category definitions matching thuvien.kreston.vn grouping
-CATEGORIES = [
-    ("01_VSQC1_Kiem_soat_chat_luong", "Kiểm soát chất lượng (VSQC 1)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsqc-1/",
-    ]),
-    ("02_VSA_200-299_Nguyen_tac_chung_va_trach_nhiem", "Nguyên tắc chung và trách nhiệm (VSA 200–299)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-200/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-210/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-220/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-230/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-240/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-250/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-260/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-265/",
-    ]),
-    ("03_VSA_300-499_Danh_gia_va_xu_ly_rui_ro", "Đánh giá rủi ro và xử lý rủi ro (VSA 300–499)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-300/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-315/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-320/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-330/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-402/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-450/",
-    ]),
-    ("04_VSA_500-599_Bang_chung_kiem_toan", "Bằng chứng kiểm toán (VSA 500–599)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-500/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-501/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-505/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-510/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-520/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-530/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-540/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-550/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-560/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-570/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-580/",
-    ]),
-    ("05_VSA_600-699_Su_dung_cong_viec_nguoi_khac", "Sử dụng công việc của người khác (VSA 600–699)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-600/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-610/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-620/",
-    ]),
-    ("06_VSA_700-799_Ket_luan_va_bao_cao_kiem_toan", "Kết luận và báo cáo kiểm toán (VSA 700–799)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-700/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-705/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-706/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-710/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-720/",
-    ]),
-    ("07_VSA_800-899_Linh_vuc_chuyen_biet", "Lĩnh vực chuyên biệt (VSA 800–899)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-800/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-805/",
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-810/",
-    ]),
-    ("08_VSA_1000_Kiem_toan_quyet_toan_du_an", "Kiểm toán báo cáo quyết toán dự án (VSA 1000)", [
-        "/kiem-toan/chuan-muc-kiem-toan/vsa-1000/",
-    ]),
-    ("09_Chuan_muc_khac_va_Dao_duc_nghe_nghiep", "Chuẩn mực khác & Đạo đức nghề nghiệp", [
-        "/kiem-toan/chuan-muc-khac/khuon-kho-viet-nam-ve-hop-dong-dich-vu-dam-bao/",
-        "/kiem-toan/chuan-muc-khac/vsre-2400/",
-        "/kiem-toan/chuan-muc-khac/vsre-2410/",
-        "/kiem-toan/chuan-muc-khac/vsae-3000/",
-        "/kiem-toan/chuan-muc-khac/vsae-3400/",
-        "/kiem-toan/chuan-muc-khac/vsae-3420/",
-        "/kiem-toan/chuan-muc-khac/vsrs-4400/",
-        "/kiem-toan/chuan-muc-khac/vsrs-4410/",
-        "/kiem-toan/chuan-muc-khac/chuan-muc-dao-duc-nghe-nghiep-ke-toan-kiem-toan/",
-    ]),
+# Ordered group definitions; paths are auto-classified into these buckets.
+GROUP_DEFS = [
+    ("01_VSQC1_Kiem_soat_chat_luong", "Kiểm soát chất lượng (VSQC 1)"),
+    ("02_VSA_200-299_Nguyen_tac_chung_va_trach_nhiem", "Nguyên tắc chung và trách nhiệm (VSA 200–299)"),
+    ("03_VSA_300-499_Danh_gia_va_xu_ly_rui_ro", "Đánh giá rủi ro và xử lý rủi ro (VSA 300–499)"),
+    ("04_VSA_500-599_Bang_chung_kiem_toan", "Bằng chứng kiểm toán (VSA 500–599)"),
+    ("05_VSA_600-699_Su_dung_cong_viec_nguoi_khac", "Sử dụng công việc của người khác (VSA 600–699)"),
+    ("06_VSA_700-799_Ket_luan_va_bao_cao_kiem_toan", "Kết luận và báo cáo kiểm toán (VSA 700–799)"),
+    ("07_VSA_800-899_Linh_vuc_chuyen_biet", "Lĩnh vực chuyên biệt (VSA 800–899)"),
+    ("08_VSA_1000_Kiem_toan_quyet_toan_du_an", "Kiểm toán báo cáo quyết toán dự án (VSA 1000)"),
+    ("09_Chuan_muc_khac_va_Dao_duc_nghe_nghiep", "Chuẩn mực khác & Đạo đức nghề nghiệp"),
+]
+
+# Preferred ordering inside group 09 so it stays stable across runs.
+OTHER_ORDER = [
+    "/kiem-toan/chuan-muc-khac/khuon-kho-viet-nam-ve-hop-dong-dich-vu-dam-bao/",
+    "/kiem-toan/chuan-muc-khac/vsre-2400/",
+    "/kiem-toan/chuan-muc-khac/vsre-2410/",
+    "/kiem-toan/chuan-muc-khac/vsae-3000/",
+    "/kiem-toan/chuan-muc-khac/vsae-3400/",
+    "/kiem-toan/chuan-muc-khac/vsae-3420/",
+    "/kiem-toan/chuan-muc-khac/vsrs-4400/",
+    "/kiem-toan/chuan-muc-khac/vsrs-4410/",
+    "/kiem-toan/chuan-muc-khac/chuan-muc-dao-duc-nghe-nghiep-ke-toan-kiem-toan/",
 ]
 
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
@@ -117,6 +76,52 @@ def fetch(url: str, retries: int = 3) -> str:
     raise RuntimeError(f"Failed to fetch {url}: {last_err}")
 
 
+def discover_standard_paths() -> list[str]:
+    """Discover all standard URLs from the index page dynamically."""
+    index_html = fetch(INDEX_URL)
+    raw_links = sorted(set(re.findall(r'href="(/kiem-toan/(?:chuan-muc-kiem-toan|chuan-muc-khac)/[^"/]+/)"', index_html)))
+    if not raw_links:
+        raise RuntimeError(f"Không tìm thấy link chuẩn mực nào tại {INDEX_URL}")
+    return raw_links
+
+
+def classify_path(path: str) -> str:
+    """Map a standard URL path to its category group slug."""
+    slug = path.rstrip("/").split("/")[-1]
+    if path.startswith("/kiem-toan/chuan-muc-khac/"):
+        return "09_Chuan_muc_khac_va_Dao_duc_nghe_nghiep"
+    if slug.startswith("vsqc-"):
+        return "01_VSQC1_Kiem_soat_chat_luong"
+    m = re.match(r"^vsa-(\d+)$", slug)
+    if m:
+        num = int(m.group(1))
+        if 200 <= num <= 299:
+            return "02_VSA_200-299_Nguyen_tac_chung_va_trach_nhiem"
+        if 300 <= num <= 499:
+            return "03_VSA_300-499_Danh_gia_va_xu_ly_rui_ro"
+        if 500 <= num <= 599:
+            return "04_VSA_500-599_Bang_chung_kiem_toan"
+        if 600 <= num <= 699:
+            return "05_VSA_600-699_Su_dung_cong_viec_nguoi_khac"
+        if 700 <= num <= 799:
+            return "06_VSA_700-799_Ket_luan_va_bao_cao_kiem_toan"
+        if 800 <= num <= 899:
+            return "07_VSA_800-899_Linh_vuc_chuyen_biet"
+        if num >= 1000:
+            return "08_VSA_1000_Kiem_toan_quyet_toan_du_an"
+    return "09_Chuan_muc_khac_va_Dao_duc_nghe_nghiep"
+
+
+def sort_key_for_path(path: str) -> tuple:
+    if path in OTHER_ORDER:
+        return (0, OTHER_ORDER.index(path), path)
+    slug = path.rstrip("/").split("/")[-1]
+    m = re.match(r"^(vsqc|vsa|vsre|vsae|vsrs)-(\d+)$", slug)
+    if m:
+        return (1, int(m.group(2)), slug)
+    return (2, 0, slug)
+
+
 def slug_to_filename(path: str) -> str:
     slug = path.rstrip("/").split("/")[-1]
     special = {
@@ -126,7 +131,7 @@ def slug_to_filename(path: str) -> str:
     }
     if slug in special:
         return special[slug] + ".md"
-    m = re.match(r"^(vsa|vsre|vsae|vsrs)-(\d+)$", slug)
+    m = re.match(r"^(vsqc|vsa|vsre|vsae|vsrs)-(\d+)$", slug)
     if m:
         return f"{m.group(1).upper()}_{m.group(2)}.md"
     return slug.replace("-", "_") + ".md"
@@ -179,8 +184,8 @@ class HTMLToMarkdown(HTMLParser):
         self.skip_ui = skip_ui
         self.skip_std_header = skip_std_header
         self.out = []
-        self.skip_stack = []  # tag names being skipped
-        self.list_stack = []  # ('ul' | 'ol', counter)
+        self.skip_stack = []
+        self.list_stack = []
         self.in_pre = False
         self.in_table = False
         self.table_rows = []
@@ -188,7 +193,7 @@ class HTMLToMarkdown(HTMLParser):
         self.current_cell = None
         self.current_cell_is_header = False
         self.blockquote_depth = 0
-        self.inline_prefix = []  # stack for bold/italic markers
+        self.inline_prefix = []
         self.heading_level = 0
         self.in_dt = False
         self.in_dd = False
@@ -330,7 +335,6 @@ class HTMLToMarkdown(HTMLParser):
             if tag == self.skip_stack[-1]:
                 self.skip_stack.pop()
             elif tag in self.skip_stack:
-                # defensive unwind
                 while self.skip_stack and self.skip_stack[-1] != tag:
                     self.skip_stack.pop()
                 if self.skip_stack:
@@ -407,13 +411,15 @@ class HTMLToMarkdown(HTMLParser):
         if self.in_pre:
             self._emit(data)
             return
-        # Collapse internal whitespace while keeping single boundary spaces
         text = re.sub(r"\s+", " ", data)
         if not text:
             return
-        # Avoid leading spaces at the very beginning of a line
         if text.startswith(" "):
-            tail = "".join(self.current_cell[-1:]) if self.current_cell is not None else ("".join(self.out[-1:]) if self.out else "\n")
+            tail = (
+                "".join(self.current_cell[-1:])
+                if self.current_cell is not None
+                else ("".join(self.out[-1:]) if self.out else "\n")
+            )
             if not tail or tail.endswith(("\n", " ", "> ", "- ", "* ")):
                 text = text.lstrip(" ")
         if text:
@@ -421,22 +427,35 @@ class HTMLToMarkdown(HTMLParser):
 
     def get_markdown(self) -> str:
         raw = "".join(self.out)
-        # Clean up empty bold/italic artifacts like **** or ** **
+        # Remove empty bold/italic markers
         raw = re.sub(r"\*\*\s*\*\*", "", raw)
-        # Clean trailing spaces on lines
-        lines = [ln.rstrip() for ln in raw.splitlines()]
-        # Collapse 3+ consecutive blank lines into at most 2
-        cleaned = []
+        # Clean trailing spaces inside bold heading markers like **Text **
+        raw = re.sub(r"\*\*([^*]+?)\s+\*\*", r"**\1**", raw)
+        lines = []
         blanks = 0
-        for ln in lines:
-            if not ln.strip():
+        for ln in raw.splitlines():
+            s = ln.rstrip()
+            # Drop stray separator lines left over from `*****` paragraphs
+            if s.strip() in ("*", "*****"):
+                continue
+            if not s.strip():
                 blanks += 1
                 if blanks <= 1:
-                    cleaned.append("")
+                    lines.append("")
             else:
                 blanks = 0
-                cleaned.append(ln)
-        return "\n".join(cleaned).strip() + "\n"
+                lines.append(s)
+        return "\n".join(lines).strip() + "\n"
+
+
+def write_if_changed(path: Path, content: str) -> bool:
+    """Write content only if file does not exist or content has changed."""
+    if path.exists():
+        old = path.read_text(encoding="utf-8")
+        if old == content:
+            return False
+    path.write_text(content, encoding="utf-8")
+    return True
 
 
 def convert_standard(path: str) -> dict:
@@ -452,7 +471,6 @@ def convert_standard(path: str) -> dict:
     parser.feed(art_html)
     body_md = parser.get_markdown()
 
-    # Build clean header for NotebookLM RAG grounding
     header_lines = [f"# {meta['title'] or meta['code']}", ""]
     if meta["code"]:
         header_lines.append(f"- **Mã chuẩn mực**: {meta['code']}")
@@ -482,7 +500,6 @@ def convert_standard(path: str) -> dict:
 
 def convert_glossary() -> dict:
     page_html = fetch(GLOSSARY_URL)
-    # Glossary is inside <main>
     m_main = re.search(r"<main[^>]*>(.*?)</main>", page_html, re.S)
     if not m_main:
         raise ValueError("No <main> tag found on glossary page")
@@ -495,7 +512,7 @@ def convert_glossary() -> dict:
         "# Thuật ngữ Chuẩn mực Kiểm toán Việt Nam",
         "",
         f"- **Nguồn**: {GLOSSARY_URL}",
-        "- **Mô tả**: Định nghĩa nguyên văn theo từng chuẩn mực kiểm toán Việt Nam (gồm 151 thuật ngữ từ 47 chuẩn mực).",
+        "- **Mô tả**: Định nghĩa nguyên văn theo từng chuẩn mực kiểm toán Việt Nam.",
         "",
         "---",
         "",
@@ -506,7 +523,12 @@ def convert_glossary() -> dict:
         "path": "/kiem-toan/thuat-ngu/",
         "url": GLOSSARY_URL,
         "filename": "Thuat_ngu_kiem_toan.md",
-        "meta": {"code": "Thuật ngữ", "title": "Thuật ngữ chuẩn mực kiểm toán Việt Nam", "issuer": "Tổng hợp 47 chuẩn mực", "status": "Còn hiệu lực"},
+        "meta": {
+            "code": "Thuật ngữ",
+            "title": "Thuật ngữ chuẩn mực kiểm toán Việt Nam",
+            "issuer": "Tổng hợp các chuẩn mực",
+            "status": "Còn hiệu lực",
+        },
         "markdown": full_md,
         "words": len(full_md.split()),
     }
@@ -516,10 +538,20 @@ def main():
     INDIV_DIR.mkdir(parents=True, exist_ok=True)
     GROUP_DIR.mkdir(parents=True, exist_ok=True)
 
-    all_paths = [p for _, _, paths in CATEGORIES for p in paths]
-    print(f"Crawling {len(all_paths)} auditing standards + glossary...")
+    discovered = discover_standard_paths()
+    grouped_paths: dict[str, list[str]] = {slug: [] for slug, _ in GROUP_DEFS}
+    for p in discovered:
+        grouped_paths[classify_path(p)].append(p)
+    for slug in grouped_paths:
+        grouped_paths[slug].sort(key=sort_key_for_path)
+
+    all_paths = [p for slug, _ in GROUP_DEFS for p in grouped_paths[slug]]
+    print(f"Discovered {len(all_paths)} auditing standards + glossary from {INDEX_URL}")
 
     results = {}
+    changed_files = []
+    unchanged_count = 0
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
         fut_map = {ex.submit(convert_standard, p): p for p in all_paths}
         for fut in concurrent.futures.as_completed(fut_map):
@@ -527,17 +559,25 @@ def main():
             res = fut.result()
             results[p] = res
             out_file = INDIV_DIR / res["filename"]
-            out_file.write_text(res["markdown"], encoding="utf-8")
-            print(f"  [OK] {res['filename']:<40} {res['words']:>7,} words")
+            if write_if_changed(out_file, res["markdown"]):
+                changed_files.append(f"individual/{res['filename']}")
+                print(f"  [UPDATED] {res['filename']:<40} {res['words']:>7,} words")
+            else:
+                unchanged_count += 1
 
     glossary = convert_glossary()
-    (INDIV_DIR / glossary["filename"]).write_text(glossary["markdown"], encoding="utf-8")
-    print(f"  [OK] {glossary['filename']:<40} {glossary['words']:>7,} words")
+    if write_if_changed(INDIV_DIR / glossary["filename"], glossary["markdown"]):
+        changed_files.append(f"individual/{glossary['filename']}")
+        print(f"  [UPDATED] {glossary['filename']:<40} {glossary['words']:>7,} words")
+    else:
+        unchanged_count += 1
 
-    # Build grouped Markdown files (10 files total for NotebookLM free tier)
-    print("\nBuilding grouped Markdown files...")
+    # Build grouped Markdown files
     group_stats = []
-    for group_slug, group_title, paths in CATEGORIES:
+    for group_slug, group_title in GROUP_DEFS:
+        paths = grouped_paths[group_slug]
+        if not paths:
+            continue
         parts = [
             f"# {group_title}",
             "",
@@ -552,23 +592,21 @@ def main():
 
         for p in paths:
             r = results[p]
-            # Demote H1 to H2 inside grouped file for clean hierarchy
             md_content = re.sub(r"^# ", "## ", r["markdown"], count=1, flags=re.M)
             parts.append(md_content)
             parts.append("\n\n---\n\n")
 
         grouped_text = "\n".join(parts).strip() + "\n"
         g_file = GROUP_DIR / f"{group_slug}.md"
-        g_file.write_text(grouped_text, encoding="utf-8")
+        if write_if_changed(g_file, grouped_text):
+            changed_files.append(f"grouped/{group_slug}.md")
         g_words = len(grouped_text.split())
         group_stats.append((f"{group_slug}.md", group_title, len(paths), g_words))
-        print(f"  [GROUP] {group_slug}.md: {len(paths)} stds, {g_words:,} words")
 
-    # Copy glossary as group 10
     g_gloss = GROUP_DIR / "10_Thuat_ngu_kiem_toan.md"
-    g_gloss.write_text(glossary["markdown"], encoding="utf-8")
-    group_stats.append(("10_Thuat_ngu_kiem_toan.md", "Thuật ngữ chuẩn mực kiểm toán (151 thuật ngữ)", 1, glossary["words"]))
-    print(f"  [GROUP] 10_Thuat_ngu_kiem_toan.md: {glossary['words']:,} words")
+    if write_if_changed(g_gloss, glossary["markdown"]):
+        changed_files.append("grouped/10_Thuat_ngu_kiem_toan.md")
+    group_stats.append(("10_Thuat_ngu_kiem_toan.md", "Thuật ngữ chuẩn mực kiểm toán", 1, glossary["words"]))
 
     # Build master index
     total_words = sum(r["words"] for r in results.values()) + glossary["words"]
@@ -576,16 +614,16 @@ def main():
         "# Mục lục Tổng hợp — Chuẩn mực Kiểm toán Việt Nam (Kreston VN)",
         "",
         f"- **Nguồn gốc**: {INDEX_URL}",
-        f"- **Số lượng**: 47 chuẩn mực + 1 bảng thuật ngữ (151 thuật ngữ)",
+        f"- **Số lượng**: {len(all_paths)} chuẩn mực + 1 bảng thuật ngữ",
         f"- **Tổng số từ (ước tính)**: {total_words:,} từ",
         "- **Giới hạn NotebookLM**: Mỗi file đều dưới ngưỡng 500.000 từ/nguồn của NotebookLM.",
         "",
         "## Cách import vào NotebookLM (khuyên dùng)",
         "",
-        "1. **Dùng bộ `grouped/` (10 file)** — khuyên dùng nhất cho NotebookLM bản miễn phí (giới hạn 50 nguồn/notebook), vẫn dư 40 slot để bạn upload thêm VAS, Thông tư, giáo trình hoặc ghi chú học tập.",
-        "2. **Dùng bộ `individual/` (48 file)** — nếu muốn trích dẫn chính xác từng chuẩn mực riêng lẻ (48/50 nguồn).",
+        "1. **Dùng bộ `grouped/` (10 file)** — khuyên dùng nhất cho NotebookLM bản miễn phí (giới hạn 50 nguồn/notebook), vẫn dư 40 slot để bạn thêm VAS, Thông tư, giáo trình hoặc ghi chú học tập.",
+        "2. **Dùng bộ `individual/`** — nếu muốn trích dẫn chính xác từng chuẩn mực riêng lẻ.",
         "",
-        "## Danh sách 10 file nhóm (`grouped/`)",
+        "## Danh sách file nhóm (`grouped/`)",
         "",
         "| File | Nhóm nội dung | Số chuẩn mực | Số từ |",
         "| --- | --- | ---: | ---: |",
@@ -595,7 +633,7 @@ def main():
 
     idx_lines.extend([
         "",
-        "## Danh sách 47 chuẩn mực + Thuật ngữ (`individual/`)",
+        f"## Danh sách {len(all_paths)} chuẩn mực + Thuật ngữ (`individual/`)",
         "",
         "| File | Mã | Tên chuẩn mực | Văn bản ban hành | Tình trạng | Số từ |",
         "| --- | --- | --- | --- | --- | ---: |",
@@ -607,19 +645,35 @@ def main():
             f"| `{r['filename']}` | {m['code']} | {m['title']} | {m['issuer']} | {m['status']} | {r['words']:,} |"
         )
     idx_lines.append(
-        f"| `{glossary['filename']}` | Thuật ngữ | Thuật ngữ chuẩn mực kiểm toán Việt Nam | Tổng hợp 47 chuẩn mực | Còn hiệu lực | {glossary['words']:,} |"
+        f"| `{glossary['filename']}` | Thuật ngữ | Thuật ngữ chuẩn mực kiểm toán Việt Nam | Tổng hợp các chuẩn mực | Còn hiệu lực | {glossary['words']:,} |"
     )
 
-    (OUT_DIR / "00_MUC_LUC_TONG_HOP.md").write_text("\n".join(idx_lines) + "\n", encoding="utf-8")
+    idx_path = OUT_DIR / "00_MUC_LUC_TONG_HOP.md"
+    if write_if_changed(idx_path, "\n".join(idx_lines) + "\n"):
+        changed_files.append("00_MUC_LUC_TONG_HOP.md")
 
-    # Create zip archive
-    zip_path = OUT_DIR.parent / "kreston_vsa_notebooklm.zip"
-    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
-        for fp in sorted(OUT_DIR.rglob("*")):
-            if fp.is_file():
-                zf.write(fp, arcname=f"kreston_vsa_notebooklm/{fp.relative_to(OUT_DIR)}")
-    print(f"\nDONE! Total words: {total_words:,}")
-    print(f"Zip created: {zip_path} ({zip_path.stat().st_size / 1024 / 1024:.2f} MB)")
+    print("\n=== SUMMARY ===")
+    print(f"Total standards: {len(all_paths)} (+1 glossary) | Total words: {total_words:,}")
+    print(f"Changed files: {len(changed_files)} | Unchanged individual files: {unchanged_count}")
+    if changed_files:
+        for f in changed_files:
+            print(f"  * {f}")
+    else:
+        print("Không có thay đổi mới — dữ liệu đã ở phiên bản mới nhất.")
+
+    # Write nice summary for GitHub Actions UI when running in CI
+    summary_file = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary_file:
+        with open(summary_file, "a", encoding="utf-8") as sf:
+            sf.write("### Kết quả cập nhật Chuẩn mực Kiểm toán Việt Nam (Kreston VN)\n\n")
+            sf.write(f"- Tổng số chuẩn mực: **{len(all_paths)}** (+1 bảng thuật ngữ)\n")
+            sf.write(f"- Tổng số từ: **{total_words:,}**\n")
+            if changed_files:
+                sf.write(f"- Số file có thay đổi: **{len(changed_files)}**\n\n")
+                for f in changed_files:
+                    sf.write(f"  - `{f}`\n")
+            else:
+                sf.write("- Trạng thái: **Không có thay đổi mới — không cần commit.**\n")
 
 
 if __name__ == "__main__":

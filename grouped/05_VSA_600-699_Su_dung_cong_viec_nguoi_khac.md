@@ -30,7 +30,7 @@ Chuẩn mực kiểm toán số 600: Lưu ý khi kiểm toán báo cáo tài ch�
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Các chuẩn mực kiểm toán Việt Nam được áp dụng cả cho cuộc kiểm toán tập đoàn. Chuẩn mực kiểm toán này quy định và hướng dẫn những vấn đề mà kiểm toán viên* và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* cần lưu ý khi kiểm toán tập đoàn, đặc biệt là cuộc kiểm toán tập đoàn có sự tham gia của các kiểm toán viên đơn vị thành viên.
 
@@ -82,7 +82,7 @@ Chuẩn mực kiểm toán số 600: Lưu ý khi kiểm toán báo cáo tài ch�
 
 (i) Nhóm kiểm toán tập đoàn: Bao gồm các thành viên Ban Giám đốc (kể cả thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán tập đoàn) và các thành viên khác chịu trách nhiệm xây dựng chiến lược kiểm toán tổng thể của tập đoàn, trao đổi với các kiểm toán viên đơn vị thành viên, thực hiện kiểm tra quy trình hợp nhất và đánh giá các kết luận rút ra từ bằng chứng kiểm toán làm cơ sở cho việc đưa ra ý kiến kiểm toán về báo cáo tài chính tập đoàn;
 
-(j) Báo cáo tài chính tập đoàn: Là báo cáo tài chính bao gồm *toàn bộ hoặc một phần *thông tin tài chính *hoặc **báo cáo** tài chính* của các đơn vị thành viên trong tập đoàn. Thuật ngữ “Báo cáo tài chính tập đoàn” để chỉ *báo cáo tài chính hợpnhất được lập **từ báo cáo** tài chính **của** công ty mẹ và các **công ty con** hoặc* báo cáo tài chính tổng hợp được lập từ báo cáo tài chính của các đơn vị thành viên không có công ty mẹ nhưng đều chịu sự kiểm soát chung;
+(j) Báo cáo tài chính tập đoàn: Là báo cáo tài chính bao gồm *toàn bộ hoặc một phần *thông tin tài chính *hoặc **báo cáo** tài chính* của các đơn vị thành viên trong tập đoàn. Thuật ngữ “Báo cáo tài chính tập đoàn” để chỉ *báo cáo tài chính hợpnhất được lập **từ báo cáo** tài chính**của** công ty mẹ và các**công ty con** hoặc* báo cáo tài chính tổng hợp được lập từ báo cáo tài chính của các đơn vị thành viên không có công ty mẹ nhưng đều chịu sự kiểm soát chung;
 
 (k) Ban Giám đốc tập đoàn: Là *Ban Tổng Giám đốc*/Ban Giám đốc chịu trách nhiệm lập và trình bày báo cáo tài chính tập đoàn;
 
@@ -98,7 +98,7 @@ Chuẩn mực kiểm toán số 600: Lưu ý khi kiểm toán báo cáo tài ch�
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
 ### Trách nhiệm
 
@@ -258,7 +258,7 @@ Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán
 
 39. Khi kiểm toán viên đơn vị thành viên thực hiện những công việc khác ngoài việc kiểm toán hoặc soát xét thông tin tài chính *hoặc báo cáo tài chính* của các đơn vị thành viên, nhóm kiểm toán tập đoàn phải yêu cầu kiểm toán viên đơn vị thành viên thông báo cho nhóm kiểm toán tập đoàn nếu kiểm toán viên đơn vị thành viên nhận thấy những sự kiện phát sinh sau ngày kết thúc kỳ kế toán mà các sự kiện đó có thể cần điều chỉnh hoặc thuyết minh trên báo cáo tài chính tập đoàn.
 
-### **Trao đổi với kiểm toán viên đơn vị thành viên **
+### **Trao đổi với kiểm toán viên đơn vị thành viên**
 
 40. Nhóm kiểm toán tập đoàn phải trao đổi kịp thời với kiểm toán viên đơn vị thành viên về những yêu cầu của nhóm. Những vấn đề được trao đổi phải bao gồm những công việc cần thực hiện, việc sử dụng kết quả của công việc đó, hình thức và nội dung trao đổi của kiểm toán viên đơn vị thành viên với nhóm kiểm toán tập đoàn. Nội dung trao đổi còn phải bao gồm (xem hướng dẫn tại đoạn A57, A58, A60 Chuẩn mực này):
 
@@ -352,7 +352,7 @@ Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán
 
 (c) Trao đổi bằng văn bản giữa nhóm kiểm toán tập đoàn và kiểm toán viên đơn vị thành viên về những yêu cầu của nhóm kiểm toán tập đoàn.
 
-## **III/ HƯỚNG DẪN ÁP DỤNG **
+## **III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200. *
 
@@ -386,7 +386,7 @@ A6. Nhóm kiểm toán tập đoàn cũng có thể xác định một đơn v�
 
 A7. Một thành viên trong nhóm kiểm toán tập đoàn có thể thực hiện *kiểm toán hoặc soát xét* thông tin tài chính *hoặc báo cáo tài chính* của một đơn vị thành viên cho mục đích kiểm toán tập đoàn theo yêu cầu của nhóm kiểm toán tập đoàn. Trong trường hợp này, thành viên đó của nhóm kiểm toán tập đoàn cũng là một kiểm toán viên đơn vị thành viên.
 
-**Trách nhiệm **(hướng dẫn đoạn 11 Chuẩn mực này)
+**Trách nhiệm**(hướng dẫn đoạn 11 Chuẩn mực này)
 
 A8. Mặc dù các kiểm toán viên đơn vị thành viên có thể thực hiện *kiểm toán hoặc soát xét* thông tin tài chính *hoặc báo cáo tài chính* của các đơn vị thành viên cho mục đích kiểm toán tập đoàn và phải chịu trách nhiệm đối với những phát hiện, kết luận hoặc ý kiến kiểm toán tổng thể nhưng thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán tập đoàn và doanh nghiệp kiểm toán tập đoàn vẫn phải chịu trách nhiệm về ý kiến kiểm toán tập đoàn.
 
@@ -815,19 +815,13 @@ Theo xét đoán của thành viên Ban Giám đốc phụ trách tổng thể c
 
 **Công ty kiểm toán …….Địa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
-
-**Báo cáo kiểm toán về báo cáo tài chính hợp nhất**
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]**Báo cáo kiểm toán về báo cáo tài chính hợp nhất**
 
 Chúng tôi đã kiểm toán báo cáo tài chính hợp nhất kèm theo của Tập đoàn ABC và các công ty con, *được lập ngày…., từ trang…đến trang…,* bao gồm Bảng cân đối kế toán hợp nhất tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh hợp nhất, Báo cáo thay đổi vốn chủ sở hữu hợp nhất (nếu có), Báo cáo lưu chuyển tiền tệ hợp nhất cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính hợp nhất.
 
 ***Trách nhiệm của Ban Giám đốc***
 
-Ban Giám đốc Tập đoàn chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính hợp nhất của Tập đoàn theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính hợp nhất và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính hợp nhất không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-***Trách nhiệm của Kiểm toán viên***
+Ban Giám đốc Tập đoàn chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính hợp nhất của Tập đoàn theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính hợp nhất và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính hợp nhất không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.***Trách nhiệm của Kiểm toán viên***
 
 Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính hợp nhất dựa trên kết quả của cuộc kiểm toán. Chúng tôi đã tiến hành kiểm toán theo các chuẩn mực kiểm toán Việt Nam. Các chuẩn mực này yêu cầu chúng tôi phải tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp, lập kế hoạch và thực hiện việc kiểm toán để đạt được sự đảm bảo hợp lý về việc liệu báo cáo tài chính hợp nhất của Tập đoàn có còn sai sót trọng yếu hay không.
 
@@ -849,9 +843,9 @@ Theo ý kiến của chúng tôi, ngoại trừ những ảnh hưởng (nếu c�
 
  [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán …..** |  |
+|**Công ty kiểm toán …..** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… ** Kiểm toán viên **(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… * * |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… ** Kiểm toán viên**(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… * * |
 
 *Nếu theo xét đoán của thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán tập đoàn, ảnh hưởng của việc không thể thu thập được đầy đủ bằng chứng kiểm toán thích hợp đối với báo cáo tài chính tập đoàn là trọng yếu và lan tỏa, thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán tập đoàn phải từ chối đưa ra ý kiến theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 705.*
 
@@ -977,13 +971,13 @@ Ví dụ sau đây bao gồm các điều kiện hoặc sự kiện; tuy nhiên,
 
 (Hướng dẫn đoạn A35 Chuẩn mực này)
 
-### **VÍ DỤ VỀ THƯ XÁC NHẬN CỦA KIỂM TOÁN VIÊN ĐƠN VỊ THÀNH VIÊN**
+###**VÍ DỤ VỀ THƯ XÁC NHẬN CỦA KIỂM TOÁN VIÊN ĐƠN VỊ THÀNH VIÊN**
 
 Dưới đây không phải là mẫu “Thư xác nhận” chuẩn. Thư xác nhận của kiểm toán viên đơn vị thành viên này có thể khác với thư xác nhận của kiểm toán viên đơn vị thành viên khác và có thể khác nhau giữa kỳ này với kỳ khác.
 
 Thư xác nhận thường được thu thập trước khi nhóm kiểm toán tập đoàn bắt đầu xem xét thông tin tài chính *hoặc báo cáo tài chính* của đơn vị thành viên.
 
-**Công ty kiểm toán XYZ ***(Công ty kiểm toán đơn vị thành viên)*
+**Công ty kiểm toán XYZ***(Công ty kiểm toán đơn vị thành viên)*
 
 **Địa chỉ, điện thoại, fax…THƯ XÁC NHẬN**
 
@@ -1033,7 +1027,7 @@ Chúng tôi sẽ thông báo với Ông/Bà bất kỳ thay đổi nào trong nh
 
 (Hướng dẫn đoạn A58 Chuẩn mực này)
 
-### **CÁC VẤN ĐỀ ĐƯỢC YÊU CẦU TRAO ĐỔI VÀ BỔ SUNG TRONG THƯ HƯỚNG DẪN CỦA NHÓM KIỂM TOÁN TẬP ĐOÀN *Các vấn đề mà Chuẩn mực kiểm toán này yêu cầu phải trao đổi với kiểm toán viên đơn vị thành viên được trình bày in nghiêng dưới đây.***
+###**CÁC VẤN ĐỀ ĐƯỢC YÊU CẦU TRAO ĐỔI VÀ BỔ SUNG TRONG THƯ HƯỚNG DẪN CỦA NHÓM KIỂM TOÁN TẬP ĐOÀN *Các vấn đề mà Chuẩn mực kiểm toán này yêu cầu phải trao đổi với kiểm toán viên đơn vị thành viên được trình bày in nghiêng dưới đây.***
 
 Những vấn đề liên quan đến việc lập kế hoạch *kiểm toán liên quan đến kiểm toán tập đoàn* của kiểm toán viên đơn vị thành viên:
 
@@ -1115,7 +1109,7 @@ Chuẩn mực kiểm toán số 610: Sử dụng công việc của kiểm toán
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”) *liên quan đến công việc của kiểm toán viên nội bộ khi kiểm toán viên xác định, theo quy định tại đoạn 23 Chuẩn mực kiểm toán Việt Nam số 315, là kiểm toán nội bộ có thể liên quan đến cuộc kiểm toán (xem hướng dẫn tại đoạn A1 - A2 Chuẩn mực này).
 
@@ -1147,11 +1141,11 @@ Mối quan hệ giữa kiểm toán nội bộ và kiểm toán độc lập
 
 (b) Kiểm toán viên nội bộ: Là những cá nhân thực hiện các chức năng của kiểm toán nội bộ. Kiểm toán viên nội bộ có thể thuộc phòng kiểm toán nội bộ hoặc các phòng ban có chức năng tương tự.
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Xác định sự cần thiết và mức độ sử dụng công việc của kiểm toán viên nội bộ**
+###**Xác định sự cần thiết và mức độ sử dụng công việc của kiểm toán viên nội bộ**
 
 08. Kiểm toán viên phải xác định:
 
@@ -1177,7 +1171,7 @@ Mối quan hệ giữa kiểm toán nội bộ và kiểm toán độc lập
 
 (c) Mức độ chủ quan của kiểm toán viên nội bộ trong việc đánh giá các bằng chứng kiểm toán đã thu thập được để chứng minh cho các cơ sở dẫn liệu liên quan (xem hướng dẫn tại đoạn A5 Chuẩn mực này).
 
-### **Sử dụng công việc cụ thể của kiểm toán viên nội bộ**
+###**Sử dụng công việc cụ thể của kiểm toán viên nội bộ**
 
 11. Để sử dụng công việc cụ thể của kiểm toán viên nội bộ, kiểm toán viên độc lập phải đánh giá và thực hiện các thủ tục kiểm toán đối với công việc đó nhằm khẳng định tính đầy đủ, thích hợp đối với các mục tiêu của kiểm toán viên độc lập (xem hướng dẫn tại đoạn A6 Chuẩn mực này).
 
@@ -1193,21 +1187,21 @@ Mối quan hệ giữa kiểm toán nội bộ và kiểm toán độc lập
 
 (e) Những vấn đề đặc biệt hoặc bất thường mà kiểm toán viên nội bộ nêu ra đã được xử lý đúng chưa.
 
-### **Tài liệu, hồ sơ kiểm toán **
+###**Tài liệu, hồ sơ kiểm toán **
 
 13. Khi sử dụng công việc cụ thể của kiểm toán viên nội bộ, kiểm toán viên độc lập phải lưu trong hồ sơ kiểm toán các kết luận rút ra từ việc đánh giá tính đầy đủ, thích hợp của công việc của kiểm toán viên nội bộ và các thủ tục kiểm toán mà kiểm toán viên độc lập đã thực hiện đối với các công việc đó, theo quy định tại đoạn 11 Chuẩn mực này (xem đoạn 08 - 11 và đoạn A6 Chuẩn mực kiểm toán Việt Nam số 230).
 
-## **III/ HƯỚNG DẪN ÁP DỤNG**
+##**III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
-## **Phạm vi áp dụng **(hướng dẫn đoạn 01 Chuẩn mực này)
+## **Phạm vi áp dụng**(hướng dẫn đoạn 01 Chuẩn mực này)
 
 A1. Theo đoạn A101 Chuẩn mực kiểm toán Việt Nam số 315, kiểm toán nội bộ của đơn vị được kiểm toán có thể có liên quan đến cuộc kiểm toán nếu trách nhiệm và hoạt động của kiểm toán nội bộ có liên quan đến việc lập và trình bày báo cáo tài chính của đơn vị và kiểm toán viên độc lập dự định sử dụng công việc của kiểm toán viên nội bộ để thay đổi nội dung, lịch trình, hoặc thu hẹp phạm vi các thủ tục kiểm toán phải thực hiện.
 
 A2. Khi thực hiện các thủ tục theo quy định của Chuẩn mực này, kiểm toán viên độc lập có thể phải xem xét lại việc đánh giá rủi ro có sai sót trọng yếu. Việc xem xét lại có thể ảnh hưởng đến quyết định của kiểm toán viên độc lập về sự liên quan của kiểm toán nội bộ đến cuộc kiểm toán. Trường hợp này, kiểm toán viên độc lập có thể quyết định không sử dụng công việc của kiểm toán viên nội bộ để thay đổi nội dung, lịch trình và phạm vi các thủ tục kiểm toán. Nếu quyết định không sử dụng công việc của kiểm toán viên nội bộ, kiểm toán viên độc lập không cần áp dụng các quy định của Chuẩn mực này.
 
-**Mục tiêu của kiểm toán nội bộ **(hướng dẫn đoạn 03 Chuẩn mực này)
+**Mục tiêu của kiểm toán nội bộ**(hướng dẫn đoạn 03 Chuẩn mực này)
 
 A3. Mục tiêu của kiểm toán nội bộ tại các đơn vị rất đa dạng, tùy thuộc vào quy mô, cấu trúc của đơn vị và yêu cầu của Ban Giám đốc và Ban quản trị. Kiểm toán nội bộ có thể bao gồm một hoặc một số hoạt động sau:
 
@@ -1281,9 +1275,7 @@ A5.Khi công việc của kiểm toán viên nội bộ là một yếu tố đ�
 
 (5) Lưu trữ hồ sơ về các công việc đã được thực hiện;
 
-(6) Các thủ tục soát xét và lập báo cáo.
-
-**Sử dụng công việc cụ thể của kiểm toán viên nội bộ **(hướng dẫn đoạn 11 Chuẩn mực này)
+(6) Các thủ tục soát xét và lập báo cáo.**Sử dụng công việc cụ thể của kiểm toán viên nội bộ **(hướng dẫn đoạn 11 Chuẩn mực này)
 
 A6. Nội dung, lịch trình, phạm vi của các thủ tục kiểm toán thực hiện đối với công việc cụ thể của kiểm toán viên nội bộ sẽ dựa vào đánh giá của kiểm toán viên độc lập về rủi ro có sai sót trọng yếu, đánh giá về kiểm toán nội bộ và đánh giá về công việc cụ thể của kiểm toán viên nội bộ. Các thủ tục kiểm toán có thể bao gồm:
 
@@ -1292,8 +1284,6 @@ A6. Nội dung, lịch trình, phạm vi của các thủ tục kiểm toán th�
 (2) Kiểm tra những khoản mục khác tương tự;
 
 (3) Quan sát các thủ tục mà kiểm toán viên nội bộ thực hiện./.
-
-*
 
 
 
@@ -1355,11 +1345,11 @@ Chuẩn mực kiểm toán số 620: Sử dụng công việc của chuyên gia
 
 (c) Chuyên gia của đơn vị được kiểm toán: Là cá nhân hoặc tổ chức có kinh nghiệm chuyên môn trong một lĩnh vực riêng biệt ngoài lĩnh vực kế toán, kiểm toán, mà công việc của chuyên gia trong lĩnh vực đó được đơn vị được kiểm toán sử dụng trong việc lập và trình bày báo cáo tài chính.**
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Xác định sự cần thiết phải sử dụng công việc của* *chuyên gia **
+###**Xác định sự cần thiết phải sử dụng công việc của* *chuyên gia **
 
 07. Kiểm toán viên phải xác định sự cần thiết của việc sử dụng công việc của chuyên gia nếu kinh nghiệm chuyên môn trong một lĩnh vực riêng biệt ngoài lĩnh vực kế toán, kiểm toán là cần thiết để thu thập đầy đủ bằng chứng kiểm toán thích hợp (xem hướng dẫn tại đoạn A4 - A9 Chuẩn mực này).
 
@@ -1423,7 +1413,7 @@ Chuẩn mực kiểm toán số 620: Sử dụng công việc của chuyên gia
 
 15. Nếu kiểm toán viên dẫn chứng công việc của chuyên gia trong báo cáo kiểm toán mà việc dẫn chứng giúp hiểu rõ lý do của ý kiến kiểm toán không phải là ý kiến chấp nhận toàn phần, kiểm toán viên phải nêu rõ trong báo cáo kiểm toán việc dẫn chứng này không làm giảm trách nhiệm của kiểm toán viên đối với ý kiến kiểm toán (xem hướng dẫn tại đoạn A42 Chuẩn mực này).
 
-## **III/ HƯỚNG DẪN ÁP DỤNG**
+##**III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200. *
 
@@ -1583,7 +1573,7 @@ A20. Khi đánh giá tính khách quan của một chuyên gia bên ngoài, ki�
 
 Trong một số trường hợp, kiểm toán viên cũng có thể thu thập giải trình bằng văn bản từ chuyên gia bên ngoài về bất kỳ lợi ích hoặc mối quan hệ nào với đơn vị được kiểm toán mà chuyên gia đó biết được.
 
-#### **Hiểu biết về lĩnh vực chuyên môn của chuyên gia **(hướng dẫn đoạn 10 Chuẩn mực này)**
+#### **Hiểu biết về lĩnh vực chuyên môn của chuyên gia**(hướng dẫn đoạn 10 Chuẩn mực này)**
 
 A21. Kiểm toán viên có thể thu thập hiểu biết về lĩnh vực chuyên môn của chuyên gia bằng các thủ tục hướng dẫn trong đoạn A7 Chuẩn mực này, hoặc thông qua việc thảo luận với chuyên gia đó.
 
@@ -1649,7 +1639,7 @@ A30. Việc trao đổi thông tin hai chiều có hiệu quả sẽ giúp phố
 
 A31. Những điều khoản về tính bảo mật theo chuẩn mực và các quy định về đạo đức nghề nghiệp áp dụng cho kiểm toán viên cũng phải được áp dụng cho chuyên gia *của doanh nghiệp kiểm toán*. Pháp luật và các quy định có thể có thêm các yêu cầu khác. Đơn vị được kiểm toán cũng có thể yêu cầu phải có điều khoản về tính bảo mật với chuyên gia bên ngoài *của doanh nghiệp kiểm toán. *
 
-#### **Đánh giá tính đầy đủ, thích hợp của công việc của chuyên gia **(hướng dẫn đoạn 12 Chuẩn mực này)
+#### **Đánh giá tính đầy đủ, thích hợp của công việc của chuyên gia**(hướng dẫn đoạn 12 Chuẩn mực này)
 
 A32. Việc đánh giá về năng lực, khả năng và tính khách quan của chuyên gia, kinh nghiệm của kiểm toán viên trong lĩnh vực chuyên môn của chuyên gia và đặc điểm công việc của chuyên gia sẽ ảnh hưởng tới nội dung, lịch trình và phạm vi các thủ tục kiểm toán để đánh giá tính đầy đủ, thích hợp của công việc của chuyên gia cho mục đích kiểm toán.
 
@@ -1735,7 +1725,7 @@ A42. Trường hợp ý kiến kiểm toán không phải là ý kiến chấp n
 
 Phụ lục này hướng dẫn những vấn đề kiểm toán viên cần cân nhắc để đưa vào bất cứ thỏa thuận nào với chuyên gia bên ngoài của doanh nghiệp kiểm toán. Hướng dẫn này mang tính minh họa và không bao gồm tất cả mọi trường hợp. Hướng dẫn này có thể được sử dụng kết hợp với những vấn đề được quy định trong Chuẩn mực kiểm toán này. Việc có đưa một khoản mục cụ thể nào đó vào trong thỏa thuận với chuyên gia hay không phụ thuộc vào từng trường hợp cụ thể của cuộc kiểm toán. Hướng dẫn này cũng có thể giúp lựa chọn những vấn đề cần đưa vào trong thỏa thuận với chuyên gia nội bộ của doanh nghiệp kiểm toán.
 
-### **A. Nội dung, phạm vi và mục tiêu của công việc của chuyên gia bên ngoài **
+###**A. Nội dung, phạm vi và mục tiêu của công việc của chuyên gia bên ngoài **
 
 (1) Nội dung và phạm vi của các thủ tục cần được chuyên gia bên ngoài thực hiện;
 
@@ -1747,7 +1737,7 @@ Phụ lục này hướng dẫn những vấn đề kiểm toán viên cần câ
 
 (5) Ngày hiệu lực, hoặc giai đoạn kiểm tra (nếu có) của vấn đề chính trong công việc của chuyên gia, và yêu cầu liên quan đến những sự kiện xảy ra sau đó.
 
-### **B. Vai trò, trách nhiệm của kiểm toán viên và của chuyên gia bên ngoài **
+###**B. Vai trò, trách nhiệm của kiểm toán viên và của chuyên gia bên ngoài **
 
 (1) Các chuẩn mực kế toán và kiểm toán, các yêu cầu của pháp luật và các quy định có liên quan;
 
@@ -1775,7 +1765,7 @@ Phụ lục này hướng dẫn những vấn đề kiểm toán viên cần câ
 
 (13) Các thỏa thuận để thông báo cho chuyên gia bên ngoài về kết luận kiểm toán liên quan đến công việc của chuyên gia.
 
-## **C. Trao đổi thông tin và báo cáo **
+##**C. Trao đổi thông tin và báo cáo **
 
 (1) Phương pháp và tần suất của việc trao đổi thông tin, bao gồm:
 
@@ -1793,7 +1783,7 @@ Phụ lục này hướng dẫn những vấn đề kiểm toán viên cần câ
 
 (6) Trách nhiệm của chuyên gia bên ngoài trong việc trao đổi những trường hợp có thể làm phát sinh nguy cơ ảnh hưởng đến tính khách quan của chuyên gia, và các biện pháp bảo vệ có thể loại bỏ hoặc giảm bớt những nguy cơ đó xuống mức có thể chấp nhận được.
 
-## **D. Bảo mật**
+##**D. Bảo mật**
 
 Chuyên gia bên ngoài phải tuân thủ các yêu cầu về bảo mật, bao gồm:
 
@@ -1802,8 +1792,6 @@ Chuyên gia bên ngoài phải tuân thủ các yêu cầu về bảo mật, bao
 (2) Những yêu cầu khác theo pháp luật và các quy định, nếu có;
 
 (3) Những điều khoản bảo mật cụ thể do đơn vị được kiểm toán yêu cầu (nếu có)./.
-
-*
 
 
 

@@ -160,7 +160,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 (iv) Dịch vụ không được trình bày là dịch vụ đảm bảo trong báo cáo của kiểm toán viên.
 
-## **Báo cáo dịch vụ phi đảm bảo**
+##**Báo cáo dịch vụ phi đảm bảo**
 
 20. Báo cáo của kiểm toán viên khi thực hiện các dịch vụ không phải là dịch vụ đảm bảo *(“dịch vụ phi đảm bảo”)* thuộc phạm vi điều chỉnh của Khuôn khổ này phải khác biệt với báo cáo dịch vụ đảm bảo. Để đối tượng sử dụng không bị nhầm lẫn, báo cáo dịch vụ phi đảm bảo cần phải tránh:
 
@@ -206,7 +206,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 25. Khi đã được chấp nhận thực hiện hợp đồng dịch vụ đảm bảo, kiểm toán viên không được thay đổi từ một hợp đồng dịch vụ đảm bảo sang một hợp đồng dịch vụ phi đảm bảo, hay thay đổi từ một hợp đồng dịch vụ đảm bảo hợp lý sang một hợp đồng dịch vụ đảm bảo có giới hạn mà không có cơ sở xác đáng. Cơ sở xác đáng để yêu cầu thay đổi một hợp đồng dịch vụ có thể là sự thay đổi về hoàn cảnh làm ảnh hưởng tới các yêu cầu của đối tượng sử dụng báo cáo, hoặc có sự hiểu sai về bản chất của dịch vụ. Nếu có thay đổi, kiểm toán viên không được bỏ qua các bằng chứng đã thu thập trước khi thay đổi dịch vụ. Kiểm toán viên không được thay đổi từ một hợp đồng dịch vụ đảm bảo hợp lý sang một hợp đồng dịch vụ đảm bảo có giới hạn trong trường hợp không có khả năng thu thập đầy đủ các bằng chứng thích hợp để hình thành một kết luận đảm bảo hợp lý.
 
-## **Các yếu tố của hợp đồng dịch vụ đảm bảo **
+##**Các yếu tố của hợp đồng dịch vụ đảm bảo **
 
 26. Hợp đồng dịch vụ đảm bảo bao gồm các yếu tố sau:
 
@@ -220,7 +220,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 (e) Báo cáo dịch vụ đảm bảo bằng văn bản theo hình thức phù hợp đối với dịch vụ đảm bảo hợp lý hoặc dịch vụ đảm bảo có giới hạn.
 
-## **Mối quan hệ ba bên**
+##**Mối quan hệ ba bên**
 
 27. Tất cả các hợp đồng dịch vụ đảm bảo phải có ít nhất 3 bên: kiểm toán viên, bên chịu trách nhiệm và đối tượng sử dụng báo cáo dịch vụ đảm bảo. Tùy theo từng hoàn cảnh, hợp đồng dịch vụ có thể có sự tham gia của bên đo lường hoặc đánh giá riêng biệt, hoặc bên thuê dịch vụ (xem thêm Phụ lục 03 Khuôn khổ này).
 
@@ -256,7 +256,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 38. Trong một số trường hợp, đối tượng sử dụng báo cáo dịch vụ đảm bảo (ví dụ, ngân hàng, cơ quan quản lý Nhà nước) có thể đưa ra yêu cầu hoặc đề nghị các bên thực hiện một dịch vụ đảm bảo cho một mục đích đặc biệt. Khi dịch vụ sử dụng các tiêu chí được xây dựng cho mục đích đặc biệt, báo cáo dịch vụ đảm bảo phải lưu ý người đọc những thông tin này. Ngoài ra, kiểm toán viên có thể chỉ ra rằng báo cáo dịch vụ đảm bảo chỉ phục vụ cho các đối tượng sử dụng đặc biệt. Tùy thuộc hoàn cảnh cụ thể của hợp đồng dịch vụ, *kiểm toán viên* có thể hạn chế việc cung cấp hoặc sử dụng báo cáo dịch vụ đảm bảo để đạt được mục đích này. Khi báo cáo dịch vụ đảm bảo bị hạn chế sử dụng cho một số đối tượng hoặc cho mục đích đặc biệt thì kiểm toán viên không chịu trách nhiệm pháp lý đối với *đối tượng sử dụng hoặc mục đích ngoài phạm vi bị hạn chế*. Việc kiểm toán viên có phải chịu trách nhiệm pháp lý hay không còn phụ thuộc vào hoàn cảnh cụ thể, pháp luật và các quy định có liên quan.
 
-## **Đối tượng dịch vụ đảm bảo **
+## **Đối tượng dịch vụ đảm bảo**
 
 39. Đối tượng dịch vụ đảm bảo của một hợp đồng dịch vụ đảm bảo có thể tồn tại nhiều hình thức, ví dụ:
 
@@ -320,7 +320,7 @@ Báo cáo dịch vụ đảm bảo có thể ghi rõ các đặc tính cụ th�
 
 49. Theo yêu cầu của hợp đồng dịch vụ, kiểm toán viên cần đánh giá liệu các tiêu chí có phù hợp hay không.
 
-## **Bằng chứng **
+## **Bằng chứng**
 
 50. Hợp đồng dịch vụ đảm bảo được lập kế hoạch và thực hiện với thái độ hoài nghi nghề nghiệp để thu thập đầy đủ bằng chứng thích hợp, làm cơ sở cho việc báo cáo kết quả đo lường hoặc đánh giá đối tượng dịch vụ đảm bảo dựa trên các tiêu chí. *Kiểm toán viên cần sử dụng* xét đoán chuyên môn khi xem xét tính trọng yếu, rủi ro của dịch vụ và số lượng cũng như chất lượng của các bằng chứng sẵn có khi lập kế hoạch và thực hiện dịch vụ, cụ thể là khi xác định nội dung, lịch trình, phạm vi của thủ tục thực hiện.
 
@@ -594,7 +594,7 @@ Chuẩn mực số 2400: Dịch vụ soát xét báo cáo tài chính quá khứ
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### ** Phạm vi áp dụng**
+###** Phạm vi áp dụng**
 
 01. Chuẩn mực này quy định và hướng dẫn về (xem hướng dẫn tại đoạn A1 Chuẩn mực này):
 
@@ -620,7 +620,7 @@ Chuẩn mực số 2400: Dịch vụ soát xét báo cáo tài chính quá khứ
 
 08. Trường hợp kiểm toán viên nhận thấy có vấn đề khiến kiểm toán viên cho rằng báo cáo tài chính có thể có sai sót trọng yếu, kiểm toán viên phải thiết kế và thực hiện các thủ tục bổ sung cần thiết, tùy hoàn cảnh cụ thể, để có thể đưa ra kết luận về báo cáo tài chính theo quy định của Chuẩn mực này.
 
-### **Cơ sở áp dụng**
+###**Cơ sở áp dụng**
 
 09. Chuẩn mực này bao gồm mục tiêu của kiểm toán viên trong việc tuân thủ Chuẩn mực, trong đó đưa ra cơ sở của các quy định và hướng dẫn của Chuẩn mực này để giúp kiểm toán viên hiểu rõ những công việc cần thực hiện trong một hợp đồng dịch vụ soát xét.
 
@@ -646,7 +646,7 @@ Chuẩn mực số 2400: Dịch vụ soát xét báo cáo tài chính quá khứ
 
 15. Trường hợp không thể đạt được sự đảm bảo có giới hạn và kết luận ngoại trừ trong báo cáo soát xét là chưa đầy đủ thì Chuẩn mực này yêu cầu kiểm toán viên phải từ chối đưa ra kết luận hoặc rút khỏi hợp đồng soát xét theo pháp luật và các quy định có liên quan (xem hướng dẫn tại đoạn A8 - A10, A115 - A116 Chuẩn mực này).
 
-### **Giải thích thuật ngữ**
+###**Giải thích thuật ngữ**
 
 16. Danh mục thuật ngữ áp dụng trong Chuẩn mực này bao gồm các thuật ngữ được định nghĩa trong Chuẩn mực này và các thuật ngữ trong các chuẩn mực khác, để giúp người đọc hiểu và áp dụng chuẩn mực một cách nhất quán. Ví dụ, thuật ngữ “Ban Giám đốc”, “Ban quản trị” sử dụng trong Chuẩn mực này được trình bày trong Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán (xem hướng dẫn tại đoạn A11 - A12 Chuẩn mực này).
 
@@ -676,7 +676,7 @@ Chuẩn mực số 2400: Dịch vụ soát xét báo cáo tài chính quá khứ
 
 ### ** Yêu cầu**
 
-### **Thực hiện hợp đồng soát xét theo Chuẩn mực này**
+###**Thực hiện hợp đồng soát xét theo Chuẩn mực này**
 
 18. Kiểm toán viên phải hiểu biết về toàn bộ nội dung Chuẩn mực này, kể cả phần hướng dẫn áp dụng, để hiểu rõ các mục tiêu, tuân thủ các quy định và hướng dẫn của Chuẩn mực này một cách phù hợp (xem hướng dẫn tại đoạn A14 Chuẩn mực này).
 
@@ -696,7 +696,7 @@ Chuẩn mực số 2400: Dịch vụ soát xét báo cáo tài chính quá khứ
 
 23. Kiểm toán viên phải thực hiện các xét đoán chuyên môn trong suốt quá trình lập kế hoạch và thực hiện công việc soát xét (xem hướng dẫn tại đoạn A21 - A25 Chuẩn mực này).
 
-### ** Kiểm soát chất lượng hợp đồng dịch vụ**
+###** Kiểm soát chất lượng hợp đồng dịch vụ**
 
 24. Thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ phải có năng lực về kỹ năng và kỹ thuật đảm bảo, có năng lực về báo cáo tài chính phù hợp với hoàn cảnh cụ thể của hợp đồng soát xét (xem hướng dẫn tại đoạn A26 Chuẩn mực này).
 
@@ -824,7 +824,7 @@ Hợp đồng soát xét nhiều năm
 
 42. Kiểm toán viên phải trao đổi kịp thời, khi có thể, với Ban Giám đốc hoặc Ban quản trị đơn vị được soát xét, trong phạm vi phù hợp, về các vấn đề liên quan đến hợp đồng soát xét mà theo xét đoán chuyên môn của kiểm toán viên thì các vấn đề đó được Ban Giám đốc hoặc Ban quản trị đơn vị đặc biệt quan tâm (xem hướng dẫn tại đoạn A63 - A69 Chuẩn mực này).
 
-### ** Thực hiện hợp đồng soát xét**
+###** Thực hiện hợp đồng soát xét**
 
 * Mức trọng yếu trong soát xét báo cáo tài chính*
 
@@ -1148,7 +1148,7 @@ Không thể thu thập được đầy đủ bằng chứng thích hợp
 
 85. Trong đoạn “Cơ sở của kết luận ngoại trừ” hoặc “Cơ sở của việc từ chối đưa ra kết luận”, liên quan đến việc không thể thu thập được đầy đủ bằng chứng thích hợp dẫn đến kết luận ngoại trừ hoặc từ chối đưa ra kết luận, kiểm toán viên phải đưa ra lý do cho việc không thể thu thập được đầy đủ bằng chứng thích hợp.
 
-### ** Báo cáo soát xét **
+### ** Báo cáo soát xét**
 
 86. Báo cáo soát xét phải được lập bằng văn bản và bao gồm các nội dung sau đây (xem hướng dẫn tại đoạn A118 - A121, A142, A144 và Phụ lục 02 Chuẩn mực này):
 
@@ -1252,9 +1252,9 @@ Không thể thu thập được đầy đủ bằng chứng thích hợp
 
 96. Nếu trong quá trình thực hiện hợp đồng soát xét, kiểm toán viên xác định được những thông tin không nhất quán với kết luận của kiểm toán viên về các vấn đề quan trọng ảnh hưởng đến báo cáo tài chính, kiểm toán viên phải ghi lại cách giải quyết vấn đề không nhất quán này.
 
-## **III/ HƯỚNG DẪN ÁP DỤNG Phạm vi áp dụng **(hướng dẫn đoạn 01 - 02 Chuẩn mực này)
+##**III/ HƯỚNG DẪN ÁP DỤNG Phạm vi áp dụng **(hướng dẫn đoạn 01 - 02 Chuẩn mực này)
 
-A1. Trong quá trình thực hiện soát xét báo cáo tài chính, kiểm toán viên có thể phải tuân thủ yêu cầu của pháp luật và các quy định có liên quan, mà các yêu cầu đó có thể khác với các quy định và hướng dẫn của Chuẩn mực này. Mặc dù kiểm toán viên có thể nhận thấy một số quy định và hướng dẫn của Chuẩn mực này là phù hợp nhưng kiểm toán viên có trách nhiệm đảm bảo tuân thủ tất cả các yêu cầu của pháp luật và các quy định có liên quan. **
+A1. Trong quá trình thực hiện soát xét báo cáo tài chính, kiểm toán viên có thể phải tuân thủ yêu cầu của pháp luật và các quy định có liên quan, mà các yêu cầu đó có thể khác với các quy định và hướng dẫn của Chuẩn mực này. Mặc dù kiểm toán viên có thể nhận thấy một số quy định và hướng dẫn của Chuẩn mực này là phù hợp nhưng kiểm toán viên có trách nhiệm đảm bảo tuân thủ tất cả các yêu cầu của pháp luật và các quy định có liên quan.**
 
 * Soát xét báo cáo tài chính của các đơn vị thành viên trong phạm vi một cuộc kiểm toán báo cáo tài chính tập đoàn.*
 
@@ -1288,7 +1288,7 @@ A4. Theo đoạn 11 Chuẩn mực kiểm soát chất lượng số 1, doanh ngh
 
 A5. Các quy định của Việt Nam về trách nhiệm của doanh nghiệp kiểm toán trong việc xây dựng và duy trì hệ thống kiểm soát chất lượng được xem là tương đương với mức yêu cầu tối thiểu của Chuẩn mực quốc tế về kiểm soát chất lượng số 1 như các yếu tố đã được hướng dẫn trong đoạn A3 Chuẩn mực này.
 
-** Dịch vụ soát xét báo cáo tài chính quá khứ **(hướng dẫn đoạn 05 - 08 và đoạn 14 Chuẩn mực này)
+** Dịch vụ soát xét báo cáo tài chính quá khứ**(hướng dẫn đoạn 05 - 08 và đoạn 14 Chuẩn mực này)
 
 A6. Dịch vụ soát xét báo cáo tài chính có thể được thực hiện đối với các đơn vị khác nhau về loại hình, quy mô, hoặc mức độ phức tạp trong báo cáo tài chính của họ. Việc soát xét báo cáo tài chính của các loại hình đơn vị cụ thể phải tuân thủ pháp luật, các quy định và các yêu cầu báo cáo đặc thù có liên quan.
 
@@ -1310,9 +1310,7 @@ A9. Việc không thể thu thập được đầy đủ bằng chứng thích h
 
 (c) Các giới hạn do Ban Giám đốc hoặc Ban quản trị đơn vị được soát xét đặt ra.
 
-A10. Chuẩn mực này đưa ra các quy định và hướng dẫn cho kiểm toán viên khi kiểm toán viên bị giới hạn về phạm vi, trước khi chấp nhận hợp đồng, hoặc trong quá trình thực hiện hợp đồng soát xét.
-
-**Giải thích thuật ngữ** (hướng dẫn đoạn 16 Chuẩn mực này)
+A10. Chuẩn mực này đưa ra các quy định và hướng dẫn cho kiểm toán viên khi kiểm toán viên bị giới hạn về phạm vi, trước khi chấp nhận hợp đồng, hoặc trong quá trình thực hiện hợp đồng soát xét.**Giải thích thuật ngữ** (hướng dẫn đoạn 16 Chuẩn mực này)
 
 *Sử dụng thuật ngữ “Ban Giám đốc”, “Ban quản trị”*
 
@@ -1332,9 +1330,7 @@ A13. Để đạt được sự đảm bảo có giới hạn nhằm giúp kiể
 
 **Thực hiện hợp đồng soát xét tuân thủ Chuẩn mực này** (hướng dẫn đoạn 18 Chuẩn mực này)
 
-A14. Chuẩn mực này không thay thế pháp luật và các quy định liên quan đến việc soát xét báo cáo tài chính. Trường hợp pháp luật và các quy định có các yêu cầu khác với yêu cầu của Chuẩn mực này mà việc soát xét chỉ được thực hiện theo yêu cầu của pháp luật và các quy định thì sẽ không được coi là tuân thủ Chuẩn mực này.
-
-**Chuẩn mực và các quy định về đạo đức nghề nghiệp** (hướng dẫn đoạn 21 Chuẩn mực này)
+A14. Chuẩn mực này không thay thế pháp luật và các quy định liên quan đến việc soát xét báo cáo tài chính. Trường hợp pháp luật và các quy định có các yêu cầu khác với yêu cầu của Chuẩn mực này mà việc soát xét chỉ được thực hiện theo yêu cầu của pháp luật và các quy định thì sẽ không được coi là tuân thủ Chuẩn mực này.**Chuẩn mực và các quy định về đạo đức nghề nghiệp** (hướng dẫn đoạn 21 Chuẩn mực này)
 
 A15. Phần A của Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán quy định các nguyên tắc đạo đức cơ bản mà kiểm toán viên phải tuân thủ, đồng thời đưa ra khuôn khổ áp dụng các nguyên tắc đó. Các nguyên tắc đạo đức cơ bản bao gồm:
 
@@ -1352,7 +1348,7 @@ Phần B Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán h�
 
 A16. Trường hợp thực hiện dịch vụ soát xét báo cáo tài chính, Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán yêu cầu kiểm toán viên phải đảm bảo tính độc lập đối với đơn vị được soát xét. Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán định nghĩa tính độc lập bao gồm độc lập về tư tưởng và độc lập về hình thức. Tính độc lập của kiểm toán viên đối với đơn vị được soát xét nhằm đảm bảo cho kiểm toán viên đưa ra kết luận mà không bị tác động bởi những yếu tố có thể ảnh hưởng đến việc thay đổi kết luận đó. Tính độc lập sẽ làm tăng khả năng kiểm toán viên hành động một cách chính trực, khách quan và duy trì thái độ hoài nghi nghề nghiệp.
 
-### **Thái độ hoài nghi nghề nghiệp và xét đoán chuyên môn **
+###**Thái độ hoài nghi nghề nghiệp và xét đoán chuyên môn **
 
 *Thái độ hoài nghi nghề nghiệp* (hướng dẫn đoạn 22 Chuẩn mực này)
 
@@ -1768,9 +1764,7 @@ Phỏng vấn về khả năng hoạt động liên tục của đơn vị (hư�
 
 **A88. Trong các đơn vị nhỏ, Ban Giám đốc có thể không đánh giá về khả năng hoạt động liên tục của đơn vị mà thường dựa vào hiểu biết về hoạt động kinh doanh và các triển vọng dự kiến trong tương lai của đơn vị. Trường hợp này, kiểm toán viên cần trao đổi với Ban Giám đốc về các triển vọng trung và dài hạn cũng như tình tình tài chính của đơn vị, bao gồm việc xem xét liệu các quan điểm của Ban Giám đốc có liên quan đến khả năng hoạt động liên tục của đơn vị có nhất quán với hiểu biết của kiểm toán viên về đơn vị hay không.**
 
-### Thủ tục phân tích (hướng dẫn đoạn 46 - 47 và đoạn 49 Chuẩn mực này)
-
-**A89. Khi soát xét báo cáo tài chính, kiểm toán viên thực hiện thủ tục phân tích nhằm: **
+### Thủ tục phân tích (hướng dẫn đoạn 46 - 47 và đoạn 49 Chuẩn mực này)**A89. Khi soát xét báo cáo tài chính, kiểm toán viên thực hiện thủ tục phân tích nhằm: **
 
 (1) Thu thập và cập nhật hiểu biết về đơn vị và môi trường của đơn vị, từ đó giúp kiểm toán viên xác định các khu vực dễ phát sinh sai sót trọng yếu trên báo cáo tài chính;
 
@@ -1778,9 +1772,7 @@ Phỏng vấn về khả năng hoạt động liên tục của đơn vị (hư�
 
 (3) Cung cấp bằng chứng hỗ trợ cho thủ tục phân tích hoặc phỏng vấn khác đã được thực hiện;
 
-(4) Đóng vai trò là thủ tục bổ sung khi kiểm toán viên nhận thấy có vấn đề khiến kiểm toán viên cho rằng báo cáo tài chính có thể có sai sót trọng yếu. Ví dụ, phân tích mối tương quan giữa doanh thu và chi phí của các bộ phận tạo ra lợi nhuận, của các chi nhánh hoặc bộ phận khác trong đơn vị nhằm cung cấp bằng chứng về các thông tin tài chính trong các khoản mục hoặc thuyết minh trên báo cáo tài chính.
-
-**A90. Kiểm toán viên có thể sử dụng nhiều phương pháp khác nhau để thực hiện thủ tục phân tích. Các phương pháp này có thể là việc so sánh đơn giản đến các phân tích phức tạp phải sử dụng đến kỹ thuật thống kê. Kiểm toán viên có thể áp dụng thủ tục phân tích để đánh giá các thông tin tài chính trên báo cáo tài chính thông qua việc phân tích mối quan hệ hợp lý giữa dữ liệu tài chính và phi tài chính, cũng như đánh giá về sự nhất quán với các giá trị dự kiến, nhằm phát hiện các mối quan hệ, khoản mục bất thường hoặc có chênh lệch với xu hướng hoặc giá trị dự kiến. Kiểm toán viên có thể so sánh các số liệu, tỷ suất đã ghi nhận với giá trị dự kiến mà kiểm toán viên xây dựng từ các nguồn thông tin thu thập được. Tùy thuộc vào hoàn cảnh của từng cuộc soát xét, ví dụ nguồn thông tin mà kiểm toán viên thường dùng để xây dựng giá trị dự kiến là:**
+(4) Đóng vai trò là thủ tục bổ sung khi kiểm toán viên nhận thấy có vấn đề khiến kiểm toán viên cho rằng báo cáo tài chính có thể có sai sót trọng yếu. Ví dụ, phân tích mối tương quan giữa doanh thu và chi phí của các bộ phận tạo ra lợi nhuận, của các chi nhánh hoặc bộ phận khác trong đơn vị nhằm cung cấp bằng chứng về các thông tin tài chính trong các khoản mục hoặc thuyết minh trên báo cáo tài chính.**A90. Kiểm toán viên có thể sử dụng nhiều phương pháp khác nhau để thực hiện thủ tục phân tích. Các phương pháp này có thể là việc so sánh đơn giản đến các phân tích phức tạp phải sử dụng đến kỹ thuật thống kê. Kiểm toán viên có thể áp dụng thủ tục phân tích để đánh giá các thông tin tài chính trên báo cáo tài chính thông qua việc phân tích mối quan hệ hợp lý giữa dữ liệu tài chính và phi tài chính, cũng như đánh giá về sự nhất quán với các giá trị dự kiến, nhằm phát hiện các mối quan hệ, khoản mục bất thường hoặc có chênh lệch với xu hướng hoặc giá trị dự kiến. Kiểm toán viên có thể so sánh các số liệu, tỷ suất đã ghi nhận với giá trị dự kiến mà kiểm toán viên xây dựng từ các nguồn thông tin thu thập được. Tùy thuộc vào hoàn cảnh của từng cuộc soát xét, ví dụ nguồn thông tin mà kiểm toán viên thường dùng để xây dựng giá trị dự kiến là:**
 
 (1) Thông tin tài chính của các kỳ trước tương ứng, trong đó có xem xét những thay đổi đã được biết đến;
 
@@ -1790,23 +1782,15 @@ Phỏng vấn về khả năng hoạt động liên tục của đơn vị (hư�
 
 (4) Các thông tin của ngành nghề đơn vị hoạt động, như các thông tin về tỷ lệ lãi gộp, hay so sánh tỷ suất doanh thu bán hàng trên các khoản phải thu của đơn vị được soát xét với số liệu trung bình của ngành, hoặc với các đơn vị khác trong cùng ngành có cùng quy mô hoạt động;
 
-(5) Mối quan hệ giữa thông tin tài chính và thông tin phi tài chính có liên quan như chi phí tiền lương với số lượng nhân viên.
+(5) Mối quan hệ giữa thông tin tài chính và thông tin phi tài chính có liên quan như chi phí tiền lương với số lượng nhân viên.**A91. Kiểm toán viên, dựa vào hiểu biết về đơn vị và môi trường của đơn vị, phải xem xét liệu dữ liệu sử dụng cho thủ tục phân tích có thỏa mãn mục đích ban đầu hay không, và việc xem xét dữ liệu này chịu ảnh hưởng bởi nguồn gốc, nội dung của dữ liệu và hoàn cảnh mà dữ liệu được thu thập. Kiểm toán viên cần xem xét những vấn đề sau đây:**
 
-**A91. Kiểm toán viên, dựa vào hiểu biết về đơn vị và môi trường của đơn vị, phải xem xét liệu dữ liệu sử dụng cho thủ tục phân tích có thỏa mãn mục đích ban đầu hay không, và việc xem xét dữ liệu này chịu ảnh hưởng bởi nguồn gốc, nội dung của dữ liệu và hoàn cảnh mà dữ liệu được thu thập. Kiểm toán viên cần xem xét những vấn đề sau đây:**
-
-(1) Nguồn gốc của thông tin thu thập được. Ví dụ, thông tin có thể đáng tin cậy hơn nếu được thu thập từ các nguồn độc lập bên ngoài đơn vị;
-
-**(2) Khả năng so sánh của thông tin thu thập được. Ví dụ, dữ liệu chung của ngành có thể cần được bổ sung hoặc điều chỉnh để so sánh được với dữ liệu của một đơn vị sản xuất và bán các sản phẩm đặc thù;(3) Nội dung và sự phù hợp của thông tin thu thập được. Ví dụ, liệu dự toán của đơn vị có được lập dựa trên kết quả ước tính thay vì được lập trên cơ sở các mục tiêu phải đạt được hay không; (4) Kiến thức, chuyên môn về lập thông tin và các kiểm soát đối với việc tạo lập thông tin được thiết kế để đảm bảo tính đầy đủ, tính chính xác và tính hợp lệ của thông tin. Ví dụ, các kiểm soát đối với việc lập, soát xét và duy trì thông tin dự toán.**
+(1) Nguồn gốc của thông tin thu thập được. Ví dụ, thông tin có thể đáng tin cậy hơn nếu được thu thập từ các nguồn độc lập bên ngoài đơn vị;**(2) Khả năng so sánh của thông tin thu thập được. Ví dụ, dữ liệu chung của ngành có thể cần được bổ sung hoặc điều chỉnh để so sánh được với dữ liệu của một đơn vị sản xuất và bán các sản phẩm đặc thù;(3) Nội dung và sự phù hợp của thông tin thu thập được. Ví dụ, liệu dự toán của đơn vị có được lập dựa trên kết quả ước tính thay vì được lập trên cơ sở các mục tiêu phải đạt được hay không; (4) Kiến thức, chuyên môn về lập thông tin và các kiểm soát đối với việc tạo lập thông tin được thiết kế để đảm bảo tính đầy đủ, tính chính xác và tính hợp lệ của thông tin. Ví dụ, các kiểm soát đối với việc lập, soát xét và duy trì thông tin dự toán.**
 
 Các thủ tục để xử lý trường hợp cụ thể
 
-Gian lận và không tuân thủ pháp luật hoặc các quy định có liên quan (hướng dẫn đoạn 52(d) Chuẩn mực này)
+Gian lận và không tuân thủ pháp luật hoặc các quy định có liên quan (hướng dẫn đoạn 52(d) Chuẩn mực này)**A92. Theo Chuẩn mực này, nếu kiểm toán viên phát hiện hoặc nghi ngờ về hành vi gian lận hoặc bất hợp pháp thì kiểm toán viên phải xác định liệu có trách nhiệm báo cáo về hành vi gian lận hoặc nghi ngờ có hành vi gian lận đó cho bên thứ ba ở ngoài đơn vị hay không. Mặc dù trách nhiệm bảo mật thông tin của khách hàng có thể không cho phép kiểm toán viên thực hiện việc báo cáo đó nhưng trong một số trường hợp, trách nhiệm pháp lý của kiểm toán viên có thể cao hơn trách nhiệm bảo mật đó.**
 
-**A92. Theo Chuẩn mực này, nếu kiểm toán viên phát hiện hoặc nghi ngờ về hành vi gian lận hoặc bất hợp pháp thì kiểm toán viên phải xác định liệu có trách nhiệm báo cáo về hành vi gian lận hoặc nghi ngờ có hành vi gian lận đó cho bên thứ ba ở ngoài đơn vị hay không. Mặc dù trách nhiệm bảo mật thông tin của khách hàng có thể không cho phép kiểm toán viên thực hiện việc báo cáo đó nhưng trong một số trường hợp, trách nhiệm pháp lý của kiểm toán viên có thể cao hơn trách nhiệm bảo mật đó.**
-
-### Sự kiện hoặc điều kiện có thể dẫn đến nghi ngờ đáng kể về giả định hoạt động liên tục trong báo báo tài chính (hướng dẫn đoạn 54 Chuẩn mực này)
-
-**A93. Dưới đây là các ví dụ về các sự kiện hoặc điều kiện, xét riêng lẻ hay kết hợp lại, có thể dẫn đến nghi ngờ đáng kể về giả định hoạt động liên tục của đơn vị. Danh sách này không bao gồm tất cả các sự kiện có thể có trên thực tế và sự tồn tại của một hoặc một số sự kiện trong danh sách này cũng có thể không phải là dấu hiệu của yếu tố không chắc chắn trọng yếu về khả năng hoạt động liên tục của đơn vị.Về tài chính:(1) Đơn vị lâm vào tình trạng nợ phải trả lớn hơn tổng tài sản hoặc nợ phải trả ngắn hạn lớn hơn tài sản ngắn hạn;(2) Đơn vị có các khoản vay dài hạn sắp đến hạn trả mà không có khả năng được gia hạn hoặc không có khả năng thanh toán, hoặc đơn vị phụ thuộc quá nhiều vào các khoản vay ngắn hạn để tài trợ các tài sản dài hạn;(3) Dấu hiệu về việc các chủ nợ ngừng hoặc thu hồi các hỗ trợ tài chính; (4) Lưu chuyển tiền từ hoạt động kinh doanh bị âm thể hiện trên báo cáo tài chính quá khứ hay dự báo trong tương lai;(5) Đơn vị có các chỉ số tài chính xấu hơn mức bình thường;(6) Lỗ hoạt động kinh doanh lớn hoặc có sự suy giảm đáng kể về giá trị của các tài sản được dùng để tạo ra các luồng tiền;(7) Nợ tồn đọng hoặc ngừng trả cổ tức;(8) Không có khả năng thanh toán nợ khi đến hạn;(9) Không có khả năng tuân thủ các điều khoản của hợp đồng tín dụng;(10) Chuyển đổi từ các giao dịch mua chịu sang mua thanh toán ngay với các nhà cung cấp;(11) Không có khả năng tìm kiếm các nguồn tài trợ cho việc phát triển các sản phẩm mới thiết yếu hoặc các dự án đầu tư thiết yếu khác;Về hoạt động:(12) Ban Giám đốc có ý định ngừng hoạt động hoặc giải thể đơn vị;(13) Thiếu thành phần lãnh đạo chủ chốt mà không được thay thế;(14) Mất một thị trường lớn, mất khách hàng quan trọng, mất quyền kinh doanh theo hình thức cấp phép, nhượng quyền thương mại hoặc mất nhà cung cấp quan trọng;(15) Gặp các vấn đề khó khăn về lao động;(16) Thiếu hụt vật tư đầu vào chủ yếu;(17) Xuất hiện đối thủ cạnh tranh mới thành công hơn;Các dấu hiệu khác:(18) Không tuân thủ các quy định về góp vốn cũng như các quy định khác của pháp luật;(19) Đơn vị đang bị kiện và các vụ kiện này chưa được xử lý mà nếu đơn vị thua kiện có thể dẫn đến các khoản bồi thường không có khả năng chi trả;(20) Thay đổi về pháp luật và các quy định hoặc chính sách của nhà nước làm ảnh hưởng bất lợi tới đơn vị;(21) Xảy ra các rủi ro, tổn thất mà không được bảo hiểm hoặc bảo hiểm với giá trị thấp.Ảnh hưởng của các sự kiện hoặc điều kiện này có thể được giảm nhẹ bởi các yếu tố khác. Ví dụ, ảnh hưởng của việc đơn vị không có khả năng thanh toán các khoản nợ phải trả thông thường khi đến hạn có thể được giảm nhẹ bằng việc Ban Giám đốc có kế hoạch duy trì luồng tiền đầy đủ nhờ việc áp dụng các phương pháp khác như thanh lý tài sản, điều chỉnh lại lịch thanh toán nợ, hoặc tìm kiếm thêm nguồn vốn mới. Tương tự, ảnh hưởng việc mất một nhà cung cấp quan trọng có thể được giảm nhẹ bằng việc thay thế một nguồn cung cấp phù hợp khác.**
+### Sự kiện hoặc điều kiện có thể dẫn đến nghi ngờ đáng kể về giả định hoạt động liên tục trong báo báo tài chính (hướng dẫn đoạn 54 Chuẩn mực này)**A93. Dưới đây là các ví dụ về các sự kiện hoặc điều kiện, xét riêng lẻ hay kết hợp lại, có thể dẫn đến nghi ngờ đáng kể về giả định hoạt động liên tục của đơn vị. Danh sách này không bao gồm tất cả các sự kiện có thể có trên thực tế và sự tồn tại của một hoặc một số sự kiện trong danh sách này cũng có thể không phải là dấu hiệu của yếu tố không chắc chắn trọng yếu về khả năng hoạt động liên tục của đơn vị.Về tài chính:(1) Đơn vị lâm vào tình trạng nợ phải trả lớn hơn tổng tài sản hoặc nợ phải trả ngắn hạn lớn hơn tài sản ngắn hạn;(2) Đơn vị có các khoản vay dài hạn sắp đến hạn trả mà không có khả năng được gia hạn hoặc không có khả năng thanh toán, hoặc đơn vị phụ thuộc quá nhiều vào các khoản vay ngắn hạn để tài trợ các tài sản dài hạn;(3) Dấu hiệu về việc các chủ nợ ngừng hoặc thu hồi các hỗ trợ tài chính; (4) Lưu chuyển tiền từ hoạt động kinh doanh bị âm thể hiện trên báo cáo tài chính quá khứ hay dự báo trong tương lai;(5) Đơn vị có các chỉ số tài chính xấu hơn mức bình thường;(6) Lỗ hoạt động kinh doanh lớn hoặc có sự suy giảm đáng kể về giá trị của các tài sản được dùng để tạo ra các luồng tiền;(7) Nợ tồn đọng hoặc ngừng trả cổ tức;(8) Không có khả năng thanh toán nợ khi đến hạn;(9) Không có khả năng tuân thủ các điều khoản của hợp đồng tín dụng;(10) Chuyển đổi từ các giao dịch mua chịu sang mua thanh toán ngay với các nhà cung cấp;(11) Không có khả năng tìm kiếm các nguồn tài trợ cho việc phát triển các sản phẩm mới thiết yếu hoặc các dự án đầu tư thiết yếu khác;Về hoạt động:(12) Ban Giám đốc có ý định ngừng hoạt động hoặc giải thể đơn vị;(13) Thiếu thành phần lãnh đạo chủ chốt mà không được thay thế;(14) Mất một thị trường lớn, mất khách hàng quan trọng, mất quyền kinh doanh theo hình thức cấp phép, nhượng quyền thương mại hoặc mất nhà cung cấp quan trọng;(15) Gặp các vấn đề khó khăn về lao động;(16) Thiếu hụt vật tư đầu vào chủ yếu;(17) Xuất hiện đối thủ cạnh tranh mới thành công hơn;Các dấu hiệu khác:(18) Không tuân thủ các quy định về góp vốn cũng như các quy định khác của pháp luật;(19) Đơn vị đang bị kiện và các vụ kiện này chưa được xử lý mà nếu đơn vị thua kiện có thể dẫn đến các khoản bồi thường không có khả năng chi trả;(20) Thay đổi về pháp luật và các quy định hoặc chính sách của nhà nước làm ảnh hưởng bất lợi tới đơn vị;(21) Xảy ra các rủi ro, tổn thất mà không được bảo hiểm hoặc bảo hiểm với giá trị thấp.Ảnh hưởng của các sự kiện hoặc điều kiện này có thể được giảm nhẹ bởi các yếu tố khác. Ví dụ, ảnh hưởng của việc đơn vị không có khả năng thanh toán các khoản nợ phải trả thông thường khi đến hạn có thể được giảm nhẹ bằng việc Ban Giám đốc có kế hoạch duy trì luồng tiền đầy đủ nhờ việc áp dụng các phương pháp khác như thanh lý tài sản, điều chỉnh lại lịch thanh toán nợ, hoặc tìm kiếm thêm nguồn vốn mới. Tương tự, ảnh hưởng việc mất một nhà cung cấp quan trọng có thể được giảm nhẹ bằng việc thay thế một nguồn cung cấp phù hợp khác.**
 
 ### *Đối chiếu số liệu trên báo cáo tài chính với sổ, tài liệu kế toán* (hướng dẫn đoạn 56 Chuẩn mực này)
 
@@ -1826,9 +1810,7 @@ A99. Ví dụ sau đây minh họa cho đánh giá của kiểm toán viên về
 
 (2) Điều này khiến kiểm toán viên cho rằng số dư các khoản phải thu trên báo cáo tài chính có thể có sai sót trọng yếu. Khi đó, kiểm toán viên phải phỏng vấn bổ sung Ban Giám đốc xem liệu có cần phải lập dự phòng cho các khoản phải thu khó đòi đó hay không;
 
-(3) Tùy thuộc vào phản ứng của Ban Giám đốc, kiểm toán viên sẽ đánh giá phản ứng này có thể:
-
-**(a) Giúp kiểm toán viên đưa ra kết luận rằng số dư các khoản phải thu không có sai sót trọng yếu nên không cần thực hiện các thủ tục bổ sung;(b) Giúp kiểm toán viên xác định rằng vấn đề đó dẫn đến báo cáo tài chính có sai sót trọng yếu nên cũng không cần thực hiện các thủ tục bổ sung và kiểm toán viên sẽ đưa ra kết luận rằng báo cáo tài chính trên phương diện tổng thể có sai sót trọng yếu;**
+(3) Tùy thuộc vào phản ứng của Ban Giám đốc, kiểm toán viên sẽ đánh giá phản ứng này có thể:**(a) Giúp kiểm toán viên đưa ra kết luận rằng số dư các khoản phải thu không có sai sót trọng yếu nên không cần thực hiện các thủ tục bổ sung;(b) Giúp kiểm toán viên xác định rằng vấn đề đó dẫn đến báo cáo tài chính có sai sót trọng yếu nên cũng không cần thực hiện các thủ tục bổ sung và kiểm toán viên sẽ đưa ra kết luận rằng báo cáo tài chính trên phương diện tổng thể có sai sót trọng yếu;**
 
 (c) Khiến kiểm toán viên tiếp tục cho rằng số dư các khoản phải thu có thể có sai sót trọng yếu trong khi chưa thu thập được đầy đủ bằng chứng thích hợp để xác định báo cáo tài chính thực sự có sai sót trọng yếu nên phải thực hiện các thủ tục bổ sung. Ví dụ, yêu cầu Ban Giám đốc cung cấp bảng phân tích về các khoản phải thu đó sau ngày lập Bảng cân đối kế toán nhằm xác định các khoản phải thu không thu hồi được. Việc đánh giá kết quả của các thủ tục bổ sung có thể giúp kiểm toán viên đưa ra kết luận như phần (a) hoặc (b) ở trên. Nếu không, kiểm toán viên phải:
 
@@ -1836,23 +1818,17 @@ A99. Ví dụ sau đây minh họa cho đánh giá của kiểm toán viên về
 
 (ii) Nếu kiểm toán viên không thể đưa ra kết luận rằng vấn đề đó không làm cho báo cáo tài chính trên phương diện tổng thể có sai sót trọng yếu, hoặc xác định rằng vấn đề đó làm cho báo cáo tài chính trên phương diện tổng thể có sai sót trọng yếu, khi đó sẽ phát sinh giới hạn phạm vi của cuộc soát xét và kiểm toán viên không thể hình thành kết luận chấp nhận toàn phần về báo cáo tài chính.
 
-### **Giải trình bằng văn bản** (hướng dẫn đoạn 61 - 63 Chuẩn mực này)
-
-**A100. Giải trình bằng văn bản là một nguồn bằng chứng quan trọng của dịch vụ soát xét. Nếu Ban Giám đốc sửa đổi hoặc không cung cấp các giải trình bằng văn bản theo yêu cầu của kiểm toán viên thì kiểm toán viên cần lưu ý tới khả năng tồn tại một hoặc nhiều vấn đề quan trọng. Hơn nữa, trong nhiều trường hợp, yêu cầu cung cấp giải trình bằng văn bản thay cho giải trình bằng lời có thể khiến Ban Giám đốc xem xét các vấn đề đó một cách nghiêm túc hơn và do đó sẽ nâng cao được chất lượng của các giải trình.A101. Ngoài giải trình bằng văn bản theo quy định và hướng dẫn của Chuẩn mực này, kiểm toán viên có thể xem xét việc yêu cầu thêm các giải trình bằng văn bản khác về báo cáo tài chính khi cần thiết. Các giải trình này có thể cần thiết để hoàn thiện bằng chứng liên quan đến một số khoản mục hoặc thuyết minh cụ thể được phản ánh trong báo cáo tài chính mà kiểm toán viên thấy rằng các giải trình này là quan trọng để đưa ra kết luận chấp nhận toàn phần hoặc kết luận không phải là kết luận chấp nhận toàn phần.A102. Trong một số trường hợp, Ban Giám đốc có thể khẳng định trong bản giải trình rằng các giải trình được thực hiện với sự hiểu biết và tin tưởng cao nhất của Ban Giám đốc. Kiểm toán viên sẽ chấp nhận khẳng định đó của Ban Giám đốc là hợp lý nếu kiểm toán viên thấy rằng người thực hiện giải trình là người có trách nhiệm và hiểu biết phù hợp về các vấn đề được giải trình.Đánh giá bằng chứng đã thu thập được **(hướng dẫn đoạn 66 - 68 Chuẩn mực này)
-
-**A103. Trong một số trường hợp, kiểm toán viên có thể không thu thập được các bằng chứng như đã kỳ vọng thông qua việc thiết kế các thủ tục phỏng vấn, phân tích và các thủ tục đối với hoàn cảnh cụ thể ban đầu. Trường hợp đó, kiểm toán viên cho rằng bằng chứng thu thập được từ các thủ tục đã thực hiện là không đầy đủ và thích hợp để hình thành kết luận về báo cáo tài chính. Kiểm toán viên có thể:**
+###**Giải trình bằng văn bản** (hướng dẫn đoạn 61 - 63 Chuẩn mực này)**A100. Giải trình bằng văn bản là một nguồn bằng chứng quan trọng của dịch vụ soát xét. Nếu Ban Giám đốc sửa đổi hoặc không cung cấp các giải trình bằng văn bản theo yêu cầu của kiểm toán viên thì kiểm toán viên cần lưu ý tới khả năng tồn tại một hoặc nhiều vấn đề quan trọng. Hơn nữa, trong nhiều trường hợp, yêu cầu cung cấp giải trình bằng văn bản thay cho giải trình bằng lời có thể khiến Ban Giám đốc xem xét các vấn đề đó một cách nghiêm túc hơn và do đó sẽ nâng cao được chất lượng của các giải trình.A101. Ngoài giải trình bằng văn bản theo quy định và hướng dẫn của Chuẩn mực này, kiểm toán viên có thể xem xét việc yêu cầu thêm các giải trình bằng văn bản khác về báo cáo tài chính khi cần thiết. Các giải trình này có thể cần thiết để hoàn thiện bằng chứng liên quan đến một số khoản mục hoặc thuyết minh cụ thể được phản ánh trong báo cáo tài chính mà kiểm toán viên thấy rằng các giải trình này là quan trọng để đưa ra kết luận chấp nhận toàn phần hoặc kết luận không phải là kết luận chấp nhận toàn phần.A102. Trong một số trường hợp, Ban Giám đốc có thể khẳng định trong bản giải trình rằng các giải trình được thực hiện với sự hiểu biết và tin tưởng cao nhất của Ban Giám đốc. Kiểm toán viên sẽ chấp nhận khẳng định đó của Ban Giám đốc là hợp lý nếu kiểm toán viên thấy rằng người thực hiện giải trình là người có trách nhiệm và hiểu biết phù hợp về các vấn đề được giải trình.Đánh giá bằng chứng đã thu thập được **(hướng dẫn đoạn 66 - 68 Chuẩn mực này)**A103. Trong một số trường hợp, kiểm toán viên có thể không thu thập được các bằng chứng như đã kỳ vọng thông qua việc thiết kế các thủ tục phỏng vấn, phân tích và các thủ tục đối với hoàn cảnh cụ thể ban đầu. Trường hợp đó, kiểm toán viên cho rằng bằng chứng thu thập được từ các thủ tục đã thực hiện là không đầy đủ và thích hợp để hình thành kết luận về báo cáo tài chính. Kiểm toán viên có thể:**
 
 (1) Mở rộng phạm vi công việc thực hiện; hoặc
 
-(2) Thực hiện các thủ tục khác mà kiểm toán viên cho là cần thiết trong trường hợp đó.
-
-**Nếu không thể thực hiện được một trong hai cách trên, kiểm toán viên sẽ không thể thu thập được đầy đủ bằng chứng thích hợp để hình thành kết luận và theo yêu cầu của Chuẩn mực này, kiểm toán viên phải xác định ảnh hưởng của việc này đối với báo cáo soát xét, hoặc đối với khả năng hoàn thành hợp đồng soát xét. Ví dụ, một thành viên Ban Giám đốc không thể có mặt tại thời điểm soát xét để trả lời phỏng vấn của kiểm toán viên về các vấn đề trọng yếu. Tình huống này có thể xảy ra ngay cả khi kiểm toán viên chưa nhận thấy có vấn đề khiến kiểm toán viên cho rằng báo cáo tài chính có thể có sai sót trọng yếu, như đã quy định tại đoạn 57 Chuẩn mực này.
+(2) Thực hiện các thủ tục khác mà kiểm toán viên cho là cần thiết trong trường hợp đó.**Nếu không thể thực hiện được một trong hai cách trên, kiểm toán viên sẽ không thể thu thập được đầy đủ bằng chứng thích hợp để hình thành kết luận và theo yêu cầu của Chuẩn mực này, kiểm toán viên phải xác định ảnh hưởng của việc này đối với báo cáo soát xét, hoặc đối với khả năng hoàn thành hợp đồng soát xét. Ví dụ, một thành viên Ban Giám đốc không thể có mặt tại thời điểm soát xét để trả lời phỏng vấn của kiểm toán viên về các vấn đề trọng yếu. Tình huống này có thể xảy ra ngay cả khi kiểm toán viên chưa nhận thấy có vấn đề khiến kiểm toán viên cho rằng báo cáo tài chính có thể có sai sót trọng yếu, như đã quy định tại đoạn 57 Chuẩn mực này.
 
 *Giới hạn phạm vi soát xét*
 
 **A104. Việc không thể thực hiện một thủ tục cụ thể không hình thành nên giới hạn phạm vi soát xét nếu kiểm toán viên có thể thu thập được đầy đủ bằng chứng thích hợp thông qua các thủ tục khác.A105. Việc Ban Giám đốc giới hạn phạm vi soát xét có thể có các ảnh hưởng khác đến cuộc soát xét, như ảnh hưởng tới việc xem xét của kiểm toán viên đối với các nội dung trên báo cáo tài chính có thể có sai sót trọng yếu và việc tiếp tục hợp đồng soát xét.**
 
-### **Hình thành kết luận của kiểm toán viên về báo cáo tài chính**
+###**Hình thành kết luận của kiểm toán viên về báo cáo tài chính**
 
 ### *Mô tả khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng *(hướng dẫn đoạn 69(a) Chuẩn mực này)
 
@@ -1898,7 +1874,7 @@ Trao đổi với cơ quan chức năng hoặc chủ sở hữu của đơn vị
 
 A117. Khi kiểm toán viên kết luận rằng việc rút khỏi hợp đồng soát xét là cần thiết do bị giới hạn phạm vi soát xét, pháp luật và các quy định có liên quan có thể yêu cầu kiểm toán viên phải trao đổi các vấn đề liên quan đến việc rút khỏi hợp đồng soát xét với cơ quan chức năng hoặc chủ sở hữu của đơn vị được soát xét.
 
-**Báo cáo soát xét **(hướng dẫn đoạn 86 - 92 Chuẩn mực này)
+**Báo cáo soát xét**(hướng dẫn đoạn 86 - 92 Chuẩn mực này)
 
 A118. Báo cáo soát xét bằng văn bản bao gồm báo cáo phát hành dưới dạng in ra giấy và bằng phương tiện điện tử (nếu có).
 
@@ -2002,7 +1978,7 @@ A145. Chuẩn mực kiểm soát chất lượng số 1 yêu cầu các doanh ng
 
 (Hướng dẫn đoạn 37 và đoạn A56 Chuẩn mực này)
 
-### **MẪU HỢP ĐỒNG SOÁT XÉT BÁO CÁO TÀI CHÍNH QUÁ KHỨ**
+###**MẪU HỢP ĐỒNG SOÁT XÉT BÁO CÁO TÀI CHÍNH QUÁ KHỨ**
 
 Phụ lục này cung cấp ví dụ về mẫu hợp đồng soát xét áp dụng đối với cuộc soát xét báo cáo tài chính quá khứ cho mục đích chung (được lập phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính), minh họa cho các quy định và hướng dẫn trong Chuẩn mực này. Mẫu hợp đồng này cần được thay đổi cho phù hợp với đặc điểm của cuộc soát xét. Mẫu hợp đồng này được lập cho cuộc soát xét báo cáo tài chính một năm và có thể sửa đổi để áp dụng cho các cuộc soát xét nhiều năm. Doanh nghiệp kiểm toán có thể cần xin ý kiến của chuyên gia tư vấn pháp luật khi soạn thảo hợp đồng soát xét.
 
@@ -2014,7 +1990,7 @@ Số: */ HĐSX*
 
 * …, ngày … tháng … năm …*
 
-**HỢP ĐỒNG SOÁT XÉT **
+**HỢP ĐỒNG SOÁT XÉT**
 
 *(V/v: Soát xét báo cáo tài chính cho năm tài chính kết thúc ngày …/…/… *
 
@@ -2032,7 +2008,7 @@ Số: */ HĐSX*
 
 Hợp đồng này được lập bởi và giữa các bên:
 
-**BÊN A: …………………………………………………………………………………….Người đại diện : **……………………………………………………………….
+**BÊN A: …………………………………………………………………………………….Người đại diện :**……………………………………………………………….
 
 Chức vụ : ……………………………………………………………….
 
@@ -2046,9 +2022,7 @@ Mã số thuế : …………………………………………………�
 
 Tài khoản số : ……………………………………………………………….
 
-Tại Ngân hàng : ……………………………………………………………….
-
-**BÊN B: CÔNG TY KIỂM TOÁN XYZNgười đại diện : ……………………………………………………………….**
+Tại Ngân hàng : ……………………………………………………………….**BÊN B: CÔNG TY KIỂM TOÁN XYZNgười đại diện : ……………………………………………………………….**
 
 Chức vụ : ……………………………………………………………….
 
@@ -2066,9 +2040,7 @@ Tại Ngân hàng : ……………………………………………………
 
 **ĐIỀU 1: NỘI DUNG HỢP ĐỒNG**
 
-Bên B đồng ý cung cấp cho Bên A dịch vụ soát xét báo cáo tài chính của Bên A**cho năm tài chính kết thúc ngày ……/…../……, bao gồm Bảng cân đối kế toán tại ngày ....... tháng ......... năm ........, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ và Bản thuyết minh báo cáo tài chính cho năm tài chính kết thúc cùng ngày. Dịch vụ soát xét của Bên B được thực hiện với mục tiêu đưa ra kết luận về báo cáo tài chính của Bên A.
-
-**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
+Bên B đồng ý cung cấp cho Bên A dịch vụ soát xét báo cáo tài chính của Bên A**cho năm tài chính kết thúc ngày ……/…../……, bao gồm Bảng cân đối kế toán tại ngày ....... tháng ......... năm ........, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ và Bản thuyết minh báo cáo tài chính cho năm tài chính kết thúc cùng ngày. Dịch vụ soát xét của Bên B được thực hiện với mục tiêu đưa ra kết luận về báo cáo tài chính của Bên A.**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
 
 *Trách nhiệm của Bên A:*
 
@@ -2114,11 +2086,9 @@ Sau khi kết thúc soát xét, Bên B sẽ cung cấp cho Bên A ...........
 
 Báo cáo soát xét sẽ được lập bằng văn bản, gồm các nội dung theo quy định của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2400, pháp luật và quy định có liên quan.
 
-Trong trường hợp Bên A dự định phát hành báo cáo soát xét của Bên B dưới bất kỳ dạng tài liệu nào, hoặc phát hành các tài liệu trong đó có các thông tin về báo cáo tài chính đã được soát xét, Ban Giám đốc Bên A đồng ý rằng họ sẽ cung cấp cho Bên B một bản của tài liệu này và chỉ phổ biến rộng rãi các tài liệu này sau khi có sự đồng ý của Bên B bằng văn bản.
+Trong trường hợp Bên A dự định phát hành báo cáo soát xét của Bên B dưới bất kỳ dạng tài liệu nào, hoặc phát hành các tài liệu trong đó có các thông tin về báo cáo tài chính đã được soát xét, Ban Giám đốc Bên A đồng ý rằng họ sẽ cung cấp cho Bên B một bản của tài liệu này và chỉ phổ biến rộng rãi các tài liệu này sau khi có sự đồng ý của Bên B bằng văn bản.**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
 
-**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
-
-Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: ................ VND (bằng chữ: ............). **
+Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: ................ VND (bằng chữ: ............).**
 
 Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, ăn ở và phụ phí khác và chưa bao gồm 10% thuế GTGT.
 
@@ -2126,17 +2096,13 @@ Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, 
 
 Phí soát xét sẽ được thanh toán bằng chuyển khoản trực tiếp vào tài khoản của Bên B.
 
-Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật thuế hiện hành.
-
-**ĐIỀU 5: CAM KẾT THỰC HIỆN**
+Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật thuế hiện hành.**ĐIỀU 5: CAM KẾT THỰC HIỆN**
 
 Hai bên cam kết thực hiện tất cả các điều khoản đã ghi trong hợp đồng. Trong quá trình thực hiện, nếu phát sinh vướng mắc, hai bên phải kịp thời thông báo cho nhau để cùng tìm phương án giải quyết. Mọi thay đổi phải được thông báo trực tiếp cho mỗi Bên bằng văn bản (hoặc qua email) theo địa chỉ trên đây.
 
 Thời gian hoàn thành dịch vụ soát xét dự kiến là .................. ngày kể từ ngày hợp đồng có hiệu lực (hoặc ngày bắt đầu thực hiện dịch vụ soát xét).
 
-Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.
-
-**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
+Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
 
 Hợp đồng này được lập thành ........... bản (............... bản tiếng Việt và ............. bản tiếng (Anh), mỗi bên giữ ........... bản tiếng Việt và ........... bản tiếng (Anh), có giá trị như nhau và có hiệu lực kể từ ngày có đủ chữ ký, con dấu của cả hai bên.
 
@@ -2144,41 +2110,31 @@ Hợp đồng này tự động được thanh lý sau khi Bên A và Bên B đ�
 
 | *Đại diện Bên A* | *Đại diện Bên B* |
 | --- | --- |
-| **CÔNG TY…………** | **CÔNG TY KIỂM TOÁN XYZ** |
-| **Giám đốc** | **Giám đốc** |
-| ** *(Chữ ký, họ và tên, đóng dấu)* | ** *(Chữ ký, họ và tên, đóng dấu)* |
+| **CÔNG TY…………** |**CÔNG TY KIỂM TOÁN XYZ** |
+|**Giám đốc** |**Giám đốc** |
+|** *(Chữ ký, họ và tên, đóng dấu)* | ** *(Chữ ký, họ và tên, đóng dấu)* |
 
 ## **Phụ lục 02**
 
 (Hướng dẫn đoạn 86 và đoạn A144 Chuẩn mực này)
 
-### **VÍ DỤ VỀ BÁO CÁO SOÁT XÉT**
+###**VÍ DỤ VỀ BÁO CÁO SOÁT XÉT**
 
-### **Báo cáo soát xét cho mục đích chung**
+###**Báo cáo soát xét cho mục đích chung**
 
 *Ví dụ về Báo cáo soát xét với kết luận chấp nhận toàn phần*
 
-***Ví dụ 1***: Báo cáo soát xét được lập theo **khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.
+***Ví dụ 1***: Báo cáo soát xét được lập theo**khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.
 
 *Ví dụ về Báo cáo soát xét với kết luận không phải là kết luận chấp nhận toàn phần*
 
-***Ví dụ 2***: Báo cáo soát xét có kết luận ngoại trừ do kiểm toán viên không thể thu thập đầy đủ bằng chứng thích hợp. Báo cáo tài chính được lập theo **khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.
+***Ví dụ 2***: Báo cáo soát xét có kết luận ngoại trừ do kiểm toán viên không thể thu thập đầy đủ bằng chứng thích hợp. Báo cáo tài chính được lập theo**khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.***Ví dụ 3***: Báo cáo soát xét có kết luận trái ngược do báo cáo tài chính có sai sót trọng yếu. Báo cáo tài chính được lập theo**khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.***Ví dụ 4***: Báo cáo soát xét có kết luận từ chối đưa ra kết luận do kiểm toán viên không thể thu thập đầy đủ bằng chứng thích hợp về nhiều yếu tố của báo cáo tài chính, dẫn đến không thể hoàn thành hợp đồng soát xét. Báo cáo tài chính được lập theo**khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.
 
-***Ví dụ 3***: Báo cáo soát xét có kết luận trái ngược do báo cáo tài chính có sai sót trọng yếu. Báo cáo tài chính được lập theo **khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.
-
-***Ví dụ 4***: Báo cáo soát xét có kết luận từ chối đưa ra kết luận do kiểm toán viên không thể thu thập đầy đủ bằng chứng thích hợp về nhiều yếu tố của báo cáo tài chính, dẫn đến không thể hoàn thành hợp đồng soát xét. Báo cáo tài chính được lập theo **khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của số đông người sử dụng.
-
-### **Báo cáo soát xét cho mục đích đặc biệt*Ví dụ 5***: Báo cáo soát xét được lập theo các điều khoản của hợp đồng liên quan đến việc lập và trình bày báo cáo tài chính cho mục đích đặc biệt. Báo cáo tài chính được lập theo **khuôn khổ về tuân thủ** được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể.
-
-***Ví dụ 6***: Báo cáo soát xét riêng lẻ được lập theo cơ sở kế toán thực thu thực chi liên quan đến việc lập và trình bày báo cáo tài chính cho mục đích đặc biệt. Báo cáo tài chính được lập theo **khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể.
-
-**Ví dụ 1: Áp dụng cho trường hợp sau:(1) Soát xét một bộ báo cáo tài chính đầy đủ;(2) Báo cáo tài chính do Ban Giám đốc đơn vị lập cho mục đích chung theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(3) Các điều khoản của hợp đồng soát xét nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính tại đoạn 30(b) Chuẩn mực này;(4) Ngoài trách nhiệm soát xét báo cáo tài chính, kiểm toán viên có các trách nhiệm báo cáo về các yêu cầu khác của pháp luật và các quy định.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax…Số:…/20x5BÁO CÁO SOÁT XÉT ĐỘC LẬP*Kính gửi***: [Người nhận báo cáo soát xét]
-
-**Báo cáo soát xét độc lập về báo cáo tài chính ***(không phải đưa thêm tiêu đề này nếu không có mục “Báo cáo về các yêu cầu khác của pháp luật và các quy định”)*
+###**Báo cáo soát xét cho mục đích đặc biệt*Ví dụ 5***: Báo cáo soát xét được lập theo các điều khoản của hợp đồng liên quan đến việc lập và trình bày báo cáo tài chính cho mục đích đặc biệt. Báo cáo tài chính được lập theo**khuôn khổ về tuân thủ** được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể.***Ví dụ 6***: Báo cáo soát xét riêng lẻ được lập theo cơ sở kế toán thực thu thực chi liên quan đến việc lập và trình bày báo cáo tài chính cho mục đích đặc biệt. Báo cáo tài chính được lập theo**khuôn khổ về trình bày hợp lý** được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể.**Ví dụ 1: Áp dụng cho trường hợp sau:(1) Soát xét một bộ báo cáo tài chính đầy đủ;(2) Báo cáo tài chính do Ban Giám đốc đơn vị lập cho mục đích chung theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(3) Các điều khoản của hợp đồng soát xét nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính tại đoạn 30(b) Chuẩn mực này;(4) Ngoài trách nhiệm soát xét báo cáo tài chính, kiểm toán viên có các trách nhiệm báo cáo về các yêu cầu khác của pháp luật và các quy định.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax…Số:…/20x5BÁO CÁO SOÁT XÉT ĐỘC LẬP*Kính gửi***: [Người nhận báo cáo soát xét]**Báo cáo soát xét độc lập về báo cáo tài chính ***(không phải đưa thêm tiêu đề này nếu không có mục “Báo cáo về các yêu cầu khác của pháp luật và các quy định”)*
 
 Chúng tôi đã thực hiện công việc soát xét báo cáo tài chính kèm theo của Công ty ABC, *được lập ngày …, từ trang… đến trang…,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x4, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có) và Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về lập và trình bày trung thực và hợp lý báo cáo tài chính theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -2192,13 +2148,11 @@ Các thủ tục được thực hiện trong dịch vụ soát xét ít hơn đ
 
 ***Kết luận của Kiểm toán viên***
 
-Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty tại ngày 31/12/20x4, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.
-
-**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
+Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty tại ngày 31/12/20x4, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
 
 [Hình thức và nội dung của mục này trong báo cáo soát xét sẽ thay đổi tùy thuộc vào trách nhiệm báo cáo khác của kiểm toán viên.]
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |  |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |  |
 | --- | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:…(Họ và tên, chữ ký) |  |
 
@@ -2206,7 +2160,7 @@ Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không th�
 
 Chúng tôi đã thực hiện công việc soát xét báo cáo tài chính kèm theo của Công ty ABC, *được lập ngày …, từ trang… đến trang…,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x4, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về lập và trình bày trung thực và hợp lý báo cáo tài chính theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -2220,13 +2174,11 @@ Các thủ tục được thực hiện trong dịch vụ soát xét ít hơn đ
 
 ***Cơ sở của kết luận ngoại trừ***
 
-Khoản đầu tư của Công ty ABC vào Công ty DEF, một công ty liên kết tại nước ngoài được mua lại trong năm và hạch toán theo phương pháp vốn chủ sở hữu, được ghi nhận với giá trị là XXX1 VND trên Bảng cân đối kế toán tại ngày 31 tháng 12 năm 20x4, và phần sở hữu của Công ty ABC trong khoản thu nhập ròng là XXX2 VND của DEF được bao gồm trong Báo cáo kết quả hoạt động kinh doanh của ABC cho năm tài chính kết thúc cùng ngày. Chúng tôi không thể thu thập được đầy đủ các thông tin tài chính có liên quan của DEF về giá trị ghi sổ của khoản đầu tư của ABC vào DEF tại ngày 31 tháng 12 năm 20x4 cũng như phần sở hữu của ABC trong khoản thu nhập ròng của DEF cho năm đó. Do đó, chúng tôi không thể thực hiện được các thủ tục mà chúng tôi cho là cần thiết.
-
-**Kết luận ngoại trừ**
+Khoản đầu tư của Công ty ABC vào Công ty DEF, một công ty liên kết tại nước ngoài được mua lại trong năm và hạch toán theo phương pháp vốn chủ sở hữu, được ghi nhận với giá trị là XXX1 VND trên Bảng cân đối kế toán tại ngày 31 tháng 12 năm 20x4, và phần sở hữu của Công ty ABC trong khoản thu nhập ròng là XXX2 VND của DEF được bao gồm trong Báo cáo kết quả hoạt động kinh doanh của ABC cho năm tài chính kết thúc cùng ngày. Chúng tôi không thể thu thập được đầy đủ các thông tin tài chính có liên quan của DEF về giá trị ghi sổ của khoản đầu tư của ABC vào DEF tại ngày 31 tháng 12 năm 20x4 cũng như phần sở hữu của ABC trong khoản thu nhập ròng của DEF cho năm đó. Do đó, chúng tôi không thể thực hiện được các thủ tục mà chúng tôi cho là cần thiết.**Kết luận ngoại trừ**
 
 Trên cơ sở công việc soát xét của chúng tôi, ngoại trừ những ảnh hưởng (nếu có) của vấn đề nêu tại đoạn “Cơ sở của kết luận ngoại trừ”, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính kèm theo không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính của Công ty ABC tại ngày 31/12/20x4, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |  |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |  |
 | --- | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |  |
 
@@ -2234,7 +2186,7 @@ Trên cơ sở công việc soát xét của chúng tôi, ngoại trừ những 
 
 Chúng tôi đã soát xét Báo cáo tài chính hợp nhất kèm theo của Công ty ABC, *được lập ngày …, từ trang… đến trang…,* bao gồm Bảng cân đối kế toán hợp nhất tại ngày 31 tháng 12 năm 20x4, Báo cáo kết quả hoạt động kinh doanh hợp nhất, Báo cáo thay đổi vốn chủ sở hữu hợp nhất (nếu có), Báo cáo lưu chuyển tiền tệ hợp nhất cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính hợp nhất.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về lập và trình bày trung thực và hợp lý báo cáo tài chính hợp nhất theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính hợp nhất và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính hợp nhất không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -2246,7 +2198,7 @@ Việc soát xét báo cáo tài chính hợp nhất theo Chuẩn mực này là
 
 Các thủ tục được thực hiện trong cuộc soát xét ít hơn đáng kể so với cuộc kiểm toán được tiến hành theo các chuẩn mực kiểm toán Việt Nam. Theo đó, chúng tôi sẽ không đưa ra ý kiến kiểm toán về báo cáo tài chính hợp nhất.
 
-***Cơ sở của kết luận trái ngược ***
+***Cơ sở của kết luận trái ngược***
 
 Như đã trình bày ở Thuyết minh X, Công ty ABC chưa hợp nhất báo cáo tài chính của Công ty con DEF mà ABC đã mua lại trong năm 20x4, do chưa xác định được chắc chắn giá trị hợp lý của một số tài sản và khoản nợ phải trả trọng yếu của công ty con tại ngày mua. Do đó, khoản đầu tư này đang được hạch toán theo giá gốc. Theo quy định của chuẩn mực kế toán Việt Nam, báo cáo tài chính của công ty con phải được hợp nhất vì công ty con chịu sự kiểm soát của công ty mẹ. Nếu DEF được hợp nhất, nhiều khoản mục trong báo cáo tài chính hợp nhất kèm theo sẽ bị ảnh hưởng trọng yếu.
 
@@ -2254,7 +2206,7 @@ Như đã trình bày ở Thuyết minh X, Công ty ABC chưa hợp nhất báo 
 
 Trên cơ sở công việc soát xét của chúng tôi, do tầm quan trọng của vấn đề nêu tại đoạn “Cơ sở của kết luận trái ngược”, báo cáo tài chính hợp nhất đã không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty ABC tại ngày 31/12/20x4, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính hợp nhất.
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -2264,15 +2216,13 @@ Trên cơ sở công việc soát xét của chúng tôi, do tầm quan trọng 
 
 Chúng tôi đã thực hiện công việc soát xét báo cáo tài chính kèm theo của Công ty ABC, *được lập ngày …, từ trang… đến trang…,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x4, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về lập và trình bày trung thực và hợp lý báo cáo tài chính theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
 ***Trách nhiệm của Kiểm toán viên***
 
-Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính kèm theo. Tuy nhiên, do vấn đề mô tả tại đoạn “Cơ sở của việc từ chối đưa ra kết luận”, chúng tôi đã không thể thu thập được đầy đủ bằng chứng thích hợp để làm cơ sở đưa ra kết luận về báo cáo tài chính.
-
-***Cơ sở của việc từ chối đưa ra kết luận ***
+Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính kèm theo. Tuy nhiên, do vấn đề mô tả tại đoạn “Cơ sở của việc từ chối đưa ra kết luận”, chúng tôi đã không thể thu thập được đầy đủ bằng chứng thích hợp để làm cơ sở đưa ra kết luận về báo cáo tài chính.***Cơ sở của việc từ chối đưa ra kết luận ***
 
 Ban Giám đốc Công ty đã không tiến hành kiểm kê hàng tồn kho hiện có vào thời điểm cuối năm. Do đó, chúng tôi đã không thể thực hiện các thủ tục cần thiết liên quan đến số lượng hàng tồn kho tại ngày 31 tháng 12 năm 20x4, với giá trị được ghi nhận trên Bảng cân đối kế toán là XXX9 VND (*).
 
@@ -2282,7 +2232,7 @@ Ngoài ra, việc áp dụng hệ thống phần mềm máy tính mới để th
 
 Do tầm quan trọng của các vấn đề nêu tại đoạn “Cơ sở của việc từ chối đưa ra kết luận”, chúng tôi không thể thu thập được đầy đủ bằng chứng thích hợp để làm cơ sở đưa ra kết luận về báo cáo tài chính. Do đó, chúng tôi không đưa ra kết luận nào về các báo cáo tài chính này.
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -2293,7 +2243,7 @@ Do tầm quan trọng của các vấn đề nêu tại đoạn “Cơ sở củ
 
 Chúng tôi đã thực hiện công việc soát xét báo cáo tài chính kèm theo của Công ty ABC, *được lập ngày …, từ trang… đến trang…,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x4, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính. Báo cáo tài chính này đã được Ban Giám đốc Công ty ABC lập theo các điều khoản về lập và trình bày báo cáo tài chính tại phần Z của hợp đồng Y ngày 01/01/20x4 giữa Công ty ABC và Công ty GHK (“hợp đồng”).
 
-**Trách nhiệm của Ban Giám đốc **
+**Trách nhiệm của Ban Giám đốc**
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính theo các điều khoản về lập và trình bày báo cáo tài chính tại phần Z của hợp đồng Y, cũng như chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -2307,13 +2257,11 @@ Các thủ tục được thực hiện trong cuộc soát xét ít hơn đáng 
 
 **Kết luận của Kiểm toán viên**
 
-Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính không được lập và trình bày, trên các khía cạnh trọng yếu, tuân thủ các điều khoản về lập và trình bày báo cáo tài chính tại phần Z của hợp đồng Y.
-
-**Vấn đề cần nhấn mạnh**
+Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính không được lập và trình bày, trên các khía cạnh trọng yếu, tuân thủ các điều khoản về lập và trình bày báo cáo tài chính tại phần Z của hợp đồng Y.**Vấn đề cần nhấn mạnh**
 
 Mặc dù không đưa ra kết luận ngoại trừ, chúng tôi lưu ý người đọc báo cáo tài chính đến Thuyết minh X của báo cáo tài chính trong đó mô tả chính sách kế toán và giới hạn về đối tượng nhận và sử dụng báo cáo soát xét. Báo cáo tài chính này được lập để giúp Công ty ABC tuân thủ các điều khoản về lập và trình bày báo cáo tài chính của hợp đồng nêu trên. Vì thế, báo cáo tài chính này có thể không phù hợp để sử dụng vào mục đích khác. Báo cáo soát xét của chúng tôi chỉ dành riêng cho Công ty ABC và Công ty GHK và không được cung cấp cho bên nào khác ngoài Công ty ABC và Công ty GHK.
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -2321,13 +2269,9 @@ Mặc dù không đưa ra kết luận ngoại trừ, chúng tôi lưu ý ngư�
 
 **Ví dụ 6:Áp dụng cho trường hợp sau:(1) Soát xét báo cáo thu chi;(2) Báo cáo tài chính do Ban Giám đốc đơn vị lập theo cơ sở kế toán thực thu, thực chi nhằm đáp ứng yêu cầu thông tin về dòng tiền của bên cho vay. Đơn vị và bên cho vay thống nhất về cơ sở kế toán cho việc lập và trình bày báo cáo tài chính;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về trình bày hợp lý được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể;(4) Kiểm toán viên xác định việc sử dụng cụm từ “phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu” trong kết luận của kiểm toán viên là phù hợp;(5) Các điều khoản của hợp đồng dịch vụ soát xét nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính tại đoạn 30(b) Chuẩn mực này;(6) Không hạn chế đối tượng nhận và sử dụng báo cáo soát xét.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax…Số:…/20x5BÁO CÁO SOÁT XÉT ĐỘC LẬP*Kính gửi***: [Người nhận báo cáo soát xét]
 
-Chúng tôi đã soát xét báo cáo thu, chi kèm theo của Công ty ABC cho năm tài chính kết thúc vào ngày 31/12/20x4, bản tóm tắt các chính sách kế toán quan trọng và các thuyết minh khác ( sau đây gọi là “Báo cáo tài chính”). Báo cáo tài chính này đã được Ban Giám đốc Công ty ABC lập theo cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X.
+Chúng tôi đã soát xét báo cáo thu, chi kèm theo của Công ty ABC cho năm tài chính kết thúc vào ngày 31/12/20x4, bản tóm tắt các chính sách kế toán quan trọng và các thuyết minh khác ( sau đây gọi là “Báo cáo tài chính”). Báo cáo tài chính này đã được Ban Giám đốc Công ty ABC lập theo cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X.***Trách nhiệm của Ban Giám đốc ***
 
-***Trách nhiệm của Ban Giám đốc ***
-
-Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính theo cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X, cũng như chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-***Trách nhiệm của Kiểm toán viên***
+Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính theo cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X, cũng như chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.***Trách nhiệm của Kiểm toán viên***
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính kèm theo. Chúng tôi tiến hành cuộc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2400 -*Dịch vụ soát xét báo cáo tài chính quá khứ*. Chuẩn mực này yêu cầu chúng tôi đưa ra kết luận rằng liệu báo cáo tài chính, xét trên phương diện tổng thể có được lập, trên các khía cạnh trọng yếu theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không. Chuẩn mực này cũng yêu cầu chúng tôi tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan.
 
@@ -2337,13 +2281,11 @@ Các thủ tục được thực hiện trong cuộc soát xét ít hơn đáng 
 
 ***Kết luận của Kiểm toán viên***
 
-Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình thu, chi của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x4, phù hợp với cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X.
-
-**Vấn đề cần nhấn mạnh**
+Trên cơ sở công việc soát xét của chúng tôi, chúng tôi không thấy có bất kỳ sự kiện nào khiến chúng tôi cho rằng báo cáo tài chính không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình thu, chi của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x4, phù hợp với cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X.**Vấn đề cần nhấn mạnh**
 
 Mặc dù không đưa ra kết luận ngoại trừ, chúng tôi lưu ý người đọc báo cáo tài chính đến Thuyết minh X của báo cáo tài chính trong đó mô tả chính sách kế toán và giới hạn phát hành và sử dụng báo cáo. Báo cáo tài chính này được lập để cung cấp thông tin cho Bên cho vay GHK. Vì thế, báo cáo tài chính này có thể không phù hợp để sử dụng vào mục đích khác.
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -2381,7 +2323,7 @@ Chuẩn mực số 2410: Soát xét thông tin tài chính giữa niên độ do
 
 02. Thông tin tài chính giữa niên độ là thông tin tài chính được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, bao gồm một bộ báo cáo tài chính đầy đủ hoặc một bộ báo cáo tài chính tóm lược cho một giai đoạn ngắn hơn năm tài chính của đơn vị.
 
-03. **Kiểm toán viên được chỉ định thực hiện việc soát xét thông tin tài chính giữa niên độ phải thực hiện việc soát xét theo Chuẩn mực này. **Thông qua công việc kiểm toán báo cáo tài chính năm, kiểm toán viên đã có sự hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ. Khi kiểm toán viên được chỉ định thực hiện công việc soát xét thông tin tài chính giữa niên độ, sự hiểu biết này được cập nhật thông qua các cuộc phỏng vấn trong quá trình soát xét và hỗ trợ kiểm toán viên trong việc xác định trọng tâm nội dung phỏng vấn sẽ thực hiện cũng như các thủ tục phân tích và các thủ tục soát xét khác sẽ được áp dụng. *Trong Chuẩn mực này, kiểm toán viên độc lập thực hiện kiểm toán báo cáo tài chính của đơn vị còn được gọi là kiểm toán viên của đơn vị*.
+03. **Kiểm toán viên được chỉ định thực hiện việc soát xét thông tin tài chính giữa niên độ phải thực hiện việc soát xét theo Chuẩn mực này.**Thông qua công việc kiểm toán báo cáo tài chính năm, kiểm toán viên đã có sự hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ. Khi kiểm toán viên được chỉ định thực hiện công việc soát xét thông tin tài chính giữa niên độ, sự hiểu biết này được cập nhật thông qua các cuộc phỏng vấn trong quá trình soát xét và hỗ trợ kiểm toán viên trong việc xác định trọng tâm nội dung phỏng vấn sẽ thực hiện cũng như các thủ tục phân tích và các thủ tục soát xét khác sẽ được áp dụng. *Trong Chuẩn mực này, kiểm toán viên độc lập thực hiện kiểm toán báo cáo tài chính của đơn vị còn được gọi là kiểm toán viên của đơn vị*.
 
 **Một kiểm toán viên hành nghề không phải là kiểm toán viên của đơn vị mà được chỉ định thực hiện việc soát xét thông tin tài chính giữa niên độ sẽ thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2400 - Dịch vụ soát xét báo cáo tài chính quá khứ. Vì kiểm toán viên hành nghề đó thường không có cùng sự hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ như kiểm toán viên của đơn vị, nên cần phải thực hiện các cuộc phỏng vấn và thủ tục khác để hoàn thành mục tiêu soát xét.**
 
@@ -2389,27 +2331,27 @@ Chuẩn mực số 2410: Soát xét thông tin tài chính giữa niên độ do
 
 3b. *Kiểm toán viên và doanh nghiệp kiểm toán phải tuân thủ các quy định và hướng dẫn của Chuẩn mực này trong việc thỏa thuận và thực hiện hợp đồng soát xét thông tin tài chính giữa niên độ.*
 
-*Đơn vị được soát xét (khách hàng)**, các đơn vị, cá nhân liên quan và các bên sử dụng kết quả soát xét phải có những hiểu biết **cần thiết về các quy định và hướng dẫn của Chuẩn mực này để phối hợp công việc và xử lý các mối quan hệ liên quan đến quá trình thỏa thuận và thực hiện hợp đồng soát xét thông tin tài chính giữa niên độ và sử dụng đúng đắn kết quả.*
+*Đơn vị được soát xét (khách hàng)**, các đơn vị, cá nhân liên quan và các bên sử dụng kết quả soát xét phải có những hiểu biết**cần thiết về các quy định và hướng dẫn của Chuẩn mực này để phối hợp công việc và xử lý các mối quan hệ liên quan đến quá trình thỏa thuận và thực hiện hợp đồng soát xét thông tin tài chính giữa niên độ và sử dụng đúng đắn kết quả.*
 
 *3c. Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm soát chất lượng số 1, các chuẩn mực kiểm toán Việt Nam, các chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét, hợp đồng dịch vụ đảm bảo và dịch vụ liên quan, trong đó có quy định về việc áp dụng và phạm vi của các chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét (VSRE).*
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Nguyên tắc chung của một cuộc soát xét thông tin tài chính giữa niên độ**
+###**Nguyên tắc chung của một cuộc soát xét thông tin tài chính giữa niên độ**
 
-04. **Kiểm toán viên phải tuân thủ chuẩn mực và* *các quy định về đạo đức nghề nghiệp có liên quan đến hoạt động kiểm toán báo cáo tài chính năm của đơn vị. **Chuẩn mực và* *các quy địnhvề đạo đức nghề nghiệp này điều chỉnh trách nhiệm nghề nghiệp của kiểm toán viên về các mặt sau: tính chính trực, tính khách quan, năng lực chuyên môn và tính thận trọng, tính bảo mật, tư cách nghề nghiệp.
+04.**Kiểm toán viên phải tuân thủ chuẩn mực và* *các quy định về đạo đức nghề nghiệp có liên quan đến hoạt động kiểm toán báo cáo tài chính năm của đơn vị. **Chuẩn mực và* *các quy địnhvề đạo đức nghề nghiệp này điều chỉnh trách nhiệm nghề nghiệp của kiểm toán viên về các mặt sau: tính chính trực, tính khách quan, năng lực chuyên môn và tính thận trọng, tính bảo mật, tư cách nghề nghiệp.
 
-05. **Kiểm toán viên phải thực hiện các thủ tục kiểm soát chất lượng cho từng hợp đồng soát xét. **Các yếu tố của hoạt động kiểm soát chất lượng liên quan đến mỗi hợp đồng soát xét bao gồm trách nhiệm của Ban Giám đốc về chất lượng của hợp đồng soát xét, chuẩn mực và* *các* *quy định về đạo đức nghề nghiệp có liên quan, việc chấp nhận và duy trì quan hệ khách hàng và các hợp đồng soát xét cụ thể, phân công công việc cho nhóm thực hiện hợp đồng soát xét, thực hiện hợp đồng soát xét và giám sát.
+05. **Kiểm toán viên phải thực hiện các thủ tục kiểm soát chất lượng cho từng hợp đồng soát xét.**Các yếu tố của hoạt động kiểm soát chất lượng liên quan đến mỗi hợp đồng soát xét bao gồm trách nhiệm của Ban Giám đốc về chất lượng của hợp đồng soát xét, chuẩn mực và* *các* *quy định về đạo đức nghề nghiệp có liên quan, việc chấp nhận và duy trì quan hệ khách hàng và các hợp đồng soát xét cụ thể, phân công công việc cho nhóm thực hiện hợp đồng soát xét, thực hiện hợp đồng soát xét và giám sát.
 
 **06. Kiểm toán viên phải lập kế hoạch và thực hiện công việc soát xét với thái độ hoài nghi nghề nghiệp rằng có thể tồn tại các tình huống dẫn đến việc phải thực hiện các điều chỉnh trọng yếu để có thể lập được các thông tin tài chính giữa niên độ phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng trên các khía cạnh trọng yếu. Thái độ hoài nghi nghề nghiệp có nghĩa là kiểm toán viên thực hiện đánh giá, phân tích với thái độ hoài nghi về tính xác thực của bằng chứng thu được và luôn cảnh giác với các bằng chứng có mâu thuẫn hoặc đặt ra nghi vấn về độ tin cậy của các tài liệu hoặc giải trình của Ban Giám đốc đơn vị.**
 
-### **Mục đích của công việc soát xét thông tin tài chính giữa niên độ07. Mục đích của công việc soát xét thông tin tài chính giữa niên độ là giúp cho kiểm toán viên đưa ra kết luận, căn cứ trên kết quả của công việc soát xét, xem kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng. Kiểm toán viên tiến hành các cuộc phỏng vấn, đồng thời thực hiện các thủ tục phân tích và các thủ tục soát xét khác để làm giảm đến một mức độ có giới hạn về rủi ro đưa ra kết luận không thích hợp khi thông tin tài chính giữa niên độ còn chứa đựng sai sót trọng yếu. **
+###**Mục đích của công việc soát xét thông tin tài chính giữa niên độ07. Mục đích của công việc soát xét thông tin tài chính giữa niên độ là giúp cho kiểm toán viên đưa ra kết luận, căn cứ trên kết quả của công việc soát xét, xem kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng. Kiểm toán viên tiến hành các cuộc phỏng vấn, đồng thời thực hiện các thủ tục phân tích và các thủ tục soát xét khác để làm giảm đến một mức độ có giới hạn về rủi ro đưa ra kết luận không thích hợp khi thông tin tài chính giữa niên độ còn chứa đựng sai sót trọng yếu. **
 
 08. Mục đích của một cuộc soát xét thông tin tài chính giữa niên độ có sự khác biệt đáng kể so với một cuộc kiểm toán được thực hiện theo các chuẩn mực kiểm toán Việt Nam (VSA). Công việc soát xét thông tin tài chính giữa niên độ không cung cấp căn cứ để đưa ra ý kiến xem liệu thông tin tài chính có phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.
 
 09. Khác với một cuộc kiểm toán, một cuộc soát xét không được thiết kế nhằm đạt được sự đảm bảo hợp lý rằng thông tin tài chính giữa niên độ không còn sai sót trọng yếu. Một cuộc soát xét bao gồm thực hiện các cuộc phỏng vấn, chủ yếu là phỏng vấn những người chịu trách nhiệm về các vấn đề tài chính kế toán, và áp dụng thủ tục phân tích và các thủ tục soát xét khác. Một cuộc soát xét có thể cho phép kiểm toán viên biết được các vấn đề quan trọng ảnh hưởng đến thông tin tài chính giữa niên độ, nhưng không cung cấp toàn bộ bằng chứng như yêu cầu đối với một cuộc kiểm toán báo cáo tài chính.
 
-### **Thỏa thuận về các điều khoản của hợp đồng soát xét10. Doanh nghiệp kiểm toán và khách hàng phải thỏa thuận về các điều khoản của hợp đồng soát xét.**
+###**Thỏa thuận về các điều khoản của hợp đồng soát xét10. Doanh nghiệp kiểm toán và khách hàng phải thỏa thuận về các điều khoản của hợp đồng soát xét.**
 
 11. Các điều khoản của hợp đồng soát xét đã thỏa thuận thường được ghi rõ trong một hợp đồng soát xét (hoặc Thư thỏa thuận soát xét). Hợp đồng giúp tránh những hiểu nhầm về nội dung của dịch vụ, cụ thể là về mục đích, phạm vi soát xét, trách nhiệm của Ban Giám đốc đơn vị, trách nhiệm của kiểm toán viên và doanh nghiệp kiểm toán, mức độ đảm bảo đạt được cũng như nội dung và hình thức của báo cáo đưa ra. Hợp đồng soát xét này phải bao gồm các nội dung:
 
@@ -2431,11 +2373,11 @@ Chuẩn mực số 2410: Soát xét thông tin tài chính giữa niên độ do
 
 *(9) Hợp đồng dịch vụ soát xét thông tin tài chính giữa niên độ không nhằm cung cấp sự đảm bảo rằng kiểm toán viên và doanh nghiệp kiểm toán (bên cung cấp dịch vụ/Bên B) sẽ có thể nhận biết được toàn bộ các vấn đề trọng yếu chỉ có thể xác định được bằng một cuộc kiểm toán. Ngoài ra, công việc soát xét của Bên B không thể được xem là căn cứ nhằm phát hiện các gian lận, nhầm lẫn hay các hành vi vi phạm pháp luật.*
 
-**Mẫu hợp đồng soát xét (Thư thỏa thuận soát xét) hướng dẫn tại Phụ lục 01 Chuẩn mực này. Các điều khoản của hợp đồng soát xét thông tin tài chính giữa niên độ cũng có thể được kết hợp với các điều khoản của hợp đồng kiểm toán báo cáo tài chính năm. **
+**Mẫu hợp đồng soát xét (Thư thỏa thuận soát xét) hướng dẫn tại Phụ lục 01 Chuẩn mực này. Các điều khoản của hợp đồng soát xét thông tin tài chính giữa niên độ cũng có thể được kết hợp với các điều khoản của hợp đồng kiểm toán báo cáo tài chính năm.**
 
 ### **Thủ tục soát xét thông tin tài chính giữa niên độ**
 
-### **Hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ12. Kiểm toán viên phải tìm hiểu đầy đủ về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ liên quan đến việc lập và trình bày thông tin tài chính năm và thông tin tài chính giữa niên độ để lập kế hoạch và thực hiện hợp đồng soát xét nhằm:a) Xác định các dạng sai sót trọng yếu có thể xảy ra và xem xét khả năng xảy ra các sai sót đó; b) Lựa chọn các thủ tục phỏng vấn, phân tích và thủ tục soát xét khác để bảo đảm cung cấp cho kiểm toán viên cơ sở để báo cáo xem liệu kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.**
+###**Hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ12. Kiểm toán viên phải tìm hiểu đầy đủ về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ liên quan đến việc lập và trình bày thông tin tài chính năm và thông tin tài chính giữa niên độ để lập kế hoạch và thực hiện hợp đồng soát xét nhằm:a) Xác định các dạng sai sót trọng yếu có thể xảy ra và xem xét khả năng xảy ra các sai sót đó; b) Lựa chọn các thủ tục phỏng vấn, phân tích và thủ tục soát xét khác để bảo đảm cung cấp cho kiểm toán viên cơ sở để báo cáo xem liệu kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.**
 
 13. Theo quy định của Chuẩn mực kiểm toán Việt Nam số 315 - Xác định và đánh giá rủi ro có sai sót trọng yếu thông qua hiểu biết về đơn vị được kiểm toán và môi trường của đơn vị, kiểm toán viên đã kiểm toán báo cáo tài chính của đơn vị trong một hay nhiều kỳ kế toán năm sẽ có sự hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ liên quan đến việc lập và trình bày thông tin tài chính năm, với mức hiểu biết đủ để thực hiện công việc kiểm toán. Khi lập kế hoạch soát xét thông tin tài chính giữa niên độ, kiểm toán viên cần cập nhật những hiểu biết này. Kiểm toán viên cũng phải có hiểu biết đầy đủ về kiểm soát nội bộ liên quan đến việc lập và trình bày thông tin tài chính giữa niên độ vì kiểm soát nội bộ này có thể khác với kiểm soát nội bộ liên quan đến báo cáo tài chính năm.
 
@@ -2459,37 +2401,27 @@ Chuẩn mực số 2410: Soát xét thông tin tài chính giữa niên độ do
 
 (8) Xem xét kết quả kiểm toán nội bộ và các công việc do Ban Giám đốc đơn vị đã thực hiện sau kiểm toán nội bộ;
 
-(9) Phỏng vấn Ban Giám đốc đơn vị về kết quả đánh giá của Ban Giám đốc đối với rủi ro thông tin tài chính giữa niên độ có thể có sai sót trọng yếu do gian lận;
+(9) Phỏng vấn Ban Giám đốc đơn vị về kết quả đánh giá của Ban Giám đốc đối với rủi ro thông tin tài chính giữa niên độ có thể có sai sót trọng yếu do gian lận;**(10) Phỏng vấn Ban Giám đốc đơn vị về ảnh hưởng của các thay đổi trong hoạt động kinh doanh của đơn vị; **
 
-**(10) Phỏng vấn Ban Giám đốc đơn vị về ảnh hưởng của các thay đổi trong hoạt động kinh doanh của đơn vị; **
-
-(11) Phỏng vấn Ban Giám đốc đơn vị về các thay đổi đáng kể trong kiểm soát nội bộ và ảnh hưởng (nếu có) của các thay đổi đó đối với việc lập và trình bày thông tin tài chính giữa niên độ;
-
-**(12) Phỏng vấn Ban Giám đốc đơn vị về quy trình lập và trình bày thông tin tài chính giữa niên độ và độ tin cậy của sổ, tài liệu kế toán được sử dụng để lập và trình bày thông tin tài chính giữa niên độ. **
+(11) Phỏng vấn Ban Giám đốc đơn vị về các thay đổi đáng kể trong kiểm soát nội bộ và ảnh hưởng (nếu có) của các thay đổi đó đối với việc lập và trình bày thông tin tài chính giữa niên độ;**(12) Phỏng vấn Ban Giám đốc đơn vị về quy trình lập và trình bày thông tin tài chính giữa niên độ và độ tin cậy của sổ, tài liệu kế toán được sử dụng để lập và trình bày thông tin tài chính giữa niên độ. **
 
 16. Kiểm toán viên cần xác định nội dung của các thủ tục soát xét (nếu có) sẽ được thực hiện đối với các đơn vị thành viên và thông báo cho các kiểm toán viên khác tham gia vào cuộc soát xét. Các yếu tố sẽ được xem xét bao gồm mức trọng yếu và rủi ro có sai sót của thông tin tài chính giữa niên độ của các đơn vị thành viên và sự hiểu biết của kiểm toán viên về mức độ kiểm soát tập trung hay phân tán của hệ thống kiểm soát nội bộ đối với việc lập và trình bày các thông tin tài chính đó.
 
-17. **Để lập kế hoạch và thực hiện một cuộc soát xét thông tin tài chính giữa niên độ, kiểm toán viên mới được chỉ định và chưa thực hiện kiểm toán báo cáo tài chính năm theo chuẩn mực kiểm toán Việt Nam phải tìm hiểu về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ liên quan đến việc lập và trình bày cả thông tin tài chính năm và thông tin tài chính giữa niên độ**.
+17.**Để lập kế hoạch và thực hiện một cuộc soát xét thông tin tài chính giữa niên độ, kiểm toán viên mới được chỉ định và chưa thực hiện kiểm toán báo cáo tài chính năm theo chuẩn mực kiểm toán Việt Nam phải tìm hiểu về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ liên quan đến việc lập và trình bày cả thông tin tài chính năm và thông tin tài chính giữa niên độ**.**18. Sự hiểu biết này giúp cho kiểm toán viên xác định trọng tâm các nội dung phỏng vấn sẽ thực hiện, các thủ tục phân tích và thủ tục soát xét khác sẽ áp dụng khi thực hiện soát xét thông tin tài chính giữa niên độ theo Chuẩn mực này. Trong quá trình tìm hiểu đó, kiểm toán viên thường phải tiến hành phỏng vấn kiểm toán viên tiền nhiệm và xem xét các tài liệu cần thiết liên quan đến cuộc kiểm toán năm trước và các cuộc soát xét giữa niên độ của năm hiện tại đã thực hiện trước đó do kiểm toán viên tiền nhiệm tiến hành. Khi thực hiện các công việc này, kiểm toán viên cần xem xét bản chất của các sai sót đã điều chỉnh, và các sai sót không điều chỉnh mà kiểm toán viên tiền nhiệm đã tổng hợp, các rủi ro đáng kể, bao gồm rủi ro Ban Giám đốc đơn vị khống chế kiểm soát, và các vấn đề trọng yếu về kế toán và báo cáo tài chính có thể tiếp tục là vấn đề trọng yếu, như các khiếm khuyết nghiêm trọng trong kiểm soát nội bộ.**
 
-**18. Sự hiểu biết này giúp cho kiểm toán viên xác định trọng tâm các nội dung phỏng vấn sẽ thực hiện, các thủ tục phân tích và thủ tục soát xét khác sẽ áp dụng khi thực hiện soát xét thông tin tài chính giữa niên độ theo Chuẩn mực này. Trong quá trình tìm hiểu đó, kiểm toán viên thường phải tiến hành phỏng vấn kiểm toán viên tiền nhiệm và xem xét các tài liệu cần thiết liên quan đến cuộc kiểm toán năm trước và các cuộc soát xét giữa niên độ của năm hiện tại đã thực hiện trước đó do kiểm toán viên tiền nhiệm tiến hành. Khi thực hiện các công việc này, kiểm toán viên cần xem xét bản chất của các sai sót đã điều chỉnh, và các sai sót không điều chỉnh mà kiểm toán viên tiền nhiệm đã tổng hợp, các rủi ro đáng kể, bao gồm rủi ro Ban Giám đốc đơn vị khống chế kiểm soát, và các vấn đề trọng yếu về kế toán và báo cáo tài chính có thể tiếp tục là vấn đề trọng yếu, như các khiếm khuyết nghiêm trọng trong kiểm soát nội bộ.**
-
-### **Thủ tục phỏng vấn, thủ tục phân tích và các thủ tục soát xét khác19. Kiểm toán viên phải thực hiện các cuộc phỏng vấn, chủ yếu là phỏng vấn những người chịu trách nhiệm về các vấn đề tài chính kế toán, và thực hiện thủ tục phân tích và các thủ tục soát xét khác để giúp cho kiểm toán viên đưa ra kết luận, căn cứ trên các thủ tục đã thực hiện, xem kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.**
+###**Thủ tục phỏng vấn, thủ tục phân tích và các thủ tục soát xét khác19. Kiểm toán viên phải thực hiện các cuộc phỏng vấn, chủ yếu là phỏng vấn những người chịu trách nhiệm về các vấn đề tài chính kế toán, và thực hiện thủ tục phân tích và các thủ tục soát xét khác để giúp cho kiểm toán viên đưa ra kết luận, căn cứ trên các thủ tục đã thực hiện, xem kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.**
 
 20. Thông thường, công việc soát xét không đòi hỏi phải thực hiện các thủ tục kiểm tra, quan sát hoặc xác nhận đối với sổ, tài liệu kế toán. Thủ tục để thực hiện một cuộc soát xét thông tin tài chính giữa niên độ thường được giới hạn ở việc phỏng vấn, chủ yếu là phỏng vấn những người chịu trách nhiệm về các vấn đề tài chính kế toán, và áp dụng thủ tục phân tích và các thủ tục soát xét khác, mà không bao gồm thủ tục chứng thực các thông tin về các vấn đề kế toán trọng yếu liên quan đến thông tin tài chính giữa niên độ. Sự hiểu biết của kiểm toán viên về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ, các kết quả đánh giá rủi ro liên quan đến cuộc kiểm toán trước và xét đoán của kiểm toán viên về mức trọng yếu liên quan đến thông tin tài chính giữa niên độ sẽ ảnh hưởng đến nội dung và phạm vi các cuộc phỏng vấn, các thủ tục phân tích và các thủ tục soát xét khác sẽ thực hiện.
 
 21. Kiểm toán viên thường thực hiện các thủ tục sau:
 
-(1) Xem xét biên bản các cuộc họp cổ đông, họp Ban quản trị, Ban Giám đốc đơn vị và các ban liên quan khác để xác định các vấn đề có thể ảnh hưởng đến thông tin tài chính giữa niên độ, và phỏng vấn về các vấn đề đã được xử lý tại các cuộc họp không có biên bản có thể ảnh hưởng đến thông tin tài chính giữa niên độ;
-
-**(2) Xem xét ảnh hưởng (nếu có) của các vấn đề làm phát sinh ý kiến không phải là ý kiến chấp nhận toàn phần trong báo cáo kiểm toán hoặc kết luận không phải là kết luận chấp nhận toàn phần trong báo cáo soát xét, các điều chỉnh kế toán hoặc các sai sót chưa điều chỉnh trong các cuộc kiểm toán hoặc các cuộc soát xét trước;**
+(1) Xem xét biên bản các cuộc họp cổ đông, họp Ban quản trị, Ban Giám đốc đơn vị và các ban liên quan khác để xác định các vấn đề có thể ảnh hưởng đến thông tin tài chính giữa niên độ, và phỏng vấn về các vấn đề đã được xử lý tại các cuộc họp không có biên bản có thể ảnh hưởng đến thông tin tài chính giữa niên độ;**(2) Xem xét ảnh hưởng (nếu có) của các vấn đề làm phát sinh ý kiến không phải là ý kiến chấp nhận toàn phần trong báo cáo kiểm toán hoặc kết luận không phải là kết luận chấp nhận toàn phần trong báo cáo soát xét, các điều chỉnh kế toán hoặc các sai sót chưa điều chỉnh trong các cuộc kiểm toán hoặc các cuộc soát xét trước;**
 
 (3) Trao đổi, nếu cần, với các kiểm toán viên khác đang thực hiện công việc soát xét thông tin tài chính giữa niên độ của các đơn vị thành viên quan trọng;
 
 (4) Phỏng vấn các thành viên Ban Giám đốc đơn vị chịu trách nhiệm về tài chính, kế toán, và các đối tượng liên quan khác về nội dung sau:
 
-(i) Thông tin tài chính giữa niên độ có được lập và trình bày phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không;
-
-**(ii) Có thay đổi nào về chính sách kế toán hoặc thay đổi về việc áp dụng chính sách đó hay không;(iii) Có giao dịch mới nào đòi hỏi phải áp dụng một chính sách kế toán mới hay không;(iv) Thông tin tài chính giữa niên độ có chứa đựng sai sót đã phát hiện nhưng chưa được điều chỉnh hay không;**
+(i) Thông tin tài chính giữa niên độ có được lập và trình bày phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không;**(ii) Có thay đổi nào về chính sách kế toán hoặc thay đổi về việc áp dụng chính sách đó hay không;(iii) Có giao dịch mới nào đòi hỏi phải áp dụng một chính sách kế toán mới hay không;(iv) Thông tin tài chính giữa niên độ có chứa đựng sai sót đã phát hiện nhưng chưa được điều chỉnh hay không;**
 
 (v) Các tình huống bất thường hoặc phức tạp có thể đã ảnh hưởng đến thông tin tài chính giữa niên độ, như hợp nhất kinh doanh hay thanh lý một bộ phận kinh doanh;
 
@@ -2497,23 +2429,17 @@ Chuẩn mực số 2410: Soát xét thông tin tài chính giữa niên độ do
 
 **(vii) Các giao dịch với bên liên quan đã được hạch toán và thuyết minh phù hợp trong thông tin tài chính giữa niên độ hay chưa;(viii)Các thay đổi đáng kể trong các cam kết và nghĩa vụ hợp đồng;(ix) Các thay đổi đáng kể trong nợ tiềm tàng bao gồm các vụ kiện tụng hoặc khiếu nại;**
 
-(x) Tình hình tuân thủ các thỏa thuận nợ;
-
-**(xi) Các vấn đề gây nghi vấn trong quá trình thực hiện các thủ tục soát xét;(xii) Các giao dịch quan trọng phát sinh trong những ngày liền kề trước hoặc sau ngày kết thúc kỳ kế toán giữa niên độ;(xiii)Thông tin về bất kỳ gian lận hay nghi ngờ gian lận nào ảnh hưởng đến đơn vị có liên quan đến:**
+(x) Tình hình tuân thủ các thỏa thuận nợ;**(xi) Các vấn đề gây nghi vấn trong quá trình thực hiện các thủ tục soát xét;(xii) Các giao dịch quan trọng phát sinh trong những ngày liền kề trước hoặc sau ngày kết thúc kỳ kế toán giữa niên độ;(xiii)Thông tin về bất kỳ gian lận hay nghi ngờ gian lận nào ảnh hưởng đến đơn vị có liên quan đến:**
 
 a. Ban Giám đốc đơn vị;
 
 b. Các nhân viên có vai trò quan trọng trong kiểm soát nội bộ; hoặc
 
-c. Các đối tượng khác có thể có gian lận ảnh hưởng trọng yếu đến thông tin tài chính giữa niên độ.
-
-**(xiv) Thông tin về các cáo buộc gian lận hay nghi ngờ gian lận, ảnh hưởng đến thông tin tài chính giữa niên độ của đơn vị do các nhân viên, cựu nhân viên, chuyên gia phân tích, cơ quan quản lý hoặc các đối tượng khác cung cấp;(xv) Thông tin về các vụ vi phạm pháp luật và các quy định đã xảy ra hoặc có thể xảy ra có thể ảnh hưởng trọng yếu đến thông tin tài chính giữa niên độ.**
+c. Các đối tượng khác có thể có gian lận ảnh hưởng trọng yếu đến thông tin tài chính giữa niên độ.**(xiv) Thông tin về các cáo buộc gian lận hay nghi ngờ gian lận, ảnh hưởng đến thông tin tài chính giữa niên độ của đơn vị do các nhân viên, cựu nhân viên, chuyên gia phân tích, cơ quan quản lý hoặc các đối tượng khác cung cấp;(xv) Thông tin về các vụ vi phạm pháp luật và các quy định đã xảy ra hoặc có thể xảy ra có thể ảnh hưởng trọng yếu đến thông tin tài chính giữa niên độ.**
 
 (5) Thực hiện thủ tục phân tích đối với thông tin tài chính giữa niên độ nhằm xác định các quan hệ và các khoản mục riêng lẻ có dấu hiệu bất thường và có thể phản ánh sai sót trọng yếu trong thông tin tài chính giữa niên độ. Thủ tục phân tích có thể bao gồm phân tích tỷ lệ và phân tích dựa trên kỹ thuật thống kê như phân tích xu hướng hoặc phân tích hồi quy, có thể được thực hiện bằng phương pháp thủ công hoặc các kỹ thuật được máy tính trợ giúp. Phụ lục 02 Chuẩn mực này hướng dẫn các ví dụ về các thủ tục phân tích mà kiểm toán viên có thể xem xét khi thực hiện soát xét thông tin tài chính giữa niên độ;
 
-(6) Xem xét thông tin tài chính giữa niên độ, xem liệu có vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.
-
-**22. Kiểm toán viên có thể thực hiện nhiều thủ tục soát xét trước hoặc cùng thời gian đơn vị lập thông tin tài chính giữa niên độ. Ví dụ, kiểm toán viên có thể cập nhật hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ, và xem xét các biên bản liên quan trước khi kết thúc kỳ kế toán giữa niên độ. Việc thực hiện một số thủ tục soát xét trước khi kết thúc kỳ kế toán giữa niên độ cho phép phát hiện và xem xét sớm các vấn đề trọng yếu về kế toán ảnh hưởng đến thông tin tài chính giữa niên độ.**
+(6) Xem xét thông tin tài chính giữa niên độ, xem liệu có vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.**22. Kiểm toán viên có thể thực hiện nhiều thủ tục soát xét trước hoặc cùng thời gian đơn vị lập thông tin tài chính giữa niên độ. Ví dụ, kiểm toán viên có thể cập nhật hiểu biết về đơn vị và môi trường của đơn vị, bao gồm kiểm soát nội bộ, và xem xét các biên bản liên quan trước khi kết thúc kỳ kế toán giữa niên độ. Việc thực hiện một số thủ tục soát xét trước khi kết thúc kỳ kế toán giữa niên độ cho phép phát hiện và xem xét sớm các vấn đề trọng yếu về kế toán ảnh hưởng đến thông tin tài chính giữa niên độ.**
 
 23. Vì kiểm toán viên thực hiện việc soát xét thông tin tài chính giữa niên độ cũng được chỉ định thực hiện kiểm toán báo cáo tài chính năm của đơn vị nên để thuận tiện và hiệu quả, kiểm toán viên có thể quyết định thực hiện một số thủ tục kiểm toán đồng thời với thủ tục soát xét thông tin tài chính giữa niên độ. Ví dụ, các thông tin thu thập được từ việc xem xét các biên bản họp Ban Giám đốc đơn vị liên quan đến việc soát xét thông tin tài chính giữa niên độ cũng có thể được sử dụng cho cuộc kiểm toán năm. Tại thời điểm thực hiện soát xét thông tin tài chính giữa niên độ, kiểm toán viên cũng có thể quyết định thực hiện các thủ tục kiểm toán để phục vụ mục đích kiểm toán báo cáo tài chính năm, ví dụ thực hiện các thủ tục kiểm toán đối với các giao dịch quan trọng hoặc giao dịch bất thường phát sinh trong kỳ, như hợp nhất kinh doanh, tái cơ cấu hoặc các giao dịch quan trọng liên quan đến doanh thu.
 
@@ -2523,31 +2449,25 @@ c. Các đối tượng khác có thể có gian lận ảnh hưởng trọng y�
 
 (a) Các sổ kế toán, như sổ Cái, sổ chi tiết hoặc bảng số liệu hợp nhất có thể đối chiếu khớp với sổ kế toán;
 
-(b) Các số liệu liên quan trong sổ, tài liệu khác của đơn vị khi cần thiết.
+(b) Các số liệu liên quan trong sổ, tài liệu khác của đơn vị khi cần thiết.**26. Kiểm toán viên phải phỏng vấn để tìm hiểu xem Ban Giám đốc đơn vị đã xác định được tất cả các sự kiện tính đến ngày lập báo cáo soát xét cần phải điều chỉnh hoặc thuyết minh trong thông tin tài chính giữa niên độ hay chưa. Kiểm toán viên không phải thực hiện các thủ tục khác để xác định các sự kiện phát sinh sau ngày lập báo cáo soát xét.27. Kiểm toán viên phải phỏng vấn để tìm hiểu xem Ban Giám đốc đơn vị có thay đổi đánh giá về khả năng hoạt động liên tục của đơn vị hay không. Nếu từ kết quả của việc phỏng vấn này hoặc các thủ tục soát xét khác kiểm toán viên nhận thấy các sự kiện hoặc các điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị, thì kiểm toán viên cần: (a) Phỏng vấn Ban Giám đốc đơn vị về các kế hoạch hành động trong tương lai dựa trên đánh giá của họ về khả năng hoạt động liên tục của đơn vị, tính khả thi của các kế hoạch này, và xem Ban Giám đốc đơn vị có tin tưởng rằng kết quả thực hiện các kế hoạch này sẽ cải thiện tình hình hay không; (b) Xem xét tính đầy đủ của thuyết minh về các vấn đề nêu trên trong thông tin tài chính giữa niên độ. 28. Các sự kiện hoặc các điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị có thể đã tồn tại tại ngày lập báo cáo tài chính năm hoặc có thể được phát hiện sau các cuộc phỏng vấn với Ban Giám đốc đơn vị hoặc trong quá trình thực hiện các thủ tục soát xét khác. Khi kiểm toán viên phát hiện các sự kiện hoặc các điều kiện đó, kiểm toán viên phải phỏng vấn Ban Giám đốc đơn vị về các kế hoạch hành động trong tương lai của Ban Giám đốc đơn vị, như các kế hoạch thanh lý tài sản, vay tiền hoặc tái cơ cấu nợ, giảm hoặc trì hoãn các khoản chi tiêu, hoặc tăng vốn. Kiểm toán viên cũng phải phỏng vấn về tính khả thi của các kế hoạch của Ban Giám đốc đơn vị và xem Ban Giám đốc đơn vị có tin tưởng rằng kết quả thực hiện các kế hoạch này sẽ cải thiện tình hình hay không. Tuy nhiên, thông thường kiểm toán viên không cần phải chứng thực tính khả thi của các kế hoạch cũng như chứng thực liệu kết quả thực hiện các kế hoạch này có cải thiện tình hình hay không.29. Khi kiểm toán viên nhận thấy một vấn đề để cho kiểm toán viên đặt ra nghi vấn xem có nên thực hiện một điều chỉnh trọng yếu để thông tin tài chính giữa niên độ được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, thì kiểm toán viên phải phỏng vấn thêm hoặc thực hiện các thủ tục khác để có thể đưa ra kết luận trong báo cáo soát xét. Ví dụ, nếu các thủ tục soát xét khiến cho kiểm toán viên đặt ra nghi vấn về việc liệu một giao dịch bán hàng quan trọng đã được ghi nhận có phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không, thì kiểm toán viên phải thực hiện các thủ tục bổ sung đủ để loại bỏ các nghi vấn đó, như trao đổi về các điều khoản của giao dịch với người phụ trách kinh doanh và kế toán, hoặc xem xét hợp đồng bán hàng.**
 
-**26. Kiểm toán viên phải phỏng vấn để tìm hiểu xem Ban Giám đốc đơn vị đã xác định được tất cả các sự kiện tính đến ngày lập báo cáo soát xét cần phải điều chỉnh hoặc thuyết minh trong thông tin tài chính giữa niên độ hay chưa. Kiểm toán viên không phải thực hiện các thủ tục khác để xác định các sự kiện phát sinh sau ngày lập báo cáo soát xét.27. Kiểm toán viên phải phỏng vấn để tìm hiểu xem Ban Giám đốc đơn vị có thay đổi đánh giá về khả năng hoạt động liên tục của đơn vị hay không. Nếu từ kết quả của việc phỏng vấn này hoặc các thủ tục soát xét khác kiểm toán viên nhận thấy các sự kiện hoặc các điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị, thì kiểm toán viên cần: (a) Phỏng vấn Ban Giám đốc đơn vị về các kế hoạch hành động trong tương lai dựa trên đánh giá của họ về khả năng hoạt động liên tục của đơn vị, tính khả thi của các kế hoạch này, và xem Ban Giám đốc đơn vị có tin tưởng rằng kết quả thực hiện các kế hoạch này sẽ cải thiện tình hình hay không; (b) Xem xét tính đầy đủ của thuyết minh về các vấn đề nêu trên trong thông tin tài chính giữa niên độ. 28. Các sự kiện hoặc các điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị có thể đã tồn tại tại ngày lập báo cáo tài chính năm hoặc có thể được phát hiện sau các cuộc phỏng vấn với Ban Giám đốc đơn vị hoặc trong quá trình thực hiện các thủ tục soát xét khác. Khi kiểm toán viên phát hiện các sự kiện hoặc các điều kiện đó, kiểm toán viên phải phỏng vấn Ban Giám đốc đơn vị về các kế hoạch hành động trong tương lai của Ban Giám đốc đơn vị, như các kế hoạch thanh lý tài sản, vay tiền hoặc tái cơ cấu nợ, giảm hoặc trì hoãn các khoản chi tiêu, hoặc tăng vốn. Kiểm toán viên cũng phải phỏng vấn về tính khả thi của các kế hoạch của Ban Giám đốc đơn vị và xem Ban Giám đốc đơn vị có tin tưởng rằng kết quả thực hiện các kế hoạch này sẽ cải thiện tình hình hay không. Tuy nhiên, thông thường kiểm toán viên không cần phải chứng thực tính khả thi của các kế hoạch cũng như chứng thực liệu kết quả thực hiện các kế hoạch này có cải thiện tình hình hay không.29. Khi kiểm toán viên nhận thấy một vấn đề để cho kiểm toán viên đặt ra nghi vấn xem có nên thực hiện một điều chỉnh trọng yếu để thông tin tài chính giữa niên độ được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, thì kiểm toán viên phải phỏng vấn thêm hoặc thực hiện các thủ tục khác để có thể đưa ra kết luận trong báo cáo soát xét. Ví dụ, nếu các thủ tục soát xét khiến cho kiểm toán viên đặt ra nghi vấn về việc liệu một giao dịch bán hàng quan trọng đã được ghi nhận có phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không, thì kiểm toán viên phải thực hiện các thủ tục bổ sung đủ để loại bỏ các nghi vấn đó, như trao đổi về các điều khoản của giao dịch với người phụ trách kinh doanh và kế toán, hoặc xem xét hợp đồng bán hàng.**
-
-### **Đánh giá các sai sót30. Kiểm toán viên phải đánh giá xem liệu các sai sót chưa được điều chỉnh, xét riêng lẻ hay tổng hợp lại, mà kiểm toán viên phát hiện được có trọng yếu đối với thông tin tài chính giữa niên độ hay không.31. Khác với hợp đồng kiểm toán, hợp đồng soát xét thông tin tài chính giữa niên độ không được thiết kế nhằm đạt được sự đảm bảo hợp lý rằng thông tin tài chính giữa niên độ không còn sai sót trọng yếu. Tuy nhiên, các sai sót mà kiểm toán viên phát hiện, bao gồm cả việc thuyết minh chưa đầy đủ, phải được đánh giá riêng lẻ và tổng hợp để xác định xem có cần thực hiện một điều chỉnh trọng yếu đối với thông tin tài chính giữa niên độ để cho thông tin tài chính này được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.**
+###**Đánh giá các sai sót30. Kiểm toán viên phải đánh giá xem liệu các sai sót chưa được điều chỉnh, xét riêng lẻ hay tổng hợp lại, mà kiểm toán viên phát hiện được có trọng yếu đối với thông tin tài chính giữa niên độ hay không.31. Khác với hợp đồng kiểm toán, hợp đồng soát xét thông tin tài chính giữa niên độ không được thiết kế nhằm đạt được sự đảm bảo hợp lý rằng thông tin tài chính giữa niên độ không còn sai sót trọng yếu. Tuy nhiên, các sai sót mà kiểm toán viên phát hiện, bao gồm cả việc thuyết minh chưa đầy đủ, phải được đánh giá riêng lẻ và tổng hợp để xác định xem có cần thực hiện một điều chỉnh trọng yếu đối với thông tin tài chính giữa niên độ để cho thông tin tài chính này được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.**
 
 32. Kiểm toán viên phải thực hiện xét đoán chuyên môn khi đánh giá tính trọng yếu của các sai sót chưa được điều chỉnh. Kiểm toán viên phải xem xét các vấn đề như bản chất, nguyên nhân và giá trị của sai sót, cho dù là sai sót của năm trước hay của kỳ kế toán giữa niên độ của năm hiện tại và ảnh hưởng tiềm tàng của các sai sót đó đối với các kỳ kế toán giữa niên độ hay các kỳ kế toán năm trong tương lai.
 
 33. Kiểm toán viên có thể đưa ra một giá trị mà các sai sót dưới mức đó không cần tổng hợp lại, vì kiểm toán viên cho rằng tổng cộng giá trị của các sai sót đó không có ảnh hưởng trọng yếu đối với thông tin tài chính giữa niên độ. Khi đó, kiểm toán viên phải xem xét tính trọng yếu trên thực tế cả về định lượng và định tính vì các sai sót có giá trị tương đối nhỏ cũng vẫn có thể ảnh hưởng trọng yếu đối với thông tin tài chính giữa niên độ.
 
-### **Giải trình của Ban Giám đốc34. Kiểm toán viên phải thu thập giải trình bằng văn bản của Ban Giám đốc đơn vị về việc: (a) Ban Giám đốc đơn vị chịu trách nhiệm về thiết kế và thực hiện kiểm soát nội bộ để ngăn ngừa và phát hiện gian lận và nhầm lẫn;(b) Thông tin tài chính giữa niên độ được lập và trình bày phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(c) Ban Giám đốc đơn vị tin tưởng rằng ảnh hưởng của các sai sót chưa điều chỉnh do kiểm toán viên tổng hợp lại trong quá trình soát xét là không trọng yếu, khi xét riêng lẻ hay tổng hợp lại, đối với tổng thể thông tin tài chính giữa niên độ. Bản tóm tắt các sai sót chưa được điều chỉnh đó được đưa vào hoặc đính kèm theo bản giải trình này;(d) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên tất cả các sự kiện quan trọng liên quan đến gian lận hoặc nghi ngờ gian lận có thể ảnh hưởng đến đơn vị mà Ban Giám đốc đơn vị biết;(e) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên kết quả đánh giá của Ban Giám đốc đơn vị về rủi ro thông tin tài chính giữa niên độ có thể có sai sót trọng yếu do gian lận;(f) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên về tất cả các trường hợp vi phạm pháp luật và các quy định có liên quan mà Ban Giám đốc đơn vị biết là đã xảy ra hoặc có thể xảy ra mà ảnh hưởng của các vi phạm đó cần được xem xét khi lập thông tin tài chính giữa niên độ; (g) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên tất cả các sự kiện quan trọng phát sinh sau ngày kết thúc kỳ kế toán giữa niên độ cho đến ngày lập báo cáo soát xét có thể cần phải điều chỉnh hoặc thuyết minh trong thông tin tài chính giữa niên độ. 35. Kiểm toán viên cần thu thập thêm các giải trình thích hợp liên quan đến các vấn đề mang tính đặc thù của ngành nghề hoặc hoạt động kinh doanh của đơn vị. Ví dụ mẫu thư giải trình của Ban Giám đốc đơn vị được trình bày tại Phụ lục 03 Chuẩn mực này.**
+###**Giải trình của Ban Giám đốc34. Kiểm toán viên phải thu thập giải trình bằng văn bản của Ban Giám đốc đơn vị về việc: (a) Ban Giám đốc đơn vị chịu trách nhiệm về thiết kế và thực hiện kiểm soát nội bộ để ngăn ngừa và phát hiện gian lận và nhầm lẫn;(b) Thông tin tài chính giữa niên độ được lập và trình bày phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(c) Ban Giám đốc đơn vị tin tưởng rằng ảnh hưởng của các sai sót chưa điều chỉnh do kiểm toán viên tổng hợp lại trong quá trình soát xét là không trọng yếu, khi xét riêng lẻ hay tổng hợp lại, đối với tổng thể thông tin tài chính giữa niên độ. Bản tóm tắt các sai sót chưa được điều chỉnh đó được đưa vào hoặc đính kèm theo bản giải trình này;(d) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên tất cả các sự kiện quan trọng liên quan đến gian lận hoặc nghi ngờ gian lận có thể ảnh hưởng đến đơn vị mà Ban Giám đốc đơn vị biết;(e) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên kết quả đánh giá của Ban Giám đốc đơn vị về rủi ro thông tin tài chính giữa niên độ có thể có sai sót trọng yếu do gian lận;(f) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên về tất cả các trường hợp vi phạm pháp luật và các quy định có liên quan mà Ban Giám đốc đơn vị biết là đã xảy ra hoặc có thể xảy ra mà ảnh hưởng của các vi phạm đó cần được xem xét khi lập thông tin tài chính giữa niên độ; (g) Ban Giám đốc đơn vị đã thông báo với kiểm toán viên tất cả các sự kiện quan trọng phát sinh sau ngày kết thúc kỳ kế toán giữa niên độ cho đến ngày lập báo cáo soát xét có thể cần phải điều chỉnh hoặc thuyết minh trong thông tin tài chính giữa niên độ. 35. Kiểm toán viên cần thu thập thêm các giải trình thích hợp liên quan đến các vấn đề mang tính đặc thù của ngành nghề hoặc hoạt động kinh doanh của đơn vị. Ví dụ mẫu thư giải trình của Ban Giám đốc đơn vị được trình bày tại Phụ lục 03 Chuẩn mực này.**
 
-### **Trách nhiệm của kiểm toán viên đối với thông tin đính kèm *thông tin tài chính giữa niên độ đã được soát xét*36. Kiểm toán viên phải xem xét các thông tin khác đính kèm thông tin tài chính giữa niên độ để xem xét liệu có thông tin nào trong đó thiếu nhất quán một cách trọng yếu với thông tin tài chính giữa niên độ hay không. Nếu phát hiện một điểm thiếu nhất quán trọng yếu, kiểm toán viên phải xem xét liệu phải sửa đổi thông tin tài chính giữa niên độ hay phải sửa đổi thông tin khác đính kèm. Trường hợp phải sửa đổi thông tin tài chính giữa niên độ nhưng Ban Giám đốc đơn vị từ chối thực hiện việc sửa đổi đó, thì kiểm toán viên phải xem xét các ảnh hưởng đối với báo cáo soát xét. Trường hợp phải sửa đổi thông tin khác đính kèm nhưng Ban Giám đốc đơn vị từ chối thực hiện việc sửa đổi, thì kiểm toán viên phải cân nhắc việc đưa thêm vào báo cáo soát xét một đoạn mô tả điểm thiếu nhất quán trọng yếu đó, hoặc thực hiện các giải pháp khác, như ngừng phát hành báo cáo soát xét hoặc rút khỏi hợp đồng soát xét. Ví dụ, Ban Giám đốc đơn vị có thể trình bày chỉ tiêu lợi nhuận tích cực hơn, nổi bật hơn so với thông tin tài chính giữa niên độ mà không giải thích rõ ràng, hoặc sai lệch không giải thích được với thông tin tài chính giữa niên độ. 37. Nếu nhận thấy vấn đề khiến kiểm toán viên cho rằng trên thực tế các thông tin khác có chứa đựng sai sót trọng yếu, thì kiểm toán viên phải thảo luận vấn đề đó với Ban Giám đốc đơn vị. Trong khi xem xét các thông tin khác nhằm phát hiện các điểm thiếu nhất quán trọng yếu, kiểm toán viên có thể nhận thấy vấn đề rõ ràng có sai sót trọng yếu (các thông tin không liên quan đến thông tin tài chính giữa niên độ bị phản ánh hoặc trình bày sai). Khi thảo luận vấn đề đó với Ban Giám đốc đơn vị, kiểm toán viên phải xem xét tính hợp lệ của các thông tin khác đó và phản hồi của Ban Giám đốc đơn vị đối với các câu hỏi của kiểm toán viên, xem có tồn tại sự khác biệt về xét đoán hoặc ý kiến hay không và xem có nên yêu cầu Ban Giám đốc đơn vị tham khảo ý kiến tư vấn của bên thứ ba có năng lực phù hợp để xử lý sai sót đó hay không. Nếu cần phải điều chỉnh một sai sót trọng yếu và Ban Giám đốc đơn vị từ chối thực hiện điều đó, kiểm toán viên phải cân nhắc việc thực hiện các biện pháp khác phù hợp, như thông báo với Ban quản trị đơn vị và tham khảo ý kiến của chuyên gia tư vấn pháp luật.**
+###**Trách nhiệm của kiểm toán viên đối với thông tin đính kèm *thông tin tài chính giữa niên độ đã được soát xét*36. Kiểm toán viên phải xem xét các thông tin khác đính kèm thông tin tài chính giữa niên độ để xem xét liệu có thông tin nào trong đó thiếu nhất quán một cách trọng yếu với thông tin tài chính giữa niên độ hay không. Nếu phát hiện một điểm thiếu nhất quán trọng yếu, kiểm toán viên phải xem xét liệu phải sửa đổi thông tin tài chính giữa niên độ hay phải sửa đổi thông tin khác đính kèm. Trường hợp phải sửa đổi thông tin tài chính giữa niên độ nhưng Ban Giám đốc đơn vị từ chối thực hiện việc sửa đổi đó, thì kiểm toán viên phải xem xét các ảnh hưởng đối với báo cáo soát xét. Trường hợp phải sửa đổi thông tin khác đính kèm nhưng Ban Giám đốc đơn vị từ chối thực hiện việc sửa đổi, thì kiểm toán viên phải cân nhắc việc đưa thêm vào báo cáo soát xét một đoạn mô tả điểm thiếu nhất quán trọng yếu đó, hoặc thực hiện các giải pháp khác, như ngừng phát hành báo cáo soát xét hoặc rút khỏi hợp đồng soát xét. Ví dụ, Ban Giám đốc đơn vị có thể trình bày chỉ tiêu lợi nhuận tích cực hơn, nổi bật hơn so với thông tin tài chính giữa niên độ mà không giải thích rõ ràng, hoặc sai lệch không giải thích được với thông tin tài chính giữa niên độ. 37. Nếu nhận thấy vấn đề khiến kiểm toán viên cho rằng trên thực tế các thông tin khác có chứa đựng sai sót trọng yếu, thì kiểm toán viên phải thảo luận vấn đề đó với Ban Giám đốc đơn vị. Trong khi xem xét các thông tin khác nhằm phát hiện các điểm thiếu nhất quán trọng yếu, kiểm toán viên có thể nhận thấy vấn đề rõ ràng có sai sót trọng yếu (các thông tin không liên quan đến thông tin tài chính giữa niên độ bị phản ánh hoặc trình bày sai). Khi thảo luận vấn đề đó với Ban Giám đốc đơn vị, kiểm toán viên phải xem xét tính hợp lệ của các thông tin khác đó và phản hồi của Ban Giám đốc đơn vị đối với các câu hỏi của kiểm toán viên, xem có tồn tại sự khác biệt về xét đoán hoặc ý kiến hay không và xem có nên yêu cầu Ban Giám đốc đơn vị tham khảo ý kiến tư vấn của bên thứ ba có năng lực phù hợp để xử lý sai sót đó hay không. Nếu cần phải điều chỉnh một sai sót trọng yếu và Ban Giám đốc đơn vị từ chối thực hiện điều đó, kiểm toán viên phải cân nhắc việc thực hiện các biện pháp khác phù hợp, như thông báo với Ban quản trị đơn vị và tham khảo ý kiến của chuyên gia tư vấn pháp luật.**
 
-### **Trao đổi thông tin38. Khi soát xét thông tin tài chính giữa niên độ nếu nhận thấy vấn đề khiến kiểm toán viên cho rằng cần phải điều chỉnh trọng yếu thông tin tài chính giữa niên độ để cho thông tin tài chính giữa niên độ này được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, thì kiểm toán viên phải thông báo vấn đề này ngay khi có thể với cấp quản lý phù hợp.**
+###**Trao đổi thông tin38. Khi soát xét thông tin tài chính giữa niên độ nếu nhận thấy vấn đề khiến kiểm toán viên cho rằng cần phải điều chỉnh trọng yếu thông tin tài chính giữa niên độ để cho thông tin tài chính giữa niên độ này được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, thì kiểm toán viên phải thông báo vấn đề này ngay khi có thể với cấp quản lý phù hợp.**
 
-39. **Theo xét đoán của kiểm toán viên, khi Ban Giám đốc đơn vị không có phản hồi thích hợp trong thời gian hợp lý, kiểm toán viên phải thông báo **bằng lời hoặc văn bản** cho Ban quản trị đơn vị** ngay khi có thể. Quyết định của kiểm toán viên về việc thông báo bằng lời hay bằng văn bản chịu ảnh hưởng bởi các yếu tố như bản chất, tính nhạy cảm và tầm quan trọng của vấn đề cần thông báo cũng như thời điểm thông báo. Nếu thông tin được thông báo bằng lời, kiểm toán viên phải ghi lại việc thông báo đó.
+39.**Theo xét đoán của kiểm toán viên, khi Ban Giám đốc đơn vị không có phản hồi thích hợp trong thời gian hợp lý, kiểm toán viên phải thông báo **bằng lời hoặc văn bản** cho Ban quản trị đơn vị** ngay khi có thể. Quyết định của kiểm toán viên về việc thông báo bằng lời hay bằng văn bản chịu ảnh hưởng bởi các yếu tố như bản chất, tính nhạy cảm và tầm quan trọng của vấn đề cần thông báo cũng như thời điểm thông báo. Nếu thông tin được thông báo bằng lời, kiểm toán viên phải ghi lại việc thông báo đó.**40. Theo xét đoán của kiểm toán viên, khi Ban quản trị đơn vị không có phản hồi thích hợp trong thời gian hợp lý, kiểm toán viên phải xem xét:(a) Liệu có phải đưa ra kết luận không phải là kết luận chấp nhận toàn phần hay không; hoặc(b) Khả năng rút khỏi hợp đồng soát xét; (c) Khả năng rút khỏi hợp đồng kiểm toán báo cáo tài chính năm. **
 
-**40. Theo xét đoán của kiểm toán viên, khi Ban quản trị đơn vị không có phản hồi thích hợp trong thời gian hợp lý, kiểm toán viên phải xem xét:(a) Liệu có phải đưa ra kết luận không phải là kết luận chấp nhận toàn phần hay không; hoặc(b) Khả năng rút khỏi hợp đồng soát xét; (c) Khả năng rút khỏi hợp đồng kiểm toán báo cáo tài chính năm. **
+41.**Khi soát xét thông tin tài chính giữa niên độ, nếu nhận thấy vấn đề khiến kiểm toán viên cho rằng có gian lận hoặc đơn vị được soát xét có vi phạm pháp luật và các quy định có liên quan, kiểm toán viên phải thông báo vấn đề này ngay khi có thể với cấp quản lý phù hợp. **Việc xác địnhcấp quản lý nào là phù hợp phụ thuộc vào khả năng có sự thông đồng hoặc tham gia của thành viên cấp quản lý đối với gian lận. Kiểm toán viên cũng phải xem xét sự cần thiết phải báo cáo các vấn đề đó với Ban quản trị và xem xét ảnh hưởng đối với cuộc soát xét.**42. Kiểm toán viên phải thông báo với Ban quản trị đơn vị các vấn đề mà họ quan tâm phát sinh từ cuộc soát xét thông tin tài chính giữa niên độ. Nếu sau khi thực hiện soát xét thông tin tài chính giữa niên độ, kiểm toán viên biết được các vấn đề mà theo ý kiến của kiểm toán viên là quan trọng và liên quan đến việc Ban quản trị đơn vị giám sát quy trình lập, trình bày và thuyết minh báo cáo tài chính thì kiểm toán viên phải thông báo các vấn đề này với Ban quản trị đơn vị.**
 
-41. **Khi soát xét thông tin tài chính giữa niên độ, nếu nhận thấy vấn đề khiến kiểm toán viên cho rằng có gian lận hoặc đơn vị được soát xét có vi phạm pháp luật và các quy định có liên quan, kiểm toán viên phải thông báo vấn đề này ngay khi có thể với cấp quản lý phù hợp. **Việc xác địnhcấp quản lý nào là phù hợp phụ thuộc vào khả năng có sự thông đồng hoặc tham gia của thành viên cấp quản lý đối với gian lận. Kiểm toán viên cũng phải xem xét sự cần thiết phải báo cáo các vấn đề đó với Ban quản trị và xem xét ảnh hưởng đối với cuộc soát xét.
-
-**42. Kiểm toán viên phải thông báo với Ban quản trị đơn vị các vấn đề mà họ quan tâm phát sinh từ cuộc soát xét thông tin tài chính giữa niên độ. Nếu sau khi thực hiện soát xét thông tin tài chính giữa niên độ, kiểm toán viên biết được các vấn đề mà theo ý kiến của kiểm toán viên là quan trọng và liên quan đến việc Ban quản trị đơn vị giám sát quy trình lập, trình bày và thuyết minh báo cáo tài chính thì kiểm toán viên phải thông báo các vấn đề này với Ban quản trị đơn vị.**
-
-### **Báo cáo nội dung, phạm vi và kết quả soát xét thông tin tài chính giữa niên độ43. Kiểm toán viên phải phát hành báo cáo soát xét bằng văn bản, gồm:(a) *Số hiệu và* tiêu đề thích hợp;(b) Người nhận báo cáo soát xét, tùy theo yêu cầu của hợp đồng soát xét;(c) Xác định thông tin tài chính giữa niên độ đã được soát xét, bao gồm tên của từng báo cáo trong bộ báo cáo tài chính đầy đủ hoặc tóm lược, ngày lập báo cáo và kỳ báo cáo liên quan của thông tin tài chính giữa niên độ;(d) Nếu thông tin tài chính giữa niên độ bao gồm một bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý, thì báo cáo soát xét phải trình bày rõ rằng Ban Giám đốc đơn vị chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý thông tin tài chính giữa niên độ phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(e) Trong các trường hợp khác, báo cáo soát xét phải trình bày rõ rằng Ban Giám đốc đơn vị chịu trách nhiệm về việc lập và trình bày thông tin tài chính giữa niên độ phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(f) Một đoạn trình bày về việc kiểm toán viên chịu trách nhiệm đưa ra kết luận về thông tin tài chính giữa niên độ dựa trên kết quả soát xét;(g) Một đoạn trình bày về công việc soát xét thông tin tài chính giữa niên độ được thực hiện theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, và công việc soát xét này bao gồm thực hiện phỏng vấn, chủ yếu là phỏng vấn những người chịu trách nhiệm về các vấn đề tài chính, kế toán, và thực hiện các thủ tục phân tích và thủ tục soát xét khác;(h) Một đoạn trình bày về phạm vi của cuộc soát xét sẽ hẹp hơn đáng kể so với phạm vi cuộc kiểm toán báo cáo tài chính được thực hiện theo các chuẩn mực kiểm toán Việt Nam nên không thể cho phép kiểm toán viên đạt được sự đảm bảo rằng kiểm toán viên sẽ biết được toàn bộ các vấn đề trọng yếu có thể được phát hiện như trong một cuộc kiểm toán và do đó kiểm toán viên không đưa ra ý kiến kiểm toán;(i) Nếu thông tin tài chính giữa niên độ bao gồm một bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý, thì báo cáo soát xét sẽ bao gồm kết luận về việc liệu kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không (nếu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng được đề cập đến trong kết luận của kiểm toán viên không phải là *các chuẩn mực kế toán Việt Nam, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định có liên quan đến việc lập và trình bày báo cáo tài chính của Việt Nam hoặc* chuẩn mực lập và trình bày báo cáo tài chính quốc tế do Uỷ ban Chuẩn mực Kế toán Quốc tế ban hành hay các chuẩn mực kế toán công quốc tế do Uỷ ban Chuẩn mực Kế toán Công Quốc tế ban hành, kết luận của kiểm toán viên phải chỉ rõ nước ban hành ra khuôn khổ về lập và trình bày báo cáo tài chính đó);(j) Trong các trường hợp khác, kết luận về việc liệu kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không (nếu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng được đề cập đến trong kết luận của kiểm toán viên không phải là *các chuẩn mực kế toán Việt Nam, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định có liên quan đến việc lập và trình bày báo cáo tài chính của Việt Nam hoặc* chuẩn mực lập và trình bày báo cáo tài chính quốc tế do Uỷ ban Chuẩn mực Kế toán Quốc tế ban hành hay các chuẩn mực kế toán công quốc tế do Uỷ ban Chuẩn mực Kế toán Công Quốc tế ban hành, kết luận của kiểm toán viên phải chỉ rõ nước ban hành ra khuôn khổ về lập và trình bày báo cáo tài chính đó);(k) Ngày lập báo cáo;(l) Tên và địa chỉ doanh nghiệp kiểm toán;(m) Chữ ký, họ và tên kiểm toán viên và đóng dấu:*** Thực hiện theo quy định và hướng dẫn về chữ ký, họ và tên của kiểm toán viên và đóng dấu tại đoạn 86(l) và A132 của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2400 – Dịch vụ soát xét báo cáo tài chính quá khứ.*
+###**Báo cáo nội dung, phạm vi và kết quả soát xét thông tin tài chính giữa niên độ43. Kiểm toán viên phải phát hành báo cáo soát xét bằng văn bản, gồm:(a) *Số hiệu và* tiêu đề thích hợp;(b) Người nhận báo cáo soát xét, tùy theo yêu cầu của hợp đồng soát xét;(c) Xác định thông tin tài chính giữa niên độ đã được soát xét, bao gồm tên của từng báo cáo trong bộ báo cáo tài chính đầy đủ hoặc tóm lược, ngày lập báo cáo và kỳ báo cáo liên quan của thông tin tài chính giữa niên độ;(d) Nếu thông tin tài chính giữa niên độ bao gồm một bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý, thì báo cáo soát xét phải trình bày rõ rằng Ban Giám đốc đơn vị chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý thông tin tài chính giữa niên độ phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(e) Trong các trường hợp khác, báo cáo soát xét phải trình bày rõ rằng Ban Giám đốc đơn vị chịu trách nhiệm về việc lập và trình bày thông tin tài chính giữa niên độ phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng;(f) Một đoạn trình bày về việc kiểm toán viên chịu trách nhiệm đưa ra kết luận về thông tin tài chính giữa niên độ dựa trên kết quả soát xét;(g) Một đoạn trình bày về công việc soát xét thông tin tài chính giữa niên độ được thực hiện theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, và công việc soát xét này bao gồm thực hiện phỏng vấn, chủ yếu là phỏng vấn những người chịu trách nhiệm về các vấn đề tài chính, kế toán, và thực hiện các thủ tục phân tích và thủ tục soát xét khác;(h) Một đoạn trình bày về phạm vi của cuộc soát xét sẽ hẹp hơn đáng kể so với phạm vi cuộc kiểm toán báo cáo tài chính được thực hiện theo các chuẩn mực kiểm toán Việt Nam nên không thể cho phép kiểm toán viên đạt được sự đảm bảo rằng kiểm toán viên sẽ biết được toàn bộ các vấn đề trọng yếu có thể được phát hiện như trong một cuộc kiểm toán và do đó kiểm toán viên không đưa ra ý kiến kiểm toán;(i) Nếu thông tin tài chính giữa niên độ bao gồm một bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý, thì báo cáo soát xét sẽ bao gồm kết luận về việc liệu kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không (nếu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng được đề cập đến trong kết luận của kiểm toán viên không phải là *các chuẩn mực kế toán Việt Nam, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định có liên quan đến việc lập và trình bày báo cáo tài chính của Việt Nam hoặc* chuẩn mực lập và trình bày báo cáo tài chính quốc tế do Uỷ ban Chuẩn mực Kế toán Quốc tế ban hành hay các chuẩn mực kế toán công quốc tế do Uỷ ban Chuẩn mực Kế toán Công Quốc tế ban hành, kết luận của kiểm toán viên phải chỉ rõ nước ban hành ra khuôn khổ về lập và trình bày báo cáo tài chính đó);(j) Trong các trường hợp khác, kết luận về việc liệu kiểm toán viên có nhận thấy vấn đề gì khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không (nếu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng được đề cập đến trong kết luận của kiểm toán viên không phải là *các chuẩn mực kế toán Việt Nam, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định có liên quan đến việc lập và trình bày báo cáo tài chính của Việt Nam hoặc* chuẩn mực lập và trình bày báo cáo tài chính quốc tế do Uỷ ban Chuẩn mực Kế toán Quốc tế ban hành hay các chuẩn mực kế toán công quốc tế do Uỷ ban Chuẩn mực Kế toán Công Quốc tế ban hành, kết luận của kiểm toán viên phải chỉ rõ nước ban hành ra khuôn khổ về lập và trình bày báo cáo tài chính đó);(k) Ngày lập báo cáo;(l) Tên và địa chỉ doanh nghiệp kiểm toán;(m) Chữ ký, họ và tên kiểm toán viên và đóng dấu:*** Thực hiện theo quy định và hướng dẫn về chữ ký, họ và tên của kiểm toán viên và đóng dấu tại đoạn 86(l) và A132 của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2400 – Dịch vụ soát xét báo cáo tài chính quá khứ.*
 
 Các mẫu báo cáo soát xét được hướng dẫn tại Phụ lục 04 Chuẩn mực này.
 
@@ -2555,19 +2475,19 @@ Các mẫu báo cáo soát xét được hướng dẫn tại Phụ lục 04 Chu
 
 ### **Không tuân thủ khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng**
 
-45. **Kiểm toán viên phải đưa ra kết luận không phải là kết luận chấp nhận toàn phần (ngoại trừ hoặc trái ngược) khi kiểm toán viên nhận thấy có vấn đề khiến kiểm toán viên cho rằng phải điều chỉnh trọng yếu thông tin tài chính giữa niên độ để thông tin tài chính giữa niên độ được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.**
+45.**Kiểm toán viên phải đưa ra kết luận không phải là kết luận chấp nhận toàn phần (ngoại trừ hoặc trái ngược) khi kiểm toán viên nhận thấy có vấn đề khiến kiểm toán viên cho rằng phải điều chỉnh trọng yếu thông tin tài chính giữa niên độ để thông tin tài chính giữa niên độ được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.**
 
 46. Nếu kiểm toán viên nhận thấy có các vấn đề khiến kiểm toán viên cho rằng thông tin tài chính giữa niên độ chịu hoặc có thể chịu ảnh hưởng trọng yếu bởi một trường hợp không tuân thủ khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, và Ban Giám đốc đơn vị không điều chỉnh thông tin tài chính giữa niên độ, thì kiểm toán viên sẽ phải sửa đổi báo cáo soát xét. Nội dung sửa đổi mô tả tính chất của việc không tuân thủ và, nếu có thể, nêu các ảnh hưởng đối với thông tin tài chính giữa niên độ. Nếu thông tin mà kiểm toán viên cho là cần thiết phải thuyết minh đầy đủ không được bao hàm trong thông tin tài chính giữa niên độ thì kiểm toán viên phải sửa đổi báo cáo soát xét và, nếu có thể, đưa thông tin cần thiết đó vào báo cáo soát xét. Việc sửa đổi báo cáo soát xét thông thường được thực hiện bằng cách bổ sung một đoạn giải thích cho báo cáo soát xét, và đưa ra kết luận ngoại trừ. Các mẫu báo cáo soát xét cho kết luận ngoại trừ được trình bày tại Phụ lục 05 Chuẩn mực này.
 
 47. Khi ảnh hưởng của việc không tuân thủ khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng có tính trọng yếu và lan tỏa đối với thông tin tài chính giữa niên độ tới mức kiểm toán viên kết luận rằng kết luận ngoại trừ là không đủ để thể hiện bản chất sai sót trọng yếu hoặc không đầy đủ của thông tin tài chính giữa niên độ, kiểm toán viên phải đưa ra kết luận trái ngược. Mẫu báo cáo soát xét cho kết luận trái ngược được hướng dẫn tại Phụ lục 07 Chuẩn mực này.
 
-### **Giới hạn về phạm vi**
+###**Giới hạn về phạm vi**
 
 48. Giới hạn về phạm vi thường cản trở kiểm toán viên hoàn thành công việc soát xét.
 
-49. **Khi kiểm toán viên không thể hoàn thành được công việc soát xét, kiểm toán viên phải thông báo bằng văn bản cho cấp quản lý phù hợp và Ban quản trị đơn vị về lý do không thể hoàn thành được công việc soát xét và xem xét xem liệu có thích hợp để phát hành báo cáo soát xét hay không.**
+49.**Khi kiểm toán viên không thể hoàn thành được công việc soát xét, kiểm toán viên phải thông báo bằng văn bản cho cấp quản lý phù hợp và Ban quản trị đơn vị về lý do không thể hoàn thành được công việc soát xét và xem xét xem liệu có thích hợp để phát hành báo cáo soát xét hay không.**
 
-### **Giới hạn về phạm vi do Ban Giám đốc đơn vị áp đặt**
+###**Giới hạn về phạm vi do Ban Giám đốc đơn vị áp đặt**
 
 50. Kiểm toán viên không chấp nhận hợp đồng soát xét thông tin tài chính giữa niên độ nếu sự hiểu biết sơ bộ của kiểm toán viên về các tình huống của hợp đồng soát xét cho thấy rằng kiểm toán viên sẽ không thể hoàn thành được công việc soát xét do có giới hạn về phạm vi soát xét của kiểm toán viên do Ban Giám đốc đơn vị áp đặt.
 
@@ -2575,27 +2495,27 @@ Các mẫu báo cáo soát xét được hướng dẫn tại Phụ lục 04 Chu
 
 52. Kiểm toán viên cũng phải xem xét xem liệu các quy định pháp luật có yêu cầu kiểm toán viên phải phát hành báo cáo soát xét hay không và nếu có kiểm toán viên sẽ từ chối đưa ra kết luận và nêu trong báo cáo soát xét lý do không thể hoàn thành công việc soát xét. Tuy nhiên, nếu kiểm toán viên nhận thấy có vấn đề khiến kiểm toán viên cho rằng cần thiết phải điều chỉnh trọng yếu thông tin tài chính giữa niên độ để thông tin tài chính giữa niên độ được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, thì kiểm toán viên cũng phải trình bày các vấn đề đó trong báo cáo soát xét.
 
-### **Các giới hạn khác về phạm vi**
+###**Các giới hạn khác về phạm vi**
 
 53. Ngoài giới hạn về phạm vi do Ban Giám đốc đơn vị áp đặt, giới hạn về phạm vi còn có thể phát sinh do các tình huống khác. Trường hợp như vậy, kiểm toán viên thường không thể hoàn thành công việc soát xét và đưa ra kết luận theo hướng dẫn tại đoạn 51 - 52 Chuẩn mực này. Tuy nhiên, có thể xảy ra một số ít trường hợp khi phạm vi công việc của kiểm toán viên bị giới hạn ở một hoặc một số vấn đề cụ thể, mà theo xét đoán của kiểm toán viên vấn đề đó mặc dù mang tính trọng yếu nhưng không lan tỏa đối với thông tin tài chính giữa niên độ. Trường hợp đó, kiểm toán viên phải đưa ra kết luận ngoại trừ và nêu rõ rằng, ngoại trừ vấn đề được trình bày trong đoạn giải thích của báo cáo soát xét thì công việc soát xét đã được thực hiện phù hợp với Chuẩn mực này. Các mẫu báo cáo soát xét cho kết luận ngoại trừ được trình bày tại Phụ lục 06 Chuẩn mực này.
 
 54. Kiểm toán viên có thể đã đưa ra ý kiến ngoại trừ trong cuộc kiểm toán báo cáo tài chính năm trước liền kề do có giới hạn về phạm vi kiểm toán. Kiểm toán viên phải xem xét xem liệu giới hạn về phạm vi đó có còn tồn tại hay không và nếu còn thì có ảnh hưởng như thế nào tới báo cáo soát xét.
 
-### **Hoạt động liên tục và yếu tố không chắc chắn trọng yếu**
+###**Hoạt động liên tục và yếu tố không chắc chắn trọng yếu**
 
 55. Trong một số trường hợp, đoạn “Vấn đề cần nhấn mạnh” có thể được bổ sung vào báo cáo soát xét để lưu ý tới một vấn đề đã được đưa vào và trình bày kỹ hơn trong phần thuyết minh thông tin tài chính giữa niên độ mà không ảnh hưởng tới kết luận của kiểm toán viên. Đoạn “Vấn đề cần nhấn mạnh” này được đặt sau đoạn kết luận và nêu rõ rằng kết luận không bị ảnh hưởng bởi vấn đề đã nêu.
 
-56. **Nếu nội dung thuyết minh đã được trình bày đầy đủ trong thông tin tài chính giữa niên độ, kiểm toán viên phải bổ sung đoạn “Vấn đề cần nhấn mạnh” vào báo cáo soát xét để lưu ý tới yếu tố không chắc chắn trọng yếu liên quan đến một sự kiện hoặc điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị. **
+56.**Nếu nội dung thuyết minh đã được trình bày đầy đủ trong thông tin tài chính giữa niên độ, kiểm toán viên phải bổ sung đoạn “Vấn đề cần nhấn mạnh” vào báo cáo soát xét để lưu ý tới yếu tố không chắc chắn trọng yếu liên quan đến một sự kiện hoặc điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị. **
 
 57. Kiểm toán viên có thể đã đưa vào báo cáo kiểm toán hoặc báo cáo soát xét kỳ trước đoạn “Vấn đề cần nhấn mạnh” để lưu ý tới yếu tố không chắc chắn trọng yếu liên quan đến một sự kiện hoặc điều kiện đó có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị. Nếu yếu tố không chắc chắn trọng yếu vẫn tồn tại và nội dung thuyết minh được trình bày đầy đủ trong thông tin tài chính giữa niên độ, kiểm toán viên phải bổ sung đoạn “Vấn đề cần nhấn mạnh” về yếu tố không chắc chắn trọng yếu vẫn tiếp tục tồn tại đó vào báo cáo soát xét về thông tin tài chính giữa niên độ kỳ hiện tại.
 
 58. Nếu sau khi phỏng vấn hoặc thực hiện các thủ tục soát xét khác, kiểm toán viên phát hiện thấy có yếu tố không chắc chắn trọng yếu liên quan đến một sự kiện hoặc điều kiện có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị, và nội dung thuyết minh được trình bày đầy đủ về điều này trong thông tin tài chính giữa niên độ, thì kiểm toán viên phải bổ sung đoạn “Vấn đề cần nhấn mạnh” vào báo cáo soát xét.
 
-59. **Nếu yếu tố không chắc chắn trọng yếu dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị không được thuyết minh đầy đủ trong thông tin tài chính giữa niên độ, kiểm toán viên phải đưa ra kết luận ngoại trừ hoặc trái ngược, tùy theo từng trường hợp. Báo cáo soát xét cần trình bày rõ yếu tố không chắc chắn trọng yếu đó.**
+59.**Nếu yếu tố không chắc chắn trọng yếu dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị không được thuyết minh đầy đủ trong thông tin tài chính giữa niên độ, kiểm toán viên phải đưa ra kết luận ngoại trừ hoặc trái ngược, tùy theo từng trường hợp. Báo cáo soát xét cần trình bày rõ yếu tố không chắc chắn trọng yếu đó.**
 
-60. **Kiểm toán viên phải xem xét bổ sung đoạn “Vấn đề cần nhấn mạnh” về yếu tố không chắc chắn trọng yếu mà kiểm toán viên phát hiện được vào báo cáo soát xét. Yếu tố không chắc chắn trọng yếu đó không liên quan đến khả năng hoạt động liên tục, nhưng kết quả của nó phụ thuộc vào các sự kiện trong tương lai và có thể ảnh hưởng tới thông tin tài chính giữa niên độ.**
+60.**Kiểm toán viên phải xem xét bổ sung đoạn “Vấn đề cần nhấn mạnh” về yếu tố không chắc chắn trọng yếu mà kiểm toán viên phát hiện được vào báo cáo soát xét. Yếu tố không chắc chắn trọng yếu đó không liên quan đến khả năng hoạt động liên tục, nhưng kết quả của nó phụ thuộc vào các sự kiện trong tương lai và có thể ảnh hưởng tới thông tin tài chính giữa niên độ.**
 
-### **Các yếu tố cần xem xét khác**
+###**Các yếu tố cần xem xét khác**
 
 61. Các điều khoản của hợp đồng soát xét bao gồm sự chấp thuận của Ban Giám đốc đơn vị rằng trường hợp có bất kỳ tài liệu nào có chứa đựng thông tin tài chính giữa niên độ và thể hiện rằng thông tin tài chính giữa niên độ đó đã được kiểm toán viên của đơn vị soát xét, thì tài liệu đó phải đính kèm báo cáo soát xét. Nếu Ban Giám đốc không đính kèm báo cáo soát xét vào tài liệu đó, kiểm toán viên nên xem xét việc tham khảo ý kiến chuyên gia tư vấn pháp luật để xác định hành động thích hợp.
 
@@ -2603,11 +2523,11 @@ Các mẫu báo cáo soát xét được hướng dẫn tại Phụ lục 04 Chu
 
 63. Thông tin tài chính giữa niên độ bao gồm một bộ báo cáo tài chính tóm lược thì không nhất thiết phải chứa đựng toàn bộ thông tin của bộ báo cáo tài chính đầy đủ, mà chỉ giải thích các sự kiện, các biến động có ảnh hưởng đáng kể đến hiểu biết của kiểm toán viên về những thay đổi trong tình hình tài chính và kết quả hoạt động kinh doanh của đơn vị kể từ ngày kết thúc kỳ kế toán năm. Lý do là vì người sử dụng thông tin tài chính giữa niên độ có thể được tiếp cận với báo cáo tài chính đã được kiểm toán của năm trước liền kề, như trường hợp các tổ chức niêm yết. Trường hợp khác, kiểm toán viên cần thảo luận với Ban Giám đốc đơn vị về sự cần thiết phải nêu rõ trong thông tin tài chính giữa niên độ về việc thông tin tài chính giữa niên độ cần được đọc đồng thời với các báo cáo tài chính đã được kiểm toán của năm trước liền kề. Nếu không nêu rõ như vậy, kiểm toán viên cần xem xét xem liệu thông tin tài chính giữa niên độ có bị hiểu sai lệch trong các tình huống cụ thể hay không và điều đó có ảnh hưởng đối với báo cáo soát xét hay không.
 
-### **Tài liệu, hồ sơ soát xét**
+###**Tài liệu, hồ sơ soát xét**
 
-64. **Kiểm toán viên phải lập tài liệu, hồ sơ soát xét đầy đủ và phù hợp để làm cơ sở cho kết luận của kiểm toán viên và để cung cấp bằng chứng về công việc soát xét đã được thực hiện phù hợp với Chuẩn mực này, pháp luật và các quy định có liên quan.** Tài liệu, hồ sơ soát xét cho phép một kiểm toán viên có kinh nghiệm không tham gia hợp đồng soát xét có thể hiểu được nội dung, lịch trình và phạm vi các cuộc phỏng vấn đã thực hiện, thủ tục phân tích và thủ tục soát xét khác đã được áp dụng, các thông tin thu thập được, và bất cứ vấn đề trọng yếu nào cũng như việc giải quyết các vấn đề đó trong quá trình thực hiện công việc soát xét.
+64.**Kiểm toán viên phải lập tài liệu, hồ sơ soát xét đầy đủ và phù hợp để làm cơ sở cho kết luận của kiểm toán viên và để cung cấp bằng chứng về công việc soát xét đã được thực hiện phù hợp với Chuẩn mực này, pháp luật và các quy định có liên quan.** Tài liệu, hồ sơ soát xét cho phép một kiểm toán viên có kinh nghiệm không tham gia hợp đồng soát xét có thể hiểu được nội dung, lịch trình và phạm vi các cuộc phỏng vấn đã thực hiện, thủ tục phân tích và thủ tục soát xét khác đã được áp dụng, các thông tin thu thập được, và bất cứ vấn đề trọng yếu nào cũng như việc giải quyết các vấn đề đó trong quá trình thực hiện công việc soát xét.
 
-### **Lưu ý khi soát xét thông tin tài chính giữa niên độ của các đơn vị trong lĩnh vực công**
+###**Lưu ý khi soát xét thông tin tài chính giữa niên độ của các đơn vị trong lĩnh vực công**
 
 *65. Đoạn 10 Chuẩn mực này quy định doanh nghiệp kiểm toán và khách hàng phải thỏa thuận các điều khoản của hợp đồng soát xét. Đoạn 11 Chuẩn mực này hướng dẫn về hợp đồng soát xét để tránh sự hiểu nhầm về nội dung của dịch vụ và cụ thể là hiểu nhầm mục đích, phạm vi soát xét, trách nhiệm của Ban Giám đốc đơn vị, trách nhiệm của kiểm toán viên và doanh nghiệp kiểm toán, mức độ đảm bảo đạt được cũng như nội dung và hình thức của báo cáo. Pháp luật và các quy định điều chỉnh hợp đồng soát xét trong lĩnh vực công thông thường có thể có các quy định đặc thù riêng trong việc thực hiện hợp đồng dịch vụ soát xét, do đó, hợp đồng soát xét có thể không được sử dụng phổ biến trong lĩnh vực công. Tuy nhiên, hợp đồng soát xét có các nội dung quy định trong đoạn 11 Chuẩn mực này có thể là hữu ích cho cả doanh nghiệp kiểm toán cũng như khách hàng trong lĩnh vực công. Do đó, doanh nghiệp kiểm toán cần xem xét và thỏa thuận với khách hàng trong lĩnh vực công về các điều khoản của hợp đồng dịch vụ soát xét dưới hình thức hợp đồng soát xét. *
 
@@ -2635,11 +2555,11 @@ Các mẫu báo cáo soát xét được hướng dẫn tại Phụ lục 04 Chu
 
 (Hướng dẫn đoạn 10 và đoạn 11 Chuẩn mực này)
 
-### **MẪU HỢP ĐỒNG SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ**
+###**MẪU HỢP ĐỒNG SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ**
 
 Phụ lục này cung cấp ví dụ về mẫu hợp đồng soát xét thông tin tài chính giữa niên độ áp dụng đối với cuộc soát xét báo cáo tài chính cho mục đích chung (được lập phù hợp với các chuẩn mực kế toán Việt Nam (VAS), chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính được áp dụng), minh họa cho các quy định và hướng dẫn trong Chuẩn mực này. Mẫu hợp đồng này cần được thay đổi cho phù hợp với đặc điểm của cuộc soát xét.
 
-### *** * *CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAMĐộc lập - Tự do - Hạnh phúc**
+###*** * *CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAMĐộc lập - Tự do - Hạnh phúc**
 
 *---------o0o---------*
 
@@ -2679,7 +2599,7 @@ Tài khoản số : ……………………………………………………
 
 Tại Ngân hàng : ………………………………………………………………………
 
-**BÊN B: CÔNG TY KIỂM TOÁN XYZNgười đại diện **: ……………………………………………………………………..
+**BÊN B: CÔNG TY KIỂM TOÁN XYZNgười đại diện**: ……………………………………………………………………..
 
 Chức vụ : ………………………………………………………………………
 
@@ -2697,9 +2617,7 @@ Tại Ngân hàng : ……………………………………………………
 
 **ĐIỀU 1: NỘI DUNG HỢP ĐỒNG**
 
-Bên B đồng ý cung cấp cho Bên A dịch vụ soát xét báo cáo tài chính của Bên A**cho kỳ kế toán kết thúc ngày 30/06/20x5, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính. Hợp đồng dịch vụ soát xét của Bên B được thực hiện với mục tiêu đưa ra kết luận về báo cáo tài chính của Bên A.
-
-**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
+Bên B đồng ý cung cấp cho Bên A dịch vụ soát xét báo cáo tài chính của Bên A**cho kỳ kế toán kết thúc ngày 30/06/20x5, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính. Hợp đồng dịch vụ soát xét của Bên B được thực hiện với mục tiêu đưa ra kết luận về báo cáo tài chính của Bên A.**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
 
 *Trách nhiệm của Bên A:*
 
@@ -2741,11 +2659,9 @@ Sau khi kết thúc soát xét, Bên B sẽ cung cấp cho Bên A ...........
 
 Báo cáo soát xét sẽ được lập bằng văn bản, gồm các nội dung theo quy định của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, pháp luật và quy định có liên quan.
 
-Trong trường hợp Bên A dự định phát hành báo cáo soát xét của Bên B dưới bất kỳ dạng tài liệu nào, hoặc phát hành các tài liệu trong đó có các thông tin về báo cáo tài chính đã được soát xét, Ban Giám đốc Bên A đồng ý rằng họ sẽ đính kèm báo cáo soát xét với tài liệu đó và chỉ phổ biến rộng rãi các tài liệu này sau khi có sự đồng ý của Bên B bằng văn bản.
+Trong trường hợp Bên A dự định phát hành báo cáo soát xét của Bên B dưới bất kỳ dạng tài liệu nào, hoặc phát hành các tài liệu trong đó có các thông tin về báo cáo tài chính đã được soát xét, Ban Giám đốc Bên A đồng ý rằng họ sẽ đính kèm báo cáo soát xét với tài liệu đó và chỉ phổ biến rộng rãi các tài liệu này sau khi có sự đồng ý của Bên B bằng văn bản.**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
 
-**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
-
-Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: ................ VND (bằng chữ: ............). **
+Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: ................ VND (bằng chữ: ............).**
 
 Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, ăn ở và phụ phí khác và chưa bao gồm 10% thuế GTGT.
 
@@ -2753,17 +2669,13 @@ Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, 
 
 Phí soát xét sẽ được thanh toán bằng chuyển khoản trực tiếp vào tài khoản của Bên B.
 
-Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật thuế hiện hành.
-
-**ĐIỀU 5: CAM KẾT THỰC HIỆN**
+Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật thuế hiện hành.**ĐIỀU 5: CAM KẾT THỰC HIỆN**
 
 Hai bên cam kết thực hiện tất cả các điều khoản đã ghi trong hợp đồng. Trong quá trình thực hiện, nếu phát sinh vướng mắc, hai bên phải kịp thời thông báo cho nhau để cùng tìm phương án giải quyết. Mọi thay đổi phải được thông báo trực tiếp cho mỗi bên bằng văn bản (hoặc qua email) theo địa chỉ trên đây.
 
 Thời gian hoàn thành dịch vụ soát xét dự kiến là .................. ngày kể từ ngày hợp đồng có hiệu lực (hoặc ngày bắt đầu thực hiện dịch vụ soát xét).
 
-Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.
-
-**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
+Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
 
 Hợp đồng này được lập thành ........... bản (............... bản tiếng Việt và ............. bản tiếng (Anh), mỗi bên giữ ........... bản tiếng Việt và ........... bản tiếng (Anh)), có giá trị như nhau và có hiệu lực kể từ ngày có đủ chữ ký, con dấu của cả hai bên.
 
@@ -2771,8 +2683,8 @@ Hợp đồng này tự động được thanh lý sau khi Bên A và Bên B đ�
 
 | *Đại diện Bên A* | *Đại diện Bên B* |
 | --- | --- |
-| **CÔNG TY …………** | **CÔNG TY KIỂM TOÁN XYZ** |
-| **Giám đốc** | **Giám đốc** |
+| **CÔNG TY …………** |**CÔNG TY KIỂM TOÁN XYZ** |
+|**Giám đốc** |**Giám đốc** |
 | *(Chữ ký, họ và tên, đóng dấu)* | *(Chữ ký, họ và tên, đóng dấu)* |
 
 ***Ghi chú:** (*) Hợp đồng soát xét này áp dụng cho trường hợp ký riêng hợp đồng kiểm toán báo cáo tài chính năm và hợp đồng soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện. Trường hợp khi ký hợp đồng kiểm toán báo cáo tài chính năm đã xác định dịch vụ soát xét thông tin tài chính giữa niên độ thì có thể bổ sung một cách phù hợp nội dung của dịch vụ soát xét này cùng trên hợp đồng kiểm toán báo cáo tài chính năm.*
@@ -2781,7 +2693,7 @@ Hợp đồng này tự động được thanh lý sau khi Bên A và Bên B đ�
 
 Mẫu dưới đây hướng dẫn các điểm cần xem xét theo quy định tại đoạn 10 Chuẩn mực này và có thể được thay đổi phù hợp với từng trường hợp cụ thể.
 
-### *** * *THƯ THỎA THUẬN SOÁT XÉT BÁO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ*Kính gửi***: [Ban Giám đốc Công ty ABC]
+###*** * *THƯ THỎA THUẬN SOÁT XÉT BÁO CÁO TÀI CHÍNH GIỮA NIÊN ĐỘ*Kính gửi***: [Ban Giám đốc Công ty ABC]
 
 Chúng tôi gửi thư này nhằm xác nhận hiểu biết của chúng tôi về các điều khoản và mục tiêu của dịch vụ soát xét báo cáo tài chính giữa niên độ của đơn vị, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (*nếu có*), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
@@ -2825,7 +2737,7 @@ Giám đốc**
 
 (Hướng dẫn đoạn 21(e) Chuẩn mực này)
 
-### **VÍ DỤ VỀ CÁC THỦ TỤC PHÂN TÍCH KIỂM TOÁN VIÊN CÓ THỂ XEM XÉT KHI THỰC HIỆN HỢP ĐỒNG DỊCH VỤ SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ **
+###**VÍ DỤ VỀ CÁC THỦ TỤC PHÂN TÍCH KIỂM TOÁN VIÊN CÓ THỂ XEM XÉT KHI THỰC HIỆN HỢP ĐỒNG DỊCH VỤ SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ **
 
 Ví dụ về các thủ tục phân tích kiểm toán viên có thể xem xét khi thực hiện dịch vụ soát xét thông tin tài chính giữa niên độ:
 
@@ -2853,21 +2765,15 @@ Ví dụ về các thủ tục phân tích kiểm toán viên có thể xem xét
 
 (v) Theo một số thuộc tính của giao dịch (ví dụ, doanh thu theo sản phẩm và theo tháng).
 
-## **Phụ lục 03**
+##**Phụ lục 03**
 
 (Hướng dẫn đoạn 34 - 35 Chuẩn mực này)
 
-### **VÍ DỤ VỀ THƯ GIẢI TRÌNH CỦA BAN GIÁM ĐỐC **
+###**VÍ DỤ VỀ THƯ GIẢI TRÌNH CỦA BAN GIÁM ĐỐC **
 
-Thư dưới đây không nhằm đưa ra một thư giải trình chuẩn. Thư giải trình của Ban Giám đốc sẽ khác nhau giữa các đơn vị và giữa các kỳ kế toán giữa niên độ.
+Thư dưới đây không nhằm đưa ra một thư giải trình chuẩn. Thư giải trình của Ban Giám đốc sẽ khác nhau giữa các đơn vị và giữa các kỳ kế toán giữa niên độ.**Công ty ABC **[Hà Nội], ngày… tháng… năm…**Địa chỉ, điện thoại, fax...**
 
-**Công ty ABC **[Hà Nội], ngày… tháng… năm…
-
-**Địa chỉ, điện thoại, fax...**
-
-Số: ... /20x5
-
-**THƯ GIẢI TRÌNH*Kính gửi:*** [Ông/Bà...............- Kiểm toán viên/ Công ty kiểm toán XYZ]
+Số: ... /20x5**THƯ GIẢI TRÌNH*Kính gửi:*** [Ông/Bà...............- Kiểm toán viên/ Công ty kiểm toán XYZ]
 
 *Đoạn mở đầu trong trường hợp thông tin tài chính giữa niên độ bao gồm báo cáo tài chính tóm lược:*
 
@@ -2923,7 +2829,7 @@ Trong phạm vi hiểu biết và mức độ tin tưởng cao nhất của mìn
 
 Trong phạm vi hiểu biết và mức độ tin tưởng cao nhất của chúng tôi, không có sự kiện nào đã phát sinh sau ngày kết thúc kỳ kế toán *giữa niên độ* tính đến ngày của thư giải trình này đòi hỏi phải thực hiện điều chỉnh hoặc thuyết minh trong báo cáo tài chính giữa niên độ đề cập ở trên.
 
-**Đại diện Công ty ABCGiám đốc **
+**Đại diện Công ty ABCGiám đốc**
 
 (*Chữ ký, họ và tên, đóng dấu*)
 
@@ -2937,19 +2843,13 @@ Trong phạm vi hiểu biết và mức độ tin tưởng cao nhất của chú
 
 (Hướng dẫn đoạn 43 Chuẩn mực này)
 
-### **VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ VỚI KẾT LUẬN CHẤP NHẬN TOÀN PHẦN*Trường hợp 1*: Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (hướng dẫn đoạn 43(i) Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ VỚI KẾT LUẬN CHẤP NHẬN TOÀN PHẦN*Trường hợp 1*: Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (hướng dẫn đoạn 43(i) Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Chúng tôi đã soát xét báo cáo tài chính giữa niên độ kèm theo của Công ty ABC, được lập ngày…tháng…năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.**Trách nhiệm của Ban Giám đốc**
 
-Chúng tôi đã soát xét báo cáo tài chính giữa niên độ kèm theo của Công ty ABC, được lập ngày…tháng…năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
-
-**Trách nhiệm của Ban Giám đốc**
-
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -2959,7 +2859,7 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 Căn cứ trên kết quả soát xét của chúng tôi, chúng tôi không thấy có vấn đề gì khiến chúng tôi cho rằng báo cáo tài chính giữa niên độ đính kèm không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính của đơn vị tại ngày 30/06/20x5, và kết quả hoạt động kinh doanh và lưu chuyển tiền tệ của đơn vị cho kỳ kế toán 06 tháng kết thúc cùng ngày, phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với VAS).
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -2969,21 +2869,17 @@ Căn cứ trên kết quả soát xét của chúng tôi, chúng tôi không th�
 
 .
 
-***Trường hợp 2***: **Khi soát xét thông tin tài chính giữa niên độ khác (Hướng dẫn đoạn đoạn 43(j) Chuẩn mực này)
+***Trường hợp 2***:**Khi soát xét thông tin tài chính giữa niên độ khác (Hướng dẫn đoạn đoạn 43(j) Chuẩn mực này)
 
 **Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ Kính gửi:** [Người nhận phù hợp]
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘ Kính gửi:** [Người nhận phù hợp]
 
 Chúng tôi đã soát xét báo cáo tài chính giữa niên độ tóm lược kèm theo của Công ty ABC, được lập ngày…tháng…năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tóm lược tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh tóm lược, Báo cáo thay đổi vốn chủ sở hữu tóm lược (nếu có), Báo cáo lưu chuyển tiền tệ tóm lược *và Bản thuyết minh báo cáo tài chính chọn lọc* cho kỳ kế toán 06 tháng kết thúc cùng ngày.
 
 **Trách nhiệm của Ban Giám đốc**
 
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -2993,7 +2889,7 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 Căn cứ trên kết quả soát xét của chúng tôi, chúng tôi không thấy có vấn đề gì khiến chúng tôi cho rằng báo cáo tài chính giữa niên độ đính kèm không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với (nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng).
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán ABC** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán ABC** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -3005,19 +2901,13 @@ Căn cứ trên kết quả soát xét của chúng tôi, chúng tôi không th�
 
 (Hướng dẫn đoạn 46 Chuẩn mực này)
 
-### **VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT VỚI KẾT LUẬN NGOẠI TRỪ DO KHÔNG TUÂN THỦ KHUÔN KHỔ VỀ LẬP VÀ TRÌNH BÀY BÁO CÁO TÀI CHÍNH ĐƯỢC ÁP DỤNG *Trường hợp 1:* Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (hướng dẫn đoạn 43 (i) *và đoạn 46* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT VỚI KẾT LUẬN NGOẠI TRỪ DO KHÔNG TUÂN THỦ KHUÔN KHỔ VỀ LẬP VÀ TRÌNH BÀY BÁO CÁO TÀI CHÍNH ĐƯỢC ÁP DỤNG *Trường hợp 1:* Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (hướng dẫn đoạn 43 (i) *và đoạn 46* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Chúng tôi đã soát xét báo cáo tài chính giữa niên độ kèm theo của Công ty ABC, được lập ngày…tháng…năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.**Trách nhiệm của Ban Giám đốc**
 
-Chúng tôi đã soát xét báo cáo tài chính giữa niên độ kèm theo của Công ty ABC, được lập ngày…tháng…năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
-
-**Trách nhiệm của Ban Giám đốc**
-
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -3025,13 +2915,11 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 **Cơ sở đưa ra kết luận ngoại trừ**
 
-Căn cứ trên các thông tin Ban Giám đốc đã cung cấp cho chúng tôi, Công ty ABC đã loại trừ khỏi bất động sản và nợ dài hạn một số nghĩa vụ phải trả theo hợp đồng thuê mà theo chúng tôi là cần được vốn hóa cho phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng). Thông tin này cho thấy rằng nếu các nghĩa vụ phải trả theo hợp đồng thuê này được vốn hóa tại ngày 30/06/20x5, bất động sản sẽ tăng XXX1VND, nợ dài hạn tăng XXX2 VND, và thu nhập thuần và lãi trên cổ phiếu sẽ tăng (giảm) tương ứng XXX3 VND và XXX4 VND cho kỳ kế toán 06 tháng kết thúc cùng ngày.
-
-**Kết luận ngoại trừ**
+Căn cứ trên các thông tin Ban Giám đốc đã cung cấp cho chúng tôi, Công ty ABC đã loại trừ khỏi bất động sản và nợ dài hạn một số nghĩa vụ phải trả theo hợp đồng thuê mà theo chúng tôi là cần được vốn hóa cho phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng). Thông tin này cho thấy rằng nếu các nghĩa vụ phải trả theo hợp đồng thuê này được vốn hóa tại ngày 30/06/20x5, bất động sản sẽ tăng XXX1VND, nợ dài hạn tăng XXX2 VND, và thu nhập thuần và lãi trên cổ phiếu sẽ tăng (giảm) tương ứng XXX3 VND và XXX4 VND cho kỳ kế toán 06 tháng kết thúc cùng ngày.**Kết luận ngoại trừ**
 
 Căn cứ trên kết quả soát xét của chúng tôi, ngoại trừ vấn đề được mô tả tại đoạn “Cơ sở đưa ra kết luận ngoại trừ”, chúng tôi không thấy có vấn đề gì khiến chúng tôi cho rằng báo cáo tài chính giữa niên độ đính kèm không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính của đơn vị tại ngày 30/06/20x5, và kết quả hoạt động kinh doanh và lưu chuyển tiền tệ của đơn vị cho kỳ kế toán 06 tháng kết thúc cùng ngày phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng).
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -3039,19 +2927,15 @@ Căn cứ trên kết quả soát xét của chúng tôi, ngoại trừ vấn đ
 
 *(*): Trường hợp soát xét thông tin tài chính quá khứ không phải là thông tin tài chính giữa niên độ, câu này cần được viết như sau: “Chúng tôi đã thực hiện công việc soát xét theo các nguyên tắc của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, trong phạm vi các nguyên tắc này có thể được áp dụng cho công việc soát xét thông tin tài chính quá khứ do kiểm toán viên độc lập của đơn vị thực hiện”. ***
 
-### **Trường hợp 2; Khi soát xét thông tin tài chính giữa niên độ khác (hướng dẫn đoạn 43(j) *và đoạn 46* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**Trường hợp 2; Khi soát xét thông tin tài chính giữa niên độ khác (hướng dẫn đoạn 43(j) *và đoạn 46* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
 Chúng tôi đã soát xét báo cáo tài chính giữa niên độ tóm lược kèm theo của Công ty ABC, được lập ngày… tháng… năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tóm lược tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh tóm lược, Báo cáo thay đổi vốn chủ sở hữu tóm lược *(nếu có*), Báo cáo lưu chuyển tiền tệ tóm lược *và Bản thuyết minh báo cáo tài chính chọn lọc* cho kỳ kế toán 06 tháng kết thúc cùng ngày.
 
 **Trách nhiệm của Ban Giám đốc**
 
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về thông tin tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -3059,9 +2943,7 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 **Cơ sở đưa ra kết luận ngoại trừ**
 
-Căn cứ trên các thông tin Ban Giám đốc đã cung cấp cho chúng tôi, Công ty ABC đã loại trừ khỏi bất động sản và nợ dài hạn một số nghĩa vụ phải trả theo hợp đồng thuê mà theo chúng tôi là cần được vốn hóa cho phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng]. Thông tin này cho thấy rằng nếu các nghĩa vụ phải trả theo hợp đồng thuê này được vốn hóa tại ngày 30/06/20x5, bất động sản sẽ tăng XXX1 VND, nợ dài hạn tăng XXX2 VND, và thu nhập thuần và lãi trên cổ phiếu sẽ tăng (giảm) tương ứng XXX3 VND và XXX4 VND cho kỳ kế toán 06 tháng kết thúc cùng ngày.
-
-**Kết luận ngoại trừ**
+Căn cứ trên các thông tin Ban Giám đốc đã cung cấp cho chúng tôi, Công ty ABC đã loại trừ khỏi bất động sản và nợ dài hạn một số nghĩa vụ phải trả theo hợp đồng thuê mà theo chúng tôi là cần được vốn hóa cho phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng]. Thông tin này cho thấy rằng nếu các nghĩa vụ phải trả theo hợp đồng thuê này được vốn hóa tại ngày 30/06/20x5, bất động sản sẽ tăng XXX1 VND, nợ dài hạn tăng XXX2 VND, và thu nhập thuần và lãi trên cổ phiếu sẽ tăng (giảm) tương ứng XXX3 VND và XXX4 VND cho kỳ kế toán 06 tháng kết thúc cùng ngày.**Kết luận ngoại trừ**
 
 Căn cứ trên kết quả soát xét của chúng tôi, ngoại trừ vấn đề được mô tả tại đoạn “Cơ sở đưa ra kết luận ngoại trừ”, chúng tôi không thấy có vấn đề gì khiến chúng tôi cho rằng báo cáo tài chính giữa niên độ đính kèm không được lập và trình bày,* *trên các khía cạnh trọng yếu, phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng].
 
@@ -3073,23 +2955,19 @@ Căn cứ trên kết quả soát xét của chúng tôi, ngoại trừ vấn đ
 
 *(*): Trường hợp soát xét thông tin tài chính quá khứ không phải là thông tin tài chính giữa niên độ, câu này cần được viết như sau: “Chúng tôi đã thực hiện công việc soát xét theo các nguyên tắc của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, trong phạm vi các nguyên tắc này có thể được áp dụng cho công việc soát xét thông tin tài chính quá khứ do kiểm toán viên độc lập của đơn vị thực hiện”.***
 
-## **Phụ lục 06**
+##**Phụ lục 06**
 
 (Hướng dẫn đoạn 53 Chuẩn mực này)
 
-### **VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT VỚI KẾT LUẬN NGOẠI TRỪ DO GIỚI HẠN VỀ PHẠM VI SOÁT XÉT KHÔNG PHẢI DO BAN GIÁM ĐỐC ÁP ĐẶT *Trường hợp 1*: Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (Hướng dẫn đoạn 43(i) *và đoạn 53* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT VỚI KẾT LUẬN NGOẠI TRỪ DO GIỚI HẠN VỀ PHẠM VI SOÁT XÉT KHÔNG PHẢI DO BAN GIÁM ĐỐC ÁP ĐẶT *Trường hợp 1*: Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (Hướng dẫn đoạn 43(i) *và đoạn 53* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
 Chúng tôi đã soát xét báo cáo tài chính giữa niên độ kèm theo của Công ty ABC, được lập ngày…tháng…năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu *(nếu có)*, Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
 **Trách nhiệm của Ban Giám đốc**
 
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -3097,13 +2975,11 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 **Cơ sở đưa ra kết luận ngoại trừ**
 
-Do hỏa hoạn xảy ra tại một văn phòng chi nhánh vào ngày… tháng… năm… đã làm hỏng sổ kế toán các khoản phải thu, chúng tôi không thể hoàn thành công việc soát xét các khoản phải thu với tổng giá trị XXX1 VND được bao gồm trong báo cáo tài chính giữa niên độ. Công ty ABC đang trong quá trình phục hồi lại các sổ kế toán này nhưng không chắc chắn liệu các sổ này có chứng minh được các giá trị nêu trên và khoản dự phòng liên quan đến các khoản không thể thu hồi hay không. Nếu chúng tôi có thể hoàn thành công việc soát xét các khoản phải thu như khi không xảy ra sự kiện trên, chúng tôi có thể đã nhận thấy các vấn đề có thể cần phải điều chỉnh báo cáo tài chính giữa niên độ.
-
-**Kết luận ngoại trừ**
+Do hỏa hoạn xảy ra tại một văn phòng chi nhánh vào ngày… tháng… năm… đã làm hỏng sổ kế toán các khoản phải thu, chúng tôi không thể hoàn thành công việc soát xét các khoản phải thu với tổng giá trị XXX1 VND được bao gồm trong báo cáo tài chính giữa niên độ. Công ty ABC đang trong quá trình phục hồi lại các sổ kế toán này nhưng không chắc chắn liệu các sổ này có chứng minh được các giá trị nêu trên và khoản dự phòng liên quan đến các khoản không thể thu hồi hay không. Nếu chúng tôi có thể hoàn thành công việc soát xét các khoản phải thu như khi không xảy ra sự kiện trên, chúng tôi có thể đã nhận thấy các vấn đề có thể cần phải điều chỉnh báo cáo tài chính giữa niên độ.**Kết luận ngoại trừ**
 
 Ngoại trừ các điều chỉnh đối với báo cáo tài chính giữa niên độ mà chúng tôi có thể nhận thấy nếu tình huống nêu tại đoạn “Cơ sở đưa ra kết luận ngoại trừ” không xảy ra, căn cứ trên kết quả soát xét của chúng tôi, chúng tôi không thấy có vấn đề gì khiến chúng tôi cho rằng báo cáo tài chính giữa niên độ đính kèm không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính của đơn vị tại ngày 30/06/20x5, và kết quả hoạt động kinh doanh và lưu chuyển tiền tệ của đơn vị cho kỳ kế toán 06 tháng kết thúc cùng ngày theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ [hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng].
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -3111,19 +2987,15 @@ Ngoại trừ các điều chỉnh đối với báo cáo tài chính giữa ni�
 
 *(*) Trường hợp soát xét thông tin tài chính quá khứ không phải là thông tin tài chính giữa niên độ, câu này cần được viết như sau: “Chúng tôi đã thực hiện công việc soát xét theo các nguyên tắc của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, trong phạm vi các nguyên tắc này có thể được áp dụng cho công việc soát xét thông tin tài chính quá khứ do kiểm toán viên độc lập của đơn vị thực hiện”.***
 
-### ***Trường hợp 2:* Khi soát xét thông tin tài chính giữa niên độ khác (Hướng dẫn đoạn 43(j) *và đoạn 53* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###***Trường hợp 2:* Khi soát xét thông tin tài chính giữa niên độ khác (Hướng dẫn đoạn 43(j) *và đoạn 53* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
 Chúng tôi đã soát xét báo cáo tài chính giữa niên độ [tóm lược] kèm theo của Công ty ABC, được lập ngày… tháng… năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán [tóm lược] tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh [tóm lược], Báo cáo thay đổi vốn chủ sở hữu [tóm lược] *(nếu có)*, Báo cáo lưu chuyển tiền tệ tóm lược *và Bản thuyết minh báo cáo tài chính chọn lọc* cho kỳ kế toán 06 tháng kết thúc cùng ngày.
 
 **Trách nhiệm của Ban Giám đốc**
 
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ dạng tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ dạng tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về thông tin tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -3131,13 +3003,11 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 **Cơ sở đưa ra kết luận ngoại trừ**
 
-Do hỏa hoạn xảy ra tại một văn phòng chi nhánh vào ngày…tháng…năm… đã làm hỏng sổ kế toán các khoản phải thu, chúng tôi không thể hoàn thành công việc soát xét các khoản phải thu với tổng giá trị XXX1 VND được bao gồm trong thông tin tài chính giữa niên độ. Công ty ABC đang trong quá trình phục hồi lại các sổ kế toán này nhưng không chắc chắn rằng liệu các sổ này có chứng minh được giá trị nêu trên và khoản dự phòng liên quan cho các khoản không thể thu hồi hay không. Nếu chúng tôi có thể hoàn thành công việc soát xét các khoản phải thu như khi không xảy ra sự kiện trên, chúng tôi có thể đã nhận thấy các vấn đề có thể cần phải điều chỉnh báo cáo tài chính giữa niên độ.
-
-**Kết luận ngoại trừ**
+Do hỏa hoạn xảy ra tại một văn phòng chi nhánh vào ngày…tháng…năm… đã làm hỏng sổ kế toán các khoản phải thu, chúng tôi không thể hoàn thành công việc soát xét các khoản phải thu với tổng giá trị XXX1 VND được bao gồm trong thông tin tài chính giữa niên độ. Công ty ABC đang trong quá trình phục hồi lại các sổ kế toán này nhưng không chắc chắn rằng liệu các sổ này có chứng minh được giá trị nêu trên và khoản dự phòng liên quan cho các khoản không thể thu hồi hay không. Nếu chúng tôi có thể hoàn thành công việc soát xét các khoản phải thu như khi không xảy ra sự kiện trên, chúng tôi có thể đã nhận thấy các vấn đề có thể cần phải điều chỉnh báo cáo tài chính giữa niên độ.**Kết luận ngoại trừ**
 
 Ngoại trừ các điều chỉnh đối với báo cáo tài chính giữa niên độ mà chúng tôi có thể nhận thấy nếu tình huống nêu tại đoạn “Cơ sở đưa ra kết luận ngoại trừ” không xảy ra, căn cứ trên kết quả soát xét của chúng tôi, chúng tôi không thấy có vấn đề gì khiến chúng tôi cho rằng báo cáo tài chính giữa niên độ đính kèm không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng].
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -3145,23 +3015,19 @@ Ngoại trừ các điều chỉnh đối với báo cáo tài chính giữa ni�
 
 *(*): Trường hợp soát xét thông tin tài chính quá khứ không phải là thông tin tài chính giữa niên độ, câu này cần được viết như sau: “Chúng tôi đã thực hiện công việc soát xét theo các nguyên tắc của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, trong phạm vi các nguyên tắc này có thể được áp dụng cho công việc soát xét thông tin tài chính quá khứ do kiểm toán viên độc lập của đơn vị thực hiện”.***
 
-## **Phụ lục 07**
+##**Phụ lục 07**
 
 (Hướng dẫn đoạn 47 Chuẩn mực này)
 
-### **VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT VỚI KẾT LUẬN TRÁI NGƯỢC DO KHÔNG TUÂN THỦ KHUÔN KHỔ VỀ LẬP VÀ TRÌNH BÀY BÁO CÁO TÀI CHÍNH ĐƯỢC ÁP DỤNG *Trường hợp 1*: Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (hướng dẫn đoạn 43 (i) *và đoạn 47* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**VÍ DỤ VỀ MẪU BÁO CÁO SOÁT XÉT VỚI KẾT LUẬN TRÁI NGƯỢC DO KHÔNG TUÂN THỦ KHUÔN KHỔ VỀ LẬP VÀ TRÌNH BÀY BÁO CÁO TÀI CHÍNH ĐƯỢC ÁP DỤNG *Trường hợp 1*: Khi soát xét bộ báo cáo tài chính đầy đủ cho mục đích chung được lập theo khuôn khổ về lập và trình bày báo cáo tài chính được thiết kế để đạt được sự trình bày hợp lý (hướng dẫn đoạn 43 (i) *và đoạn 47* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
 Chúng tôi đã soát xét báo cáo tài chính giữa niên độ kèm theo của Công ty ABC, được lập ngày… tháng… năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (*nếu có*), Báo cáo lưu chuyển tiền tệ cho kỳ kế toán 06 tháng kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
 **Trách nhiệm của Ban Giám đốc**
 
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày trung thực và hợp lý báo cáo tài chính giữa niên độ theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, nếu khác với chuẩn mực kế toán Việt Nam (VAS)) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về báo cáo tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -3169,13 +3035,11 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 **Cơ sở đưa ra kết luận trái ngược**
 
-Bắt đầu từ kỳ kế toán năm nay, Ban Giám đốc Công ty ABC ngừng hợp nhất báo cáo tài chính của các công ty con vì cho rằng việc hợp nhất là không phù hợp do sự tồn tại lợi ích của các cổ đông thiểu số đáng kể mới. Điều này không phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng). Nếu như báo cáo tài chính hợp nhất được lập, hầu hết mọi khoản mục trong báo cáo tài chính giữa niên độ của Công ty ABC đều sẽ khác đi một cách trọng yếu.
-
-**Kết luận trái ngược**
+Bắt đầu từ kỳ kế toán năm nay, Ban Giám đốc Công ty ABC ngừng hợp nhất báo cáo tài chính của các công ty con vì cho rằng việc hợp nhất là không phù hợp do sự tồn tại lợi ích của các cổ đông thiểu số đáng kể mới. Điều này không phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng). Nếu như báo cáo tài chính hợp nhất được lập, hầu hết mọi khoản mục trong báo cáo tài chính giữa niên độ của Công ty ABC đều sẽ khác đi một cách trọng yếu.**Kết luận trái ngược**
 
 Công việc soát xét của chúng tôi cho thấy rằng, do khoản đầu tư của đơn vị vào các công ty con không được kế toán theo cơ sở hợp nhất, như được trình bày tại đoạn “Cơ sở đưa ra kết luận trái ngược”, báo cáo tài chính giữa niên độ của Công ty ABC không phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính của đơn vị tại ngày 30/06/20x5, và kết quả hoạt động kinh doanh và lưu chuyển tiền tệ của đơn vị cho kỳ kế toán 06 tháng kết thúc cùng ngày theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính giữa niên độ (hoặc nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng).
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -3183,19 +3047,15 @@ Công việc soát xét của chúng tôi cho thấy rằng, do khoản đầu t
 
 *(*): Trường hợp soát xét thông tin tài chính quá khứ không phải là thông tin tài chính giữa niên độ, câu này cần được viết như sau: “Chúng tôi đã thực hiện công việc soát xét theo các nguyên tắc của Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện, trong phạm vi các nguyên tắc này có thể được áp dụng cho công việc soát xét thông tin tài chính quá khứ do kiểm toán viên độc lập của đơn vị thực hiện”.***
 
-### ***Trường hợp 2*: Khi soát xét thông tin tài chính giữa niên độ khác (hướng dẫn đoạn 43 (j) *và đoạn 47* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###***Trường hợp 2*: Khi soát xét thông tin tài chính giữa niên độ khác (hướng dẫn đoạn 43 (j) *và đoạn 47* Chuẩn mực này)Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
+Số: ... /20x5**BÁO CÁO SOÁT XÉT THÔNG TIN TÀI CHÍNH GIỮA NIÊN ĐỘKính gửi:** [Người nhận phù hợp]
 
 Chúng tôi đã soát xét báo cáo tài chính giữa niên độ tóm lược kèm theo của Công ty ABC, được lập ngày… tháng… năm…, từ trang… đến trang…, bao gồm Bảng cân đối kế toán tóm lược tại ngày 30/06/20x5, Báo cáo kết quả hoạt động kinh doanh tóm lược, Báo cáo thay đổi vốn chủ sở hữu tóm lược *(nếu có)*, Báo cáo lưu chuyển tiền tệ tóm lược *và Bản thuyết minh báo cáo tài chính chọn lọc* cho kỳ kế toán 06 tháng kết thúc cùng ngày.
 
 **Trách nhiệm của Ban Giám đốc**
 
-Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-**Trách nhiệm của Kiểm toán viên**
+Ban Giám đốc Công ty ABC chịu trách nhiệm lập và trình bày báo cáo tài chính giữa niên độ tóm lược phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính giữa niên độ không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.**Trách nhiệm của Kiểm toán viên**
 
 Trách nhiệm của chúng tôi là đưa ra kết luận về thông tin tài chính giữa niên độ dựa trên kết quả soát xét của chúng tôi. Chúng tôi đã thực hiện công việc soát xét theo Chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét số 2410 - Soát xét thông tin tài chính giữa niên độ do kiểm toán viên độc lập của đơn vị thực hiện (*).
 
@@ -3203,13 +3063,11 @@ Công việc soát xét thông tin tài chính giữa niên độ bao gồm vi�
 
 **Cơ sở đưa ra kết luận trái ngược**
 
-Bắt đầu từ kỳ kế toán năm nay, Ban Giám đốc Công ty ABC ngừng hợp nhất báo cáo tài chính của các công ty con vì cho rằng việc hợp nhất là không phù hợp do sự tồn tại lợi ích của các cổ đông thiểu số đáng kể mới. Điều này không phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng]. Nếu như báo cáo tài chính hợp nhất được lập thì hầu hết mọi tài khoản trong báo cáo tài chính giữa niên độ của Công ty ABC đều sẽ khác đi một cách trọng yếu.
-
-**Kết luận trái ngược**
+Bắt đầu từ kỳ kế toán năm nay, Ban Giám đốc Công ty ABC ngừng hợp nhất báo cáo tài chính của các công ty con vì cho rằng việc hợp nhất là không phù hợp do sự tồn tại lợi ích của các cổ đông thiểu số đáng kể mới. Điều này không phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng]. Nếu như báo cáo tài chính hợp nhất được lập thì hầu hết mọi tài khoản trong báo cáo tài chính giữa niên độ của Công ty ABC đều sẽ khác đi một cách trọng yếu.**Kết luận trái ngược**
 
 Công việc soát xét của chúng tôi cho thấy rằng, do khoản đầu tư của đơn vị vào các công ty con không được kế toán theo cơ sở hợp nhất, như được trình bày tại đoạn “Cơ sở đưa ra kết luận trái ngược”, báo cáo tài chính giữa niên độ của Công ty ABC không được lập và trình bày, trên các khía cạnh trọng yếu, phù hợp với [nêu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng].
 
-|  | [(Hà Nội), ngày... tháng... năm...] **Công ty kiểm toán XYZ** |
+|  | [(Hà Nội), ngày... tháng... năm...]**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… |
 
@@ -3243,7 +3101,7 @@ Chuẩn mực số 3000: Hợp đồng dịch vụ đảm bảo ngoài dịch v�
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Giới thiệu chung**
+###**Giới thiệu chung**
 
 01. Chuẩn mực này quy định và hướng dẫn trách nhiệm của *kiểm toán viên và doanh nghiệp kiểm toán (sau đây gọi là "kiểm toán viên")* khi thực hiện hợp đồng dịch vụ đảm bảo ngoài dịch vụ kiểm toán và soát xét thông tin tài chính quá khứ *(sau đây gọi là "Hợp đồng dịch vụ đảm bảo”) *đã được quy định và hướng dẫn trong chuẩn mực kiểm toán Việt Nam (VSA) và chuẩn mực Việt Nam về hợp đồng dịch vụ soát xét (VSRE) (xem hướng dẫn tại đoạn A21 - A22 Chuẩn mực này).
 
@@ -3291,7 +3149,7 @@ Chuẩn mực số 3000: Hợp đồng dịch vụ đảm bảo ngoài dịch v�
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Mục tiêu **
+###**Mục tiêu **
 
 10. Khi thực hiện hợp đồng dịch vụ đảm bảo, mục tiêu của kiểm toán viên *và doanh nghiệp* *kiểm toán* là:
 
@@ -3383,7 +3241,7 @@ b. Hợp đồng dịch vụ đảm bảo trực tiếp: Là hợp đồng dịc
 
 ### **Yêu cầu**
 
-### **Thực hiện hợp đồng dịch vụ đảm bảo tuân thủ các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo **
+###**Thực hiện hợp đồng dịch vụ đảm bảo tuân thủ các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo **
 
 *Tuân thủ các chuẩn mực có liên quan về hợp đồng dịch vụ đảm bảo*
 
@@ -3405,11 +3263,11 @@ b. Hợp đồng dịch vụ đảm bảo trực tiếp: Là hợp đồng dịc
 
 19. Nếu không thể đạt được một mục tiêu quy định trong Chuẩn mực này và các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo khác áp dụng cho một đối tượng dịch vụ đảm bảo cụ thể có liên quan thì kiểm toán viên phải đánh giá liệu có phải sửa đổi kết luận hoặc rút khỏi hợp đồng dịch vụ (khi việc rút khỏi hợp đồng phù hợp với pháp luật và các quy định có liên quan) hay không. Việc không đạt được mục tiêu là một vấn đề quan trọng cần lưu lại trong hồ sơ hợp đồng dịch vụ theo quy định tại đoạn 79 Chuẩn mực này.
 
-### **Chuẩn mực và các quy định về đạo đức nghề nghiệp **
+### **Chuẩn mực và các quy định về đạo đức nghề nghiệp**
 
 20. Kiểm toán viên phải tuân thủ các quy định tại Phần A và Phần B của Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán, hoặc các yêu cầu nghề nghiệp khác, hoặc pháp luật và các quy định có liên quan mà tối thiểu tương đương với Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán (xem hướng dẫn tại đoạn A30 - A34, A60 Chuẩn mực này).**
 
-### **Chấp nhận và duy trì hợp đồng**
+###**Chấp nhận và duy trì hợp đồng**
 
 21. Thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ chỉ chấp nhận và duy trì quan hệ khách hàng và các hợp đồng dịch vụ đảm bảo khi các thủ tục phù hợp có liên quan đến việc chấp nhận và duy trì quan hệ khách hàng và các hợp đồng dịch vụ đảm bảo đã được thực hiện theo đúng quy định của doanh nghiệp, và kết luận về việc chấp nhận hoặc duy trì khách hàng đó được coi là phù hợp.
 
@@ -3589,7 +3447,7 @@ Nếu thấy rằng việc giải thích bổ sung trong báo cáo dịch vụ �
 
 (c) Bên chịu trách nhiệm có sử dụng chuyên gia trong việc lập thông tin về đối tượng dịch vụ đảm bảo hay không.
 
-| **Dịch vụ đảm bảo có giới hạn** | **Dịch vụ đảm bảo hợp lý** |
+| **Dịch vụ đảm bảo có giới hạn** |**Dịch vụ đảm bảo hợp lý** |
 | --- | --- |
 | 46L. Kiểm toán viên phải tìm hiểu về đối tượng dịch vụ đảm bảo và hoàn cảnh cụ thể khác của hợp đồng dịch vụ đủ để: (a) Cho phép kiểm toán viên xác định các khu vực mà thông tin về đối tượng dịch vụ đảm bảo có khả năng có sai sót trọng yếu; (b) Qua đó, làm cơ sở để thiết kế và thực hiện các thủ tục đối với các khu vực được xác định trong đoạn 46L(a) và thu thập sự đảm bảo có giới hạn để hỗ trợ cho kết luận của kiểm toán viên (xem hướng dẫn tại đoạn A101 - A104, A107 Chuẩn mực này). 47L.Trong quá trình tìm hiểu về đối tượng dịch vụ đảm bảo và hoàn cảnh cụ thể khác của hợp đồng dịch vụ theo quy định tại đoạn 46L, kiểm toán viên phải xem xét quy trình lập *và trình bày *thông tin về đối tượng dịch vụ đảm bảo (xem hướng dẫn tại đoạn A106 Chuẩn mực này). | 46R. Kiểm toán viên phải tìm hiểu về đối tượng dịch vụ đảm bảo và hoàn cảnh cụ thể khác của hợp đồng dịch vụ đủ để: (a) Cho phép kiểm toán viên xác định và đánh giá rủi ro có sai sót trọng yếu trong thông tin về đối tượng dịch vụ đảm bảo; (b) Qua đó, làm cơ sở để thiết kế và thực hiện các thủ tục để xử lý các rủi ro đã đánh giá và thu thập sự đảm bảo hợp lý để hỗ trợ cho kết luận của kiểm toán viên (xem hướng dẫn tại đoạn A101 - A103, A107 Chuẩn mực này). 47R.Trong quá trình tìm hiểu về đối tượng dịch vụ đảm bảo và hoàn cảnh cụ thể khác của hợp đồng dịch vụ theo quy định tại đoạn 46R, kiểm toán viên phải tìm hiểu về kiểm soát nội bộ đối với việc lập *và trình bày *thông tin về đối tượng dịch vụ đảm bảo liên quan tới hợp đồng dịch vụ đảm bảo, bao gồm việc đánh giá về thiết kế các kiểm soát liên quan tới hợp đồng dịch vụ đảm bảo và xác định xem liệu các *thủ tục *kiểm soát này đã được thực hiện hay chưa, bằng cách thực hiện các thủ tục khác ngoài thủ tục phỏng vấn người chịu trách nhiệm đối với thông tin về đối tượng dịch vụ đảm bảo (xem hướng dẫn tại đoạn A105 Chuẩn mực này). |
 
@@ -3597,9 +3455,9 @@ Nếu thấy rằng việc giải thích bổ sung trong báo cáo dịch vụ �
 
 *Đánh giá và xử lý rủi ro*
 
-| **Dịch vụ đảm bảo có giới hạn** | **Dịch vụ đảm bảo hợp lý** |
+| **Dịch vụ đảm bảo có giới hạn** |**Dịch vụ đảm bảo hợp lý** |
 | --- | --- |
-| 48L. Dựa trên hiểu biết của mình (xem quy định tại đoạn 46L), kiểm toán viên phải (xem hướng dẫn tại đoạn A108 - A112 Chuẩn mực này): (a) Xác định các khu vực mà thông tin về đối tượng dịch vụ đảm bảo có khả năng có sai sót trọng yếu; (b) Thiết kế và thực hiện các thủ tục đối với các khu vực được xác định trong đoạn 48L(a) và thu thập sự đảm bảo có giới hạn để hỗ trợ cho kết luận của kiểm toán viên. ** | 48R. Dựa trên hiểu biết của mình (xem quy định tại đoạn 46R), kiểm toán viên phải (xem hướng dẫn tại đoạn A108 - A110 Chuẩn mực này): (a) Xác định và đánh giá rủi ro có sai sót trọng yếu trong thông tin về đối tượng dịch vụ đảm bảo; (b) Thiết kế và thực hiện các thủ tục để xử lý các rủi ro và thu thập sự đảm bảo hợp lý để hỗ trợ cho kết luận của kiểm toán viên. Bên cạnh các thủ tục khác đối với thông tin về đối tượng dịch vụ đảm bảo phù hợp với hoàn cảnh cụ thể của hợp đồng dịch vụ, các thủ tục của kiểm toán viên còn phải bao gồm việc thu thập đầy đủ bằng chứng thích hợp về tính hữu hiệu của các hoạt động kiểm soát liên quan đến thông tin về đối tượng dịch vụ đảm bảo, khi: (i) Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu bao gồm cả sự kỳ vọng là các kiểm soát hoạt động hữu hiệu; hoặc (ii) Các thủ tục khác, ngoài thử nghiệm kiểm soát, không thể cung cấp đầy đủ các bằng chứng thích hợp.** |
+| 48L. Dựa trên hiểu biết của mình (xem quy định tại đoạn 46L), kiểm toán viên phải (xem hướng dẫn tại đoạn A108 - A112 Chuẩn mực này): (a) Xác định các khu vực mà thông tin về đối tượng dịch vụ đảm bảo có khả năng có sai sót trọng yếu; (b) Thiết kế và thực hiện các thủ tục đối với các khu vực được xác định trong đoạn 48L(a) và thu thập sự đảm bảo có giới hạn để hỗ trợ cho kết luận của kiểm toán viên.** | 48R. Dựa trên hiểu biết của mình (xem quy định tại đoạn 46R), kiểm toán viên phải (xem hướng dẫn tại đoạn A108 - A110 Chuẩn mực này): (a) Xác định và đánh giá rủi ro có sai sót trọng yếu trong thông tin về đối tượng dịch vụ đảm bảo; (b) Thiết kế và thực hiện các thủ tục để xử lý các rủi ro và thu thập sự đảm bảo hợp lý để hỗ trợ cho kết luận của kiểm toán viên. Bên cạnh các thủ tục khác đối với thông tin về đối tượng dịch vụ đảm bảo phù hợp với hoàn cảnh cụ thể của hợp đồng dịch vụ, các thủ tục của kiểm toán viên còn phải bao gồm việc thu thập đầy đủ bằng chứng thích hợp về tính hữu hiệu của các hoạt động kiểm soát liên quan đến thông tin về đối tượng dịch vụ đảm bảo, khi: (i) Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu bao gồm cả sự kỳ vọng là các kiểm soát hoạt động hữu hiệu; hoặc (ii) Các thủ tục khác, ngoài thử nghiệm kiểm soát, không thể cung cấp đầy đủ các bằng chứng thích hợp.** |
 | Xác định các thủ tục bổ sung cần thiết cho hợp đồng dịch vụ đảm bảo có giới hạn 49L. Nếu kiểm toán viên nhận thấy các vấn đề khiến kiểm toán viên cho rằng thông tin về đối tượng dịch vụ đảm bảo có sai sót trọng yếu, kiểm toán viên phải thiết kế và thực hiện các thủ tục bổ sung để thu thập thêm các bằng chứng cho tới khi kiểm toán viên có thể (xem hướng dẫn tại đoạn A112 - A117 Chuẩn mực này): (a) Kết luận rằng vấn đề đó không khiến thông tin về đối tượng dịch vụ đảm bảo bị sai sót trọng yếu; hoặc (b) Xác định rằng vấn đề đó khiến thông tin về đối tượng dịch vụ đảm bảo bị sai sót trọng yếu.** | Thay đổi đánh giá rủi ro của hợp đồng dịch vụ đảm bảo hợp lý 49R. Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu trong thông tin về đối tượng dịch vụ đảm bảo có thể thay đổi trong quá trình thực hiện hợp đồng dịch vụ do thu thập được thêm các bằng chứng bổ sung. Trường hợp thu thập được bằng chứng không nhất quán với bằng chứng mà kiểm toán viên đã dựa vào đó để đánh giá rủi ro ban đầu, kiểm toán viên phải thay đổi đánh giá rủi ro và thay đổi các thủ tục đã dự kiến tương ứng (xem hướng dẫn tại đoạn A112 Chuẩn mực này). |
 
 50. Khi thiết kế và thực hiện các thủ tục, kiểm toán viên phải xem xét sự phù hợp và độ tin cậy của thông tin được sử dụng làm bằng chứng. Kiểm toán viên phải xác định cần thay đổi hoặc bổ sung thủ tục nào để giải quyết vấn đề sau đây và phải xem xét ảnh hưởng của vấn đề đó (nếu có) đối với các khía cạnh khác của hợp đồng dịch vụ:
@@ -3672,11 +3530,11 @@ Nếu thấy rằng việc giải thích bổ sung trong báo cáo dịch vụ �
 
 (c) Thực hiện các biện pháp thích hợp, bao gồm xác định ảnh hưởng có thể có đến kết luận trong báo cáo dịch vụ đảm bảo.
 
-### **Xem xét các sự kiện phát sinh sau**
+###**Xem xét các sự kiện phát sinh sau**
 
 61. Kiểm toán viên phải xem xét ảnh hưởng của các sự kiện phát sinh sau cho tới ngày lập báo cáo dịch vụ đảm bảo đối với thông tin về đối tượng dịch vụ đảm bảo và đối với báo cáo dịch vụ đảm bảo, và phải có biện pháp xử lý phù hợp đối với các sự việc mà kiểm toán viên biết được cho đến ngày đó mà các thông tin này có thể làm cho kiểm toán viên phải sửa đổi báo cáo dịch vụ đảm bảo. Phạm vi xem xét các sự kiện phát sinh sau phụ thuộc vào ảnh hưởng tiềm tàng của các sự kiện đó đối với thông tin về đối tượng dịch vụ đảm bảo và đối với tính phù hợp của kết luận của kiểm toán viên. Tuy nhiên, kiểm toán viên không có trách nhiệm phải thực hiện bất kỳ thủ tục nào liên quan đến thông tin về đối tượng dịch vụ đảm bảo sau ngày lập báo cáo dịch vụ đảm bảo (xem hướng dẫn tại đoạn A140 - A141 Chuẩn mực này).
 
-### **Thông tin khác**
+###**Thông tin khác**
 
 62. Khi tài liệu có thông tin về đối tượng dịch vụ đảm bảo và báo cáo dịch vụ đảm bảo bao gồm các thông tin khác, kiểm toán viên phải đọc các thông tin này để xác định các điểm không nhất quán trọng yếu (nếu có) với thông tin về đối tượng dịch vụ đảm bảo hoặc báo cáo dịch vụ đảm bảo. Trong quá trình đọc các thông tin khác, kiểm toán viên phải trao đổi các vấn đề sau đây với bên có trách nhiệm liên quan và có hành động thích hợp tiếp theo (xem hướng dẫn tại đoạn A142 Chuẩn mực này):
 
@@ -3684,11 +3542,11 @@ Nếu thấy rằng việc giải thích bổ sung trong báo cáo dịch vụ �
 
 (b) Nhận thấy có thông tin sai lệch trọng yếu trong các thông tin khác không liên quan đến vấn đề nêu trong thông tin về đối tượng dịch vụ đảm bảo hoặc báo cáo dịch vụ đảm bảo.
 
-### **Mô tả tiêu chí được áp dụng**
+###**Mô tả tiêu chí được áp dụng**
 
 63. Kiểm toán viên phải đánh giá liệu thông tin về đối tượng dịch vụ đảm bảo có đề cập hoặc mô tả tiêu chí được áp dụng một cách đầy đủ, thích hợp hay không (xem hướng dẫn tại đoạn A143 - A145 Chuẩn mực này).
 
-### **Hình thành kết luận đảm bảo**
+###**Hình thành kết luận đảm bảo**
 
 64. Kiểm toán viên phải đánh giá tính đầy đủ và thích hợp của các bằng chứng thu thập được trong quá trình thực hiện hợp đồng dịch vụ và cố gắng thu thập thêm các bằng chứng bổ sung (nếu cần thiết). Kiểm toán viên phải xem xét tất cả các bằng chứng liên quan, kể cả trường hợp các bằng chứng đó chứng thực hay mâu thuẫn với kết quả đo lường hoặc đánh giá đối tượng dịch vụ đảm bảo theo các tiêu chí được áp dụng. Nếu kiểm toán viên không thể thu thập được các bằng chứng bổ sung cần thiết, kiểm toán viên phải xem xét ảnh hưởng của vấn đề này tới kết luận của kiểm toán viên theo quy định tại đoạn 65 Chuẩn mực này (xem hướng dẫn tại đoạn A146 - A152 Chuẩn mực này).
 
@@ -3696,7 +3554,7 @@ Nếu thấy rằng việc giải thích bổ sung trong báo cáo dịch vụ �
 
 66. Nếu kiểm toán viên không thể thu thập được đầy đủ bằng chứng thích hợp hoặc hợp đồng dịch vụ bị giới hạn phạm vi thì kiểm toán viên phải đưa ra kết luận ngoại trừ, từ chối đưa ra kết luận hoặc rút khỏi hợp đồng dịch vụ, nếu việc rút khỏi hợp đồng là phù hợp với pháp luật và các quy định có liên quan (xem hướng dẫn tại đoạn A155 - A157 Chuẩn mực này).
 
-### **Lập và trình bày báo cáo dịch vụ đảm bảo**
+###**Lập và trình bày báo cáo dịch vụ đảm bảo**
 
 67. Báo cáo dịch vụ đảm bảo phải được lập bằng văn bản và phải trình bày rõ ràng kết luận của kiểm toán viên về thông tin về đối tượng dịch vụ đảm bảo (xem hướng dẫn tại đoạn A2, A158 - A160 Chuẩn mực này).
 
@@ -3806,7 +3664,7 @@ và nếu pháp luật và các quy định không cấm việc này thì, kiể
 
 78. Kiểm toán viên phải xem xét, theo điều khoản của hợp đồng và hoàn cảnh cụ thể của hợp đồng dịch vụ, các vấn đề phát sinh cần được trao đổi với bên chịu trách nhiệm, bên đo lường hoặc đánh giá, bên thuê dịch vụ, Ban quản trị hoặc những đối tượng khác (xem hướng dẫn tại đoạn A192 Chuẩn mực này).
 
-### **Tài liệu, hồ sơ hợp đồng dịch vụ**
+###**Tài liệu, hồ sơ hợp đồng dịch vụ**
 
 79. Kiểm toán viên phải lập tài liệu, hồ sơ *hợp đồng dịch vụ *một cách kịp thời để cung cấp đầy đủ bằng chứng thích hợp làm cơ sở hình thành báo cáo dịch vụ đảm bảo, để một kiểm toán viên khác có kinh nghiệm, không tham gia hợp đồng dịch vụ đảm bảo, có thể hiểu được (xem hướng dẫn tại đoạn A193 - A197 Chuẩn mực này):
 
@@ -3828,7 +3686,7 @@ và nếu pháp luật và các quy định không cấm việc này thì, kiể
 
 (b) Người lập, người soát xét và thời điểm thực hiện sửa đổi bổ sung trong tài liệu.
 
-## **III/ HƯỚNG DẪN ÁP DỤNGGiới thiệu chung **(hướng dẫn đoạn 06 Chuẩn mực này)
+## **III/ HƯỚNG DẪN ÁP DỤNGGiới thiệu chung**(hướng dẫn đoạn 06 Chuẩn mực này)
 
 A1. Trong một dịch vụ tư vấn, kiểm toán viên áp dụng các kỹ năng, trình độ chuyên môn, quan sát, kinh nghiệm và kiến thức trong quá trình tư vấn. Quá trình tư vấn bao gồm quá trình tìm hiểu thực tế, đánh giá, phân tích, thường bao gồm kết hợp các hoạt động có liên quan đến việc: thiết lập mục tiêu, tìm hiểu thực tế, định nghĩa xác định các vấn đề hoặc các cơ hội, đánh giá những lựa chọn thay thế, hoàn thiện và đưa ra các giải pháp, bao gồm các hành động, trao đổi kết quả, và đôi khi bao gồm cả quá trình thực hiện và theo dõi. Các báo cáo (nếu được phát hành) thường dưới dạng văn bản với các số liệu và thuyết minh (hoặc “báo cáo dạng dài”). Thông thường dịch vụ chỉ được thực hiện cho mục đích sử dụng và lợi ích của khách hàng. Bản chất và phạm vi của công việc được xác định thông qua hợp đồng giữa doanh nghiệp kiểm toán và khách hàng. Bất kỳ dịch vụ nào đáp ứng được định nghĩa về hợp đồng dịch vụ đảm bảo đều không phải là dịch vụ tư vấn.
 
@@ -3838,7 +3696,7 @@ A1. Trong một dịch vụ tư vấn, kiểm toán viên áp dụng các kỹ n
 
 A2. Trường hợp thông tin về đối tượng dịch vụ đảm bảo bao gồm nhiều khía cạnh, kiểm toán viên có thể đưa ra kết luận riêng biệt cho từng khía cạnh. Các kết luận riêng biệt đó không nhất thiết phải có cùng một mức độ đảm bảo. Mỗi kết luận cần được trình bày theo hình thức phù hợp với hợp đồng dịch vụ đảm bảo hợp lý hoặc hợp đồng dịch vụ đảm bảo có giới hạn. Khi có các kết luận riêng biệt cho từng khía cạnh, Chuẩn mực này hướng dẫn cách trình bày kết luận trong báo cáo dịch vụ đảm bảo.
 
-### **Giải thích thuật ngữ **
+### **Giải thích thuật ngữ**
 
 *Nội dung, lịch trình và phạm vi các thủ tục trong hợp đồng dịch vụ đảm bảo có giới hạn và hợp đồng dịch vụ đảm bảo hợp lý* (hướng dẫn đoạn 12(a)(i) Chuẩn mực này)
 
@@ -4730,13 +4588,13 @@ A139. Ví dụ về các trường hợp mà kiểm toán viên không thể thu
 
 Trong những trường hợp trên hoặc tương tự, kiểm toán viên có thể không tiếp cận được những bằng chứng cần thiết để hỗ trợ cho kết luận của kiểm toán viên. Khi đó, kiểm toán viên phải áp dụng quy định tại đoạn 66 Chuẩn mực này.
 
-**Xem xét các sự kiện phát sinh sau **(hướng dẫn đoạn 61 Chuẩn mực này)
+**Xem xét các sự kiện phát sinh sau**(hướng dẫn đoạn 61 Chuẩn mực này)
 
 A140. Trong một số hợp đồng dịch vụ đảm bảo, việc xem xét các sự kiện phát sinh sau có thể không phù hợp do bản chất của đối tượng dịch vụ đảm bảo đó. Ví dụ, khi hợp đồng dịch vụ đảm bảo yêu cầu kiểm toán viên đưa ra kết luận về tính chính xác của số liệu thống kê tại một thời điểm thì các sự kiện phát sinh trong khoảng thời gian từ thời điểm đó đến thời điểm lập báo cáo dịch vụ đảm bảo có thể không ảnh hưởng đến kết luận hoặc không cần phải thuyết minh trong số liệu thống kê hoặc trong báo cáo dịch vụ đảm bảo.
 
 A141. Theo quy định tại đoạn 61 Chuẩn mực này, sau ngày lập báo cáo dịch vụ đảm bảo, kiểm toán viên không có trách nhiệm phải thực hiện bất kỳ thủ tục nào đối với thông tin về đối tượng dịch vụ đảm bảo. Tuy nhiên, sau ngày lập báo cáo dịch vụ đảm bảo, nếu kiểm toán viên biết được một sự việc mà sự việc đó được biết đến tại ngày lập báo cáo dịch vụ đảm bảo thì có thể làm cho kiểm toán viên phải sửa đổi báo cáo đó, kiểm toán viên có thể cần phải trao đổi về vấn đề này với với bên có trách nhiệm liên quan để có cách xử lý phù hợp trong hoàn cảnh cụ thể.
 
-**Thông tin khác **(hướng dẫn đoạn 62 Chuẩn mực này)
+**Thông tin khác**(hướng dẫn đoạn 62 Chuẩn mực này)
 
 A142. Nếu kiểm toán viên nhận thấy có điểm không nhất quán trọng yếu hoặc thông tin sai lệch trọng yếu, kiểm toán viên có thể cần thực hiện các hành động sau:
 
@@ -4752,7 +4610,7 @@ A142. Nếu kiểm toán viên nhận thấy có điểm không nhất quán tr�
 
 (6) Mô tả điểm không nhất quán trọng yếu trong báo cáo dịch vụ đảm bảo.
 
-**Mô tả tiêu chí được áp dụng **(hướng dẫn đoạn 63 Chuẩn mực này)
+**Mô tả tiêu chí được áp dụng**(hướng dẫn đoạn 63 Chuẩn mực này)
 
 A143. Việc mô tả các tiêu chí được áp dụng cung cấp cho đối tượng sử dụng về khuôn khổ mà thông tin về đối tượng dịch vụ đảm bảo căn cứ vào. Việc mô tả này đặc biệt quan trọng khi có sự khác biệt đáng kể giữa các tiêu chí khác nhau liên quan đến cách xử lý những vấn đề cụ thể trong thông tin về đối tượng dịch vụ đảm bảo.
 
@@ -4760,7 +4618,7 @@ A144. Việc mô tả rằng “…thông tin về đối tượng dịch vụ �
 
 A145. Khi mô tả về một tiêu chí được áp dụng, việc sử dụng ngôn ngữ thiếu chính xác và hạn chế (ví dụ, “đối tượng dịch vụ đảm bảo tuân thủ phần lớn các yêu cầu của khuôn khổ XYZ…”) sẽ dẫn đến việc mô tả không đầy đủ, thích hợp, vì có thể khiến đối tượng sử dụng hiểu nhầm đối với thông tin về đối tượng dịch vụ đảm bảo.
 
-### **Hình thành kết luận đảm bảo **
+### **Hình thành kết luận đảm bảo**
 
 Tính đầy đủ và thích hợp của bằng chứng (hướng dẫn đoạn 12(i), 64 Chuẩn mực này)
 
@@ -5052,11 +4910,11 @@ A199. Việc hoàn thiện hồ sơ chính thức về hợp đồng dịch vụ
 
 A200. Chuẩn mực kiểm soát chất lượng số 1 yêu cầu các doanh nghiệp kiểm toán phải xây dựng chính sách và thủ tục cho việc lưu trữ tài liệu, hồ sơ hợp đồng dịch vụ (xem quy định tại đoạn 47 Chuẩn mực kiểm soát chất lượng số 1). Thời hạn lưu trữ tài liệu, hồ sơ hợp đồng dịch vụ đảm bảo tối thiểu là 10 năm kể từ ngày lập báo cáo dịch vụ đảm bảo (xem hướng dẫn tại đoạn A61 Chuẩn mực kiểm soát chất lượng số 1).
 
-## **PHỤ LỤC **
+##**PHỤ LỤC **
 
 (Hướng dẫn đoạn 02, A8, A11, A16, A36 - A38 Chuẩn mực này)
 
-### **Vai trò và trách nhiệm **
+###**Vai trò và trách nhiệm **
 
 01. Tất cả các dịch vụ đảm bảo phải có ít nhất ba bên: Kiểm toán viên và doanh nghiệp kiểm toán, bên chịu trách nhiệm và đối tượng sử dụng báo cáo dịch vụ đảm bảo. Tùy theo hoàn cảnh cụ thể của hợp đồng dịch vụ, dịch vụ có thêm bên đo lường hoặc đánh giá hoặc bên thuê dịch vụ riêng biệt.
 
@@ -5134,15 +4992,15 @@ Chuẩn mực số 3400: Kiểm tra thông tin tài chính tương lai
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”) *trong việc thực hiện hợp đồng dịch vụ kiểm tra và báo cáo về thông tin tài chính tương lai, bao gồm các thủ tục kiểm tra các giả định mang tính giả thuyết và các giả định về ước tính tốt nhất. Chuẩn mực này không áp dụng cho việc kiểm tra thông tin tài chính tương lai được thể hiện bằng các thuật ngữ mang tính khái quát hay mang tính diễn giải, như phần phân tích hoạt động của Ban Giám đốc trong báo cáo thường niên của đơn vị, mặc dù nhiều thủ tục quy định trong Chuẩn mực này có thể phù hợp cho việc kiểm tra các thông tin tài chính tương lai đó.
 
 ### **Mục tiêu**
 
-02. **Khi thực hiện hợp đồng dịch vụ kiểm tra thông tin tài chính tương lai, kiểm toán viên* và doanh nghiệp kiểm toán *phải thu thập đầy đủ bằng chứng thích hợp về việc:(a) Liệu các giả định về ước tính tốt nhất được Ban Giám đốc sử dụng làm cơ sở lập thông tin tài chính tương lai không phải là không hợp lý và nếu sử dụng các giả định mang tính giả thuyết thì các giả định đó có nhất quán với mục đích cung cấp thông tin hay không;(b) Liệu thông tin tài chính tương lai có được lập một cách thích hợp dựa trên các giả định hay không;(c) Liệu thông tin tài chính tương lai có được trình bày một cách thích hợp và tất cả các giả định trọng yếu có được thuyết minh đầy đủ hay không, bao gồm việc trình bày rõ ràng đó là những giả định về ước tính tốt nhất hay giả định mang tính giả thuyết; (d) Liệu thông tin tài chính tương lai có được lập trên cơ sở nhất quán với thông tin tài chính quá khứ và áp dụng các chính sách kế toán thích hợp hay không.**
+02.**Khi thực hiện hợp đồng dịch vụ kiểm tra thông tin tài chính tương lai, kiểm toán viên* và doanh nghiệp kiểm toán *phải thu thập đầy đủ bằng chứng thích hợp về việc:(a) Liệu các giả định về ước tính tốt nhất được Ban Giám đốc sử dụng làm cơ sở lập thông tin tài chính tương lai không phải là không hợp lý và nếu sử dụng các giả định mang tính giả thuyết thì các giả định đó có nhất quán với mục đích cung cấp thông tin hay không;(b) Liệu thông tin tài chính tương lai có được lập một cách thích hợp dựa trên các giả định hay không;(c) Liệu thông tin tài chính tương lai có được trình bày một cách thích hợp và tất cả các giả định trọng yếu có được thuyết minh đầy đủ hay không, bao gồm việc trình bày rõ ràng đó là những giả định về ước tính tốt nhất hay giả định mang tính giả thuyết; (d) Liệu thông tin tài chính tương lai có được lập trên cơ sở nhất quán với thông tin tài chính quá khứ và áp dụng các chính sách kế toán thích hợp hay không.**
 
-03. *Kiểm toán viên và doanh nghiệp kiểm toán phải tuân thủ các quy định và hướng dẫn của Chuẩn mực này trong việc thỏa thuận và thực hiện hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai.**Đơn vị được kiểm tra (khách hàng) phải có những hiểu biết cần thiết về các quy định và hướng dẫn của Chuẩn mực này để phối hợp công việc và xử lý các mối quan hệ liên quan đến quá trình thỏa thuận và thực hiện hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai. ***
+03. *Kiểm toán viên và doanh nghiệp kiểm toán phải tuân thủ các quy định và hướng dẫn của Chuẩn mực này trong việc thỏa thuận và thực hiện hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai.**Đơn vị được kiểm tra (khách hàng) phải có những hiểu biết cần thiết về các quy định và hướng dẫn của Chuẩn mực này để phối hợp công việc và xử lý các mối quan hệ liên quan đến quá trình thỏa thuận và thực hiện hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai.***
 
 04. *Các bên sử dụng kết quả kiểm tra phải có những hiểu biết cần thiết về các quy định và hướng dẫn của Chuẩn mực này để sử dụng đúng đắn kết quả kiểm tra.*
 
@@ -5164,7 +5022,7 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Mục đích lập thông tin tài chính tương lai**
+###**Mục đích lập thông tin tài chính tương lai**
 
 06. Thông tin tài chính tương lai có thể bao gồm báo cáo tài chính, một hoặc một số yếu tố của báo cáo tài chính và có thể được lập:
 
@@ -5186,7 +5044,7 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 09. Ngoài ra, dựa vào loại bằng chứng có được khi đánh giá các giả định làm cơ sở lập thông tin tài chính tương lai, kiểm toán viên khó có thể đạt được mức độ hài lòng đủ để đưa ra kết luận đảm bảo dạng khẳng định rằng các giả định không có sai sót trọng yếu. Do đó, trong Chuẩn mực này, khi báo cáo về tính hợp lý của các giả định của Ban Giám đốc đơn vị, kiểm toán viên đưa ra kết luận chỉ ở mức độ đảm bảo có giới hạn. Tuy nhiên, nếu kiểm toán viên xét đoán rằng đã đạt được mức độ hài lòng hợp lý thì kiểm toán viên có thể đưa ra kết luận đảm bảo dạng khẳng định về các giả định của Ban Giám đốc đơn vị.
 
-### **Chấp nhận hợp đồng dịch vụ**
+###**Chấp nhận hợp đồng dịch vụ**
 
 10. Trước khi chấp nhận hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai, kiểm toán viên cần xem xét các vấn đề sau:
 
@@ -5200,13 +5058,13 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 (5) Thông tin cho giai đoạn nào.
 
-11. **Kiểm toán viên không được chấp nhận hợp đồng hoặc phải rút khỏi hợp đồng khi nhận thấy các giả định không thực tế hoặc khi kiểm toán viên cho rằng các thông tin tài chính tương lai không phù hợp cho mục đích sử dụng.**
+11.**Kiểm toán viên không được chấp nhận hợp đồng hoặc phải rút khỏi hợp đồng khi nhận thấy các giả định không thực tế hoặc khi kiểm toán viên cho rằng các thông tin tài chính tương lai không phù hợp cho mục đích sử dụng.**
 
-12. **Kiểm toán viên phải thống nhất với đơn vị được kiểm tra (khách hàng) về các điều khoản trên hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai. **Để đảm bảo lợi ích của cả hai bên, kiểm toán viên nên gửi hợp đồng tới đơn vị được kiểm tra (khách hàng) để tránh những hiểu nhầm có liên quan đến hợp đồng. Hợp đồng sẽ bao gồm các vấn đề quy định tại đoạn 10 Chuẩn mực này và cần nêu rõ trách nhiệm của Ban Giám đốc đơn vị đối với các giả định và đối với việc cung cấp cho kiểm toán viên tất cả các thông tin liên quan và nguồn dữ liệu đã được sử dụng để xây dựng các giả định.
+12.**Kiểm toán viên phải thống nhất với đơn vị được kiểm tra (khách hàng) về các điều khoản trên hợp đồng dịch vụ về kiểm tra thông tin tài chính tương lai. **Để đảm bảo lợi ích của cả hai bên, kiểm toán viên nên gửi hợp đồng tới đơn vị được kiểm tra (khách hàng) để tránh những hiểu nhầm có liên quan đến hợp đồng. Hợp đồng sẽ bao gồm các vấn đề quy định tại đoạn 10 Chuẩn mực này và cần nêu rõ trách nhiệm của Ban Giám đốc đơn vị đối với các giả định và đối với việc cung cấp cho kiểm toán viên tất cả các thông tin liên quan và nguồn dữ liệu đã được sử dụng để xây dựng các giả định.
 
-### **Hiểu biết về hoạt động kinh doanh**
+###**Hiểu biết về hoạt động kinh doanh**
 
-13. **Kiểm toán viên phải có hiểu biết đầy đủ về hoạt động kinh doanh của đơn vị được kiểm tra (khách hàng) để có thể đánh giá liệu đã xác định được tất cả các giả định quan trọng cần thiết để lập thông tin tài chính tương lai hay chưa**. Kiểm toán viên cũng cần có hiểu biết đối với quy trình lập thông tin tài chính tương lai của đơn vị, ví dụ, thông qua việc xem xét các vấn đề sau:
+13.**Kiểm toán viên phải có hiểu biết đầy đủ về hoạt động kinh doanh của đơn vị được kiểm tra (khách hàng) để có thể đánh giá liệu đã xác định được tất cả các giả định quan trọng cần thiết để lập thông tin tài chính tương lai hay chưa**. Kiểm toán viên cũng cần có hiểu biết đối với quy trình lập thông tin tài chính tương lai của đơn vị, ví dụ, thông qua việc xem xét các vấn đề sau:
 
 (1) Các kiểm soát nội bộ đối với hệ thống được sử dụng để lập thông tin tài chính tương lai cũng như trình độ chuyên môn và kinh nghiệm của các thành viên tham gia lập thông tin tài chính tương lai;
 
@@ -5218,13 +5076,13 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 (5) Mức độ chính xác của thông tin tài chính tương lai được lập trong các giai đoạn trước và nguyên nhân của các chênh lệch đáng kể.
 
-14. **Kiểm toán viên phải xem xét mức độ tin tưởng vào thông tin tài chính quá khứ của đơn vị. **Kiểm toán viên cần có hiểu biết về thông tin tài chính quá khứ của đơn vị để đánh giá liệu thông tin tài chính tương lai có được lập trên cơ sở nhất quán với cơ sở dùng để lập thông tin tài chính quá khứ hay không, và làm cơ sở để xem xét các giả định của Ban Giám đốc. Kiểm toán viên cần phải xác định liệu thông tin *tài chính *quá khứ có liên quan đã được kiểm toán hoặc soát xét hay chưa và các chính sách kế toán được chấp nhận có được sử dụng trong việc lập các thông tin *tài chính *đó hay không.
+14.**Kiểm toán viên phải xem xét mức độ tin tưởng vào thông tin tài chính quá khứ của đơn vị. **Kiểm toán viên cần có hiểu biết về thông tin tài chính quá khứ của đơn vị để đánh giá liệu thông tin tài chính tương lai có được lập trên cơ sở nhất quán với cơ sở dùng để lập thông tin tài chính quá khứ hay không, và làm cơ sở để xem xét các giả định của Ban Giám đốc. Kiểm toán viên cần phải xác định liệu thông tin *tài chính *quá khứ có liên quan đã được kiểm toán hoặc soát xét hay chưa và các chính sách kế toán được chấp nhận có được sử dụng trong việc lập các thông tin *tài chính *đó hay không.
 
 15. Nếu báo cáo kiểm toán hoặc báo cáo soát xét thông tin tài chính quá khứ trong kỳ trước đưa ra *ý kiến kiểm toán hoặc *kết luận không phải là *ý kiến kiểm toán hoặc *kết luận chấp nhận toàn phần hoặc nếu đơn vị đang trong giai đoạn bắt đầu hoạt động thì kiểm toán viên cần xem xét các sự kiện có liên quan và ảnh hưởng đến việc kiểm tra thông tin tài chính tương lai.
 
 ### **Giai đoạn báo cáo**
 
-16. **Kiểm toán viên phải xem xét thông tin tài chính tương lai được phản ánh cho giai đoạn nào.** Giai đoạn được phản ánh càng dài thì các giả định càng mang tính suy đoán và khả năng Ban Giám đốc đơn vị đưa ra các giả định về ước tính tốt nhất càng giảm. Giai đoạn được phản ánh không nên vượt quá khoảng thời gian mà Ban Giám đốc đơn vị có cơ sở hợp lý cho việc đưa ra các giả định. Kiểm toán viên cần xem xét giai đoạn được phản ánh trong thông tin tài chính tương lai dựa vào một số yếu tố sau:
+16.**Kiểm toán viên phải xem xét thông tin tài chính tương lai được phản ánh cho giai đoạn nào.** Giai đoạn được phản ánh càng dài thì các giả định càng mang tính suy đoán và khả năng Ban Giám đốc đơn vị đưa ra các giả định về ước tính tốt nhất càng giảm. Giai đoạn được phản ánh không nên vượt quá khoảng thời gian mà Ban Giám đốc đơn vị có cơ sở hợp lý cho việc đưa ra các giả định. Kiểm toán viên cần xem xét giai đoạn được phản ánh trong thông tin tài chính tương lai dựa vào một số yếu tố sau:
 
 (1) Chu kỳ hoạt động, ví dụ, đối với một dự án xây dựng lớn, giai đoạn được phản ánh có thể là thời gian ước tính để hoàn thành dự án;
 
@@ -5232,9 +5090,9 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 (3) Nhu cầu của các bên sử dụng, ví dụ, thông tin tài chính tương lai có thể được lập liên quan đến việc xin phê duyệt một khoản vay trong một khoảng thời gian cần thiết để tạo ra nguồn vốn đủ để trả khoản vay. Ngoài ra, thông tin tài chính tương lai có thể được lập cho các nhà đầu tư liên quan đến việc phát hành trái phiếu để phản ánh mục đích sử dụng nguồn vốn huy động được trong giai đoạn tiếp theo.
 
-### **Các thủ tục kiểm tra**
+###**Các thủ tục kiểm tra**
 
-17. **Khi xác định nội dung, lịch trình và phạm vi các thủ tục kiểm tra, kiểm toán viên phải xem xét các vấn đề sau:(a) Khả năng xảy ra sai sót trọng yếu;(b) Hiểu biết về đơn vị được kiểm tra (khách hàng) thông qua các hợp đồng dịch vụ trước đây;(c) Năng lực của Ban Giám đốc đơn vị liên quan đến việc lập thông tin tài chính tương lai;(d) Mức độ ảnh hưởng của các xét đoán của Ban Giám đốc đơn vị đối với thông tin tài chính tương lai;(e) Tính đầy đủ và độ tin cậy của các dữ liệu cơ sở. **
+17.**Khi xác định nội dung, lịch trình và phạm vi các thủ tục kiểm tra, kiểm toán viên phải xem xét các vấn đề sau:(a) Khả năng xảy ra sai sót trọng yếu;(b) Hiểu biết về đơn vị được kiểm tra (khách hàng) thông qua các hợp đồng dịch vụ trước đây;(c) Năng lực của Ban Giám đốc đơn vị liên quan đến việc lập thông tin tài chính tương lai;(d) Mức độ ảnh hưởng của các xét đoán của Ban Giám đốc đơn vị đối với thông tin tài chính tương lai;(e) Tính đầy đủ và độ tin cậy của các dữ liệu cơ sở. **
 
 18. Kiểm toán viên cần phải đánh giá nguồn gốc và độ tin cậy của các bằng chứng chứng minh cho các giả định về ước tính tốt nhất của Ban Giám đốc đơn vị. Các bằng chứng đầy đủ và thích hợp chứng minh cho các giả định có thể được thu thập từ các nguồn bên trong và bên ngoài đơn vị, kể cả việc xem xét các giả định đó sau khi cân nhắc thông tin tài chính* *quá khứ và đánh giá liệu các giả định có dựa trên các kế hoạch mà đơn vị có khả năng thực hiện được hay không.
 
@@ -5252,15 +5110,13 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 25. **Kiểm toán viên phải thu thập Thư giải trình của Ban Giám đốc đơn vị về mục đích sử dụng thông tin tài chính tương lai, tính đầy đủ của các giả định quan trọng và sự xác nhận của Ban Giám đốc đơn vị về trách nhiệm của họ đối với thông tin tài chính tương lai.**
 
-### **Trình bày và thuyết minh**
+###**Trình bày và thuyết minh**
 
 26. Khi đánh giá việc trình bày và thuyết minh thông tin tài chính tương lai, ngoài việc phải xem xét các yêu cầu pháp luật và các quy định hoặc các chuẩn mực nghề nghiệp, kiểm toán viên còn phải xem xét liệu:
 
 (a) Thông tin tài chính tương laicó được trình bày đầy đủ và không gây hiểu nhầm hay không;
 
-(b) Chính sách kế toán có được trình bày rõ ràng trên phần thuyết minh thông tin tài chính tương lai hay không;
-
-**(c) Các giả định có được trình bày đầy đủ, thích hợp trên phần thuyết minh thông tin tài chính tương lai hay không. Các thuyết minh cần trình bày rõ ràng liệu các giả định của Ban Giám đốc đơn vị là giả định về ước tính tốt nhất hay là giả định mang tính giả thuyết. Khi các giả định được lập đối với những vấn đề trọng yếu và có mức độ không chắc chắn cao thì cần phải thuyết minh đầy đủ về sự không chắc chắn này và độ nhạy cảm của kết quả do sự không chắc chắn đó gây ra; **
+(b) Chính sách kế toán có được trình bày rõ ràng trên phần thuyết minh thông tin tài chính tương lai hay không;**(c) Các giả định có được trình bày đầy đủ, thích hợp trên phần thuyết minh thông tin tài chính tương lai hay không. Các thuyết minh cần trình bày rõ ràng liệu các giả định của Ban Giám đốc đơn vị là giả định về ước tính tốt nhất hay là giả định mang tính giả thuyết. Khi các giả định được lập đối với những vấn đề trọng yếu và có mức độ không chắc chắn cao thì cần phải thuyết minh đầy đủ về sự không chắc chắn này và độ nhạy cảm của kết quả do sự không chắc chắn đó gây ra; **
 
 (d) Ngày lập thông tin tài chính tương lai có được trình bày hay không. Ban Giám đốc đơn vị cần xác nhận rằng các giả định là phù hợp tại ngày lập thông tin, cho dù các *thông tin làm cơ sở để lập các giả định này* có thể được tổng hợp trong cả một giai đoạn;
 
@@ -5270,13 +5126,13 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 ### **Báo cáo kiểm tra về kiểm tra thông tin tài chính tương lai**
 
-27. **Báo cáo kiểm tra về kiểm tra thông tin tài chính tương lai *(sau đây gọi tắt là “báo cáo kiểm tra”)* do kiểm toán viên lập phải bằng văn bản và bao gồm các yếu tố sau *(xem Phụ lục 01, 02 Chuẩn mực này):*(a) *Số hiệu và* tiêu đề báo cáo kiểm tra: *Báo cáo kiểm tra phải ghi rõ số hiệu phát hành báo cáo kiểm tra của doanh nghiệp kiểm toán hoặc chi nhánh doanh nghiệp kiểm toán theo từng năm (số đăng ký chính thức trong hệ thống văn bản của doanh nghiệp hoặc chi nhánh)**;*(b) Người nhận báo cáo kiểm tra: ***Báo cáo kiểm tra phải chỉ rõ người nhận báo cáo kiểm tra tùy theo từng hợp đồng dịch vụ. Người nhận báo cáo kiểm tra là những người mà báo cáo được lập cho họ sử dụng, thường là các cổ đông, Ban quản trị hoặc Ban Giám đốc của đơn vị hoặc có thể là các nhà đầu tư tiềm năng, các cơ quan quản lý và các bên quan tâm khác… tùy thuộc vào mục đích của việc lập thông tin tài chính tương lai**;*
+27.**Báo cáo kiểm tra về kiểm tra thông tin tài chính tương lai *(sau đây gọi tắt là “báo cáo kiểm tra”)* do kiểm toán viên lập phải bằng văn bản và bao gồm các yếu tố sau *(xem Phụ lục 01, 02 Chuẩn mực này):*(a) *Số hiệu và* tiêu đề báo cáo kiểm tra: *Báo cáo kiểm tra phải ghi rõ số hiệu phát hành báo cáo kiểm tra của doanh nghiệp kiểm toán hoặc chi nhánh doanh nghiệp kiểm toán theo từng năm (số đăng ký chính thức trong hệ thống văn bản của doanh nghiệp hoặc chi nhánh)**;*(b) Người nhận báo cáo kiểm tra: ***Báo cáo kiểm tra phải chỉ rõ người nhận báo cáo kiểm tra tùy theo từng hợp đồng dịch vụ. Người nhận báo cáo kiểm tra là những người mà báo cáo được lập cho họ sử dụng, thường là các cổ đông, Ban quản trị hoặc Ban Giám đốc của đơn vị hoặc có thể là các nhà đầu tư tiềm năng, các cơ quan quản lý và các bên quan tâm khác… tùy thuộc vào mục đích của việc lập thông tin tài chính tương lai**;*
 
-***(c) Mở đầu của báo cáo kiểm tra: **Mở đầu của báo cáo kiểm tra phải nêu rõ:*
+***(c) Mở đầu của báo cáo kiểm tra:**Mở đầu của báo cáo kiểm tra phải nêu rõ:*
 
 **(i) Tên thông tin tài chính tương lai được kiểm tra;*(ii) Tên đơn vị lập thông tin tài chính tương lai;**(iii) Giai đoạn lập thông tin tài chính tương lai;**(iv) Ngày lập và số trang của thông tin tài chính tương lai được kiểm tra;**(v) Tên gọi các thành phần của thông tin tài chính tương lai;*(d) Trách nhiệm của Ban Giám đốc đơn vị: ***Báo cáo kiểm tra phải bao gồm một mục có tiêu đề là “Trách nhiệm của Ban Giám đốc” (hay một thuật ngữ thích hợp khác)”. Báo cáo kiểm tra không nhất thiết phải đề cập một cách cụ thể là “Ban Giám đốc” mà sẽ sử dụng thuật ngữ thích hợp, tùy thuộc vào cơ cấu tổ chức của đơn vị được kiểm tra, ví dụ “Ban quản lý dự án”,“Ban Giám hiệu”…; *Đoạn này trong báo cáo kiểm tra mô tả trách nhiệm của những người chịu trách nhiệm đối với *việc lập và trình bày *thông tin tài chính tương lai *[trên cơ sở khuôn khổ về lập và trình bày báo cáo tài chính có liên quan]*, kể cả các giả định làm cơ sở lập thông tin tài chính tương lai đó. *Trong một số trường hợp cần thiết, kiểm toán viên có thể bổ sung thêm vào đoạn này các trách nhiệm của Ban Giám đốc đơn vị liên quan đến việc lập và trình bày thông tin tài chính tương lai theo quy định của pháp luật hoặc do bản chất của dự án, của đơn vị được kiểm tra hoặc theo các điều khoản đã thỏa thuận cụ thể trong hợp đồng giữa hai bên**;*
 
-**(e) Trình bày mục đích và/hoặc giới hạn đối tượng sử dụng thông tin tài chính tương lai (nếu có): **Đối với trường hợp báo cáo kiểm tra về thông tin tài chính tương lai dạng dự tính:* *thông tin tài chính tương lai được lập cho mục đích cụ thể [*nêu rõ mục đích*] và sử dụng các giả định bao gồm cả các giả định mang tính giả thuyết về các sự kiện trong tương lai chưa chắc chắn sẽ xảy ra và các hành động mà Ban Giám đốc đơn vị cũng chưa chắc chắn sẽ thực hiện thì báo cáo cần phải cảnh báo cho người đọc rằng thông tin tài chính tương lai không được sử dụng cho mục đích khác ngoài các mục đích đã được nêu trên báo cáo;
+**(e) Trình bày mục đích và/hoặc giới hạn đối tượng sử dụng thông tin tài chính tương lai (nếu có):**Đối với trường hợp báo cáo kiểm tra về thông tin tài chính tương lai dạng dự tính:* *thông tin tài chính tương lai được lập cho mục đích cụ thể [*nêu rõ mục đích*] và sử dụng các giả định bao gồm cả các giả định mang tính giả thuyết về các sự kiện trong tương lai chưa chắc chắn sẽ xảy ra và các hành động mà Ban Giám đốc đơn vị cũng chưa chắc chắn sẽ thực hiện thì báo cáo cần phải cảnh báo cho người đọc rằng thông tin tài chính tương lai không được sử dụng cho mục đích khác ngoài các mục đích đã được nêu trên báo cáo;
 
 ***(f) Trách nhiệm của kiểm toán viên: Báo cáo kiểm tra phải bao gồm một mục có tiêu đề là “Trách nhiệm của Kiểm toán viên”, trong đó nêu rõ trách nhiệm của kiểm toán viên là kiểm tra và đưa kết luận về thông tin tài chính tương lai dựa trên kết quả của cuộc kiểm tra;* Báo cáo kiểm tra phải nêu rõ rằng công việc kiểm tra đã được tiến hành theo các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo,* *các chuẩn mực nghề nghiệp,* *pháp luật và các quy định có liên quan áp dụng cho việc kiểm tra thông tin tài chính tương lai. *Báo cáo kiểm tra cũng phải giải thích rằng các chuẩn mực và quy định đó yêu cầu kiểm toán viên phải tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp, phải lập kế hoạch và thực hiện cuộc kiểm tra để đạt được mức độ đảm bảo có giới hạn về việc thông tin tài chính tương lai có được lập một cách thích hợp dựa trên các giả định và được trình bày phù hợp với [khuôn khổ về lập và trình bày báo cáo tài chính có liên quan] hay không**;*
 
@@ -5290,7 +5146,7 @@ Thông tin này phản ánh các kết quả có thể có tại ngày lập th�
 
 Ban Giám đốc đơn vị chịu trách nhiệm về việc lập *và trình bày* thông tin tài chính tương lai ***dự báo*** này *trên cơ sở [khuôn khổ về lập và trình bày báo cáo tài chính có liên quan]*, bao gồm cả các giả định làm cơ sở cho *thông tin tài chính** dự báo*** được nêu tại Thuyết minh X.
 
-### ***Trách nhiệm của Kiểm toán viên***
+###***Trách nhiệm của Kiểm toán viên***
 
 *Trách nhiệm của chúng tôi là đưa ra kết luận về thông tin tài chính tương lai **dự báo** dựa trên kết quả cuộc kiểm tra. *
 
@@ -5308,15 +5164,15 @@ Kết quả thực tế có thể sẽ khác biệt với ***thông tin tài ch�
 
 ### ***Trách nhiệm của Ban Giám đốc***
 
-Ban Giám đốc đơn vị chịu trách nhiệm về *lập và trình bày* thông tin tài chính tương lai*** dự tính*** này trên cơ sở *[khuôn khổ về lập và trình bày báo cáo tài chính có liên quan],* bao gồm cả các giả định làm cơ sở cho thông tin tài chính ***dự tính ***được nêu tại Thuyết minh X.
+Ban Giám đốc đơn vị chịu trách nhiệm về *lập và trình bày* thông tin tài chính tương lai*** dự tính*** này trên cơ sở *[khuôn khổ về lập và trình bày báo cáo tài chính có liên quan],* bao gồm cả các giả định làm cơ sở cho thông tin tài chính ***dự tính***được nêu tại Thuyết minh X.
 
-Thông tin tài chính tương lai ***dự tính*** được lập cho mục đích cụ thể… *[nêu rõ mục đích])*. Do đơn vị đang trong giai đoạn bắt đầu hoạt động, thông tin tài chính tương lai ***dự tính*** được lập dựa trên các ***giả định mang tính giả thuyết*** về các sự kiện trong tương lai chưa chắc chắn sẽ xảy ra và các hành động mà Ban Giám đốc cũng chưa chắc chắn sẽ thực hiện. Do đó, thông tin tài chính tương lai*** dự tính*** này sẽ không được sử dụng cho mục đích khác ngoài mục đích nêu trên báo cáo.
+Thông tin tài chính tương lai ***dự tính*** được lập cho mục đích cụ thể… *[nêu rõ mục đích])*. Do đơn vị đang trong giai đoạn bắt đầu hoạt động, thông tin tài chính tương lai ***dự tính*** được lập dựa trên các***giả định mang tính giả thuyết*** về các sự kiện trong tương lai chưa chắc chắn sẽ xảy ra và các hành động mà Ban Giám đốc cũng chưa chắc chắn sẽ thực hiện. Do đó, thông tin tài chính tương lai*** dự tính*** này sẽ không được sử dụng cho mục đích khác ngoài mục đích nêu trên báo cáo.
 
-### ***Trách nhiệm của Kiểm toán viên*
+###***Trách nhiệm của Kiểm toán viên*
 
 *Trách nhiệm của chúng tôi là đưa ra kết luận về thông tin tài chính tương lai **dự tính** dựa trên kết quả của cuộc kiểm tra. *
 
-Chúng tôi đã tiến hành kiểm tra theo các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo,* *các chuẩn mực nghề nghiệp, pháp luật và các quy định có liên quan áp dụng cho việc kiểm tra thông tin tài chính tương lai*. Các chuẩn mực và quy định này yêu cầu chúng tôi tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp, lập kế hoạch và thực hiện cuộc kiểm tra để đạt được sự đảm bảo có giới hạn về việc liệu các giả định có cung cấp được một cơ sở hợp lý cho thông tin tài chính tương lai **dự tính** hay không, liệu thông tin tài chính tương lai **dự tính** của Công ty có được lập một cách thích hợp dựa trên các giả định và được trình bày phù hợp với [khuôn khổ về lập và trình bày báo cáo tài chính có liên quan] hay không*.
+Chúng tôi đã tiến hành kiểm tra theo các chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo,* *các chuẩn mực nghề nghiệp, pháp luật và các quy định có liên quan áp dụng cho việc kiểm tra thông tin tài chính tương lai*. Các chuẩn mực và quy định này yêu cầu chúng tôi tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp, lập kế hoạch và thực hiện cuộc kiểm tra để đạt được sự đảm bảo có giới hạn về việc liệu các giả định có cung cấp được một cơ sở hợp lý cho thông tin tài chính tương lai **dự tính** hay không, liệu thông tin tài chính tương lai**dự tính** của Công ty có được lập một cách thích hợp dựa trên các giả định và được trình bày phù hợp với [khuôn khổ về lập và trình bày báo cáo tài chính có liên quan] hay không*.
 
 ### ***Kết luận của Kiểm toán viên***
 
@@ -5324,23 +5180,21 @@ Trên cơ sở kiểm tra các bằng chứng chứng minh cho các giả địn
 
 Kể cả trong trường hợp các sự kiện được dự kiến dựa trên các giả thuyết đã nêu trên xảy ra thì kết quả thực tế vẫn có thể khác biệt với thông tin tài chính tương lai*** dự tính*** này do các sự kiện được dự kiến khác thường không xảy ra như mong đợi và sự khác biệt đó có thể là trọng yếu…”
 
-30. **Khi kiểm toán viên cho rằng việc trình bày và thuyết minh thông tin tài chính tương lai là không đầy đủ, kiểm toán viên phải đưa kết luận ngoại trừ hoặc kết luận trái ngược trong báo cáo kiểm tra về thông tin tài chính tương lai, hoặc rút khỏi hợp đồng nếu cần thiết. **Ví dụ, thông tin tài chính *tương lai *có thể không trình bày đầy đủ các kết quả có thể mang tính nhạy cảm cao đối với các giả định.
+30.**Khi kiểm toán viên cho rằng việc trình bày và thuyết minh thông tin tài chính tương lai là không đầy đủ, kiểm toán viên phải đưa kết luận ngoại trừ hoặc kết luận trái ngược trong báo cáo kiểm tra về thông tin tài chính tương lai, hoặc rút khỏi hợp đồng nếu cần thiết. **Ví dụ, thông tin tài chính *tương lai *có thể không trình bày đầy đủ các kết quả có thể mang tính nhạy cảm cao đối với các giả định.
 
 31. **Khi kiểm toán viên cho rằng một hoặc một số giả định quan trọng không cung cấp được một cơ sở hợp lý cho thông tin tài chính tương lai dựa trên các giả định về ước tính tốt nhất, hoặc một hoặc một số giả định quan trọng không cung cấp được một cơ sở hợp lý cho các thông tin tài chính tương lai dựa trên các giả định mang tính giả thuyết, kiểm toán viên phải đưa ra kết luận trái ngược về thông tin tài chính tương lai, hoặc rút khỏi hợp đồng.**
 
-32. **Khi việc kiểm tra chịu ảnh hưởng của các điều kiện không cho phép áp dụng một hoặc một số thủ tục được cho là cần thiết trong một số hoàn cảnh cụ thể, thì kiểm toán viên phải rút khỏi hợp đồng hoặc từ chối đưa ra kết luận và mô tả về hạn chế phạm vi kiểm tra trên báo cáo kiểm tra về thông tin tài chính tương lai.**
+32.**Khi việc kiểm tra chịu ảnh hưởng của các điều kiện không cho phép áp dụng một hoặc một số thủ tục được cho là cần thiết trong một số hoàn cảnh cụ thể, thì kiểm toán viên phải rút khỏi hợp đồng hoặc từ chối đưa ra kết luận và mô tả về hạn chế phạm vi kiểm tra trên báo cáo kiểm tra về thông tin tài chính tương lai.**
 
-## **Phụ lục 01 (Hướng dẫn đoạn 28 Chuẩn mực này)**
+##**Phụ lục 01 (Hướng dẫn đoạn 28 Chuẩn mực này)**
 
-### **MẪU BÁO CÁO KIỂM TRA VỀ KIỂM TRA THÔNG TIN TÀI CHÍNH TƯƠNG LAI DỰ BÁO VỚI KẾT LUẬN CHẤP NHẬN TOÀN PHẦNCông ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**MẪU BÁO CÁO KIỂM TRA VỀ KIỂM TRA THÔNG TIN TÀI CHÍNH TƯƠNG LAI DỰ BÁO VỚI KẾT LUẬN CHẤP NHẬN TOÀN PHẦNCông ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO KIỂM TRA*Về kiểm tra thông tin tài chính tương lai dự báo**Kính gửi:* **[Người nhận báo cáo kiểm tra]
+Số: ... /20x5**BÁO CÁO KIỂM TRA*Về kiểm tra thông tin tài chính tương lai dự báo**Kính gửi:* **[Người nhận báo cáo kiểm tra]
 
 Chúng tôi đã thực hiện kiểm tra thông tin tài chính tương lai dự báo kèm theo về *[tên dự án cụ thể, nếu có]* của *Công ty ABC cho giai đoạn từ …. đến …., được lập ngày… tháng… năm, từ trang… đến trang…, bao gồm [tên các báo cáo]. *
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc đơn vị chịu trách nhiệm về việc *lập và trình bày* thông tin tài chính tương lai dự báo này trên cơ sở *[khuôn khổ về lập và trình bày báo cáo tài chính **có liên quan**]*, bao gồm các giả định làm cơ sở cho thông tin tài chính dự báo được nêu tại Thuyết minh X.
 
@@ -5366,15 +5220,13 @@ Kết quả thực tế có thể sẽ khác biệt với thông tin tài chính
 
 ## **Phụ lục 02 (Hướng dẫn đoạn 29 Chuẩn mực này)**
 
-### **MẪU BÁO CÁO KIỂM TRA VỀ KIỂM TRA THÔNG TIN TÀI CHÍNH TƯƠNG LAI DỰ TÍNH VỚI KẾT LUẬN CHẤP NHẬN TOÀN PHẦNCông ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**MẪU BÁO CÁO KIỂM TRA VỀ KIỂM TRA THÔNG TIN TÀI CHÍNH TƯƠNG LAI DỰ TÍNH VỚI KẾT LUẬN CHẤP NHẬN TOÀN PHẦNCông ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO KIỂM TRA*Về kiểm tra thông tin tài chính tương lai dự tính**Kính gửi:*** [Người nhận báo cáo kiểm tra]
+Số: ... /20x5**BÁO CÁO KIỂM TRA*Về kiểm tra thông tin tài chính tương lai dự tính**Kính gửi:*** [Người nhận báo cáo kiểm tra]
 
 Chúng tôi đã thực hiện kiểm tra thông tin tài chính tương lai dự tính kèm theo về *[tên dự án cụ thể, nếu có]*của *Công ty ABC cho giai đoạn từ …. đến …., được lập ngày… tháng… năm, từ trang… đến trang…, bao gồm [tên các báo cáo].*
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc chịu trách nhiệm về việc *lập và trình bày* thông tin tài chính tương lai dự tính này* trên cơ sở* *[khuôn khổ về lập và trình bày báo cáo tài chính **có liên quan**]*, bao gồm các giả định làm cơ sở cho thông tin tài chính dự tính được nêu tại Thuyết minh X.
 
@@ -5422,7 +5274,7 @@ Chuẩn mực số 3420: Hợp đồng dịch vụ đảm bảo về báo cáo t
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* trong việc thực hiện hợp đồng dịch vụ đảm bảo chứng thực hợp lý cho mục đích báo cáo về việc tổng hợp thông tin tài chính theo quy ước trong bản cáo bạch của bên chịu trách nhiệm (xem quy định tại đoạn 12(v) của Chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo số 3000 - Hợp đồng dịch vụ đảm bảo ngoài dịch vụ kiểm toán và soát xét thông tin tài chính quá khứ giải thích thuật ngữ “bên chịu trách nhiệm”). Chuẩn mực này được áp dụng đối với:
 
@@ -5478,7 +5330,7 @@ Hợp đồng dịch vụ này cũng bao gồm việc đánh giá cách trình b
 
 (b) Báo cáo phù hợp với những phát hiện của kiểm toán viên.
 
-### **Giải thích thuật ngữ**
+###**Giải thích thuật ngữ**
 
 11. Trong Chuẩn mực này, các thuật ngữ dưới đây được hiểu như sau:
 
@@ -5504,7 +5356,7 @@ Các điều chỉnh theo quy ước bao gồm các thông tin tài chính có l
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Mối quan hệ với Chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo số 3000**
+###**Mối quan hệ với Chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo số 3000**
 
 12. Kiểm toán viên *và doanh nghiệp kiểm toán* không được khẳng định là đã tuân thủ theo Chuẩn mực này trừ khi đã tuân thủ các quy định và hướng dẫn của cả Chuẩn mực này và Chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo số 3000.
 
@@ -5624,7 +5476,7 @@ d. Quyền tiếp cận với các nhân sự phù hợp của bên bị mua tro
 
 (a) Sử dụng nguồn không thích hợp để chiết xuất thông tin tài chính chưa điều chỉnh; hoặc**
 
-(b) Bỏ sót một điều chỉnh theo quy ước mà đáng ra cần phải có, hoặc đưa ra một điều chỉnh không phù hợp với các tiêu chí được áp dụng, hoặc thực hiện một cách không thích hợp một điều chỉnh theo quy ước **
+(b) Bỏ sót một điều chỉnh theo quy ước mà đáng ra cần phải có, hoặc đưa ra một điều chỉnh không phù hợp với các tiêu chí được áp dụng, hoặc thực hiện một cách không thích hợp một điều chỉnh theo quy ước**
 
 thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu trách nhiệm. Nếu kiểm toán viên không thể thống nhất với bên chịu trách nhiệm về cách thức giải quyết vấn đề, kiểm toán viên phải đánh giá những hành động tiếp theo phải thực hiện (xem hướng dẫn tại đoạn A40 Chuẩn mực này).
 
@@ -5646,7 +5498,7 @@ thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu 
 
 27. Kiểm toán viên phải xem xét các thông tin khác trong bản cáo bạch có thông tin tài chính theo quy ước nhằm phát hiện những điểm không nhất quán trọng yếu (nếu có) với thông tin tài chính theo quy ước hoặc với báo cáo dịch vụ đảm bảo. Khi xem xét các thông tin này, nếu kiểm toán viên phát hiện có điểm không nhất quán trọng yếu hoặc nhận thấy có thông tin sai lệch trọng yếu trong các thông tin khác đó, kiểm toán viên phải thảo luận vấn đề đó với bên chịu trách nhiệm. Nếu việc sửa đổi các vấn đề đó là cần thiết nhưng bên chịu trách nhiệm từ chối sửa đổi thì kiểm toán viên phải thực hiện biện pháp phù hợp (xem hướng dẫn tại đoạn A44 Chuẩn mực này).**
 
-### **Giải trình bằng văn bản**
+###**Giải trình bằng văn bản**
 
 28. Kiểm toán viên phải yêu cầu bên chịu trách nhiệm giải trình bằng văn bản về việc:
 
@@ -5654,13 +5506,13 @@ thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu 
 
 (b) Các thông tin tài chính theo quy ước đã được tổng hợp, trên các khía cạnh trọng yếu, dựa trên cơ sở các tiêu chí được áp dụng.
 
-### **Hình thành ý kiến**
+###**Hình thành ý kiến**
 
 29. Kiểm toán viên phải hình thành ý kiến liệu các thông tin tài chính theo quy ước có được tổng hợp bởi bên chịu trách nhiệm, trên các khía cạnh trọng yếu, dựa trên cơ sở các tiêu chí được áp dụng hay không (xem hướng dẫn tại đoạn A46 - A48 Chuẩn mực này).
 
 30. Để đưa ra ý kiến, kiểm toán viên phải kết luận liệu đã thu thập đầy đủ bằng chứng thích hợp về việc tổng hợp các thông tin tài chính theo quy ước có còn thiếu sót trọng yếu hay không, hoặc về việc sử dụng hoặc áp dụng điều chỉnh theo quy ước có phù hợp hay không. Kết luận đó phải bao gồm đánh giá liệu bên chịu trách nhiệm đã thuyết minh và mô tả đầy đủ các tiêu chí được áp dụng nếu như các tiêu chí đó không được công bố rộng rãi hay không (xem hướng dẫn tại đoạn A49 - A50 Chuẩn mực này).
 
-### **Dạng ý kiến**
+###**Dạng ý kiến**
 
 *Ý kiến chấp nhận toàn phần*
 
@@ -5676,7 +5528,7 @@ thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu 
 
 (c) Tham khảo ý kiến chuyên gia tư vấn pháp luật.**
 
-33. Pháp luật và các quy định có liên quan có thể cho phép công bố bản cáo bạch có ý kiến không phải là ý kiến chấp nhận toàn phần về việc tổng hợp thông tin tài chính theo quy ước, trên các khía cạnh trọng yếu, dựa trên cơ sở các tiêu chí được áp dụng. Trường hợp đó, nếu kiểm toán viên xác định rằng ý kiến không phải là ý kiến chấp nhận toàn phần là phù hợp theo Chuẩn mực số 3000, thì kiểm toán viên phải áp dụng các quy định và hướng dẫn trong Chuẩn mực số 3000 liên quan đến ý kiến không phải là ý kiến chấp nhận toàn phần (xem quy định tại đoạn 74 Chuẩn mực số 3000). **
+33. Pháp luật và các quy định có liên quan có thể cho phép công bố bản cáo bạch có ý kiến không phải là ý kiến chấp nhận toàn phần về việc tổng hợp thông tin tài chính theo quy ước, trên các khía cạnh trọng yếu, dựa trên cơ sở các tiêu chí được áp dụng. Trường hợp đó, nếu kiểm toán viên xác định rằng ý kiến không phải là ý kiến chấp nhận toàn phần là phù hợp theo Chuẩn mực số 3000, thì kiểm toán viên phải áp dụng các quy định và hướng dẫn trong Chuẩn mực số 3000 liên quan đến ý kiến không phải là ý kiến chấp nhận toàn phần (xem quy định tại đoạn 74 Chuẩn mực số 3000).**
 
 *Đoạn “Vấn đề cần nhấn mạnh”*
 
@@ -5686,11 +5538,11 @@ thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu 
 
 35. Báo cáo dịch vụ đảm bảo của kiểm toán viên phải bao gồm tối thiểu những yếu tố cơ bản sau (xem hướng dẫn tại đoạn A57 Chuẩn mực này):
 
-(a) ***Số hiệu và tiêu đề báo cáo:*** Báo cáo dịch vụ đảm bảo phải có số hiệu và tiêu đề chỉ rõ đây là báo cáo đảm bảo độc lập (xem hướng dẫn tại đoạn A51 Chuẩn mực này);
+(a)***Số hiệu và tiêu đề báo cáo:*** Báo cáo dịch vụ đảm bảo phải có số hiệu và tiêu đề chỉ rõ đây là báo cáo đảm bảo độc lập (xem hướng dẫn tại đoạn A51 Chuẩn mực này);
 
-(b) ***Người nhận báo cáo:*** Theo thỏa thuận trong hợp đồng dịch vụ đảm bảo (xem hướng dẫn tại đoạn A52 Chuẩn mực này);
+(b)***Người nhận báo cáo:*** Theo thỏa thuận trong hợp đồng dịch vụ đảm bảo (xem hướng dẫn tại đoạn A52 Chuẩn mực này);
 
-(c) ***Đoạn mở đầu của báo cáo***: Phải nêu rõ (xem hướng dẫn tại đoạn A53 Chuẩn mực này):
+(c)***Đoạn mở đầu của báo cáo***: Phải nêu rõ (xem hướng dẫn tại đoạn A53 Chuẩn mực này):
 
 (i) Thông tin tài chính theo quy ước;
 
@@ -5702,9 +5554,9 @@ thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu 
 
 (v) Tham chiếu đến các tiêu chí được áp dụng mà bên chịu trách nhiệm đã sử dụng để tổng hợp thông tin tài chính theo quy ước, và nguồn của các tiêu chí đó;
 
-(d) ***Đoạn “Trách nhiệm của bên chịu trách nhiệm”***: Xác định rõ trách nhiệm của bên chịu trách nhiệm trong việc tổng hợp thông tin tài chính theo quy ước dựa trên cơ sở các tiêu chí được áp dụng;
+(d)***Đoạn “Trách nhiệm của bên chịu trách nhiệm”***: Xác định rõ trách nhiệm của bên chịu trách nhiệm trong việc tổng hợp thông tin tài chính theo quy ước dựa trên cơ sở các tiêu chí được áp dụng;
 
-(e) ***Đoạn “Trách nhiệm của kiểm toán viên và doanh nghiệp kiểm toán”:*** Xác định trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán* gồm:
+(e)***Đoạn “Trách nhiệm của kiểm toán viên và doanh nghiệp kiểm toán”:*** Xác định trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán* gồm:
 
 (i) Trách nhiệm đưa ra ý kiến về việc liệu thông tin tài chính theo quy ước có được bên chịu trách nhiệm tổng hợp, trên các khía cạnh trọng yếu, dựa trên cơ sở các tiêu chí được áp dụng hay không;
 
@@ -5746,11 +5598,11 @@ thì kiểm toán viên phải thảo luận vấn đề đó với bên chịu 
 
 *Khi thực hiện Chuẩn mực này, phải thực hiện đồng thời với Chuẩn mực Việt Nam về hợp đồng dịch vụ đảm bảo số 3000*
 
-**Phạm vi áp dụng **(hướng dẫn đoạn 01 Chuẩn mực này)
+**Phạm vi áp dụng**(hướng dẫn đoạn 01 Chuẩn mực này)
 
 A1. Chuẩn mực này không áp dụng cho trường hợp thông tin tài chính theo quy ước được lập là một phần trong báo cáo tài chính của đơn vị theo quy định của khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.
 
-**Mục đích của thông tin tài chính theo quy ước trong bản cáo bạch **(hướng dẫn đoạn 04, 11(c), 14(c), 26(a) Chuẩn mực này)
+**Mục đích của thông tin tài chính theo quy ước trong bản cáo bạch**(hướng dẫn đoạn 04, 11(c), 14(c), 26(a) Chuẩn mực này)
 
 A2. Thông tin tài chính theo quy ước thường được đính kèm các thuyết minh liên quan nhằm mục đích trình bày về các vấn đề được hướng dẫn trong đoạn A42 Chuẩn mực này.
 
@@ -5768,7 +5620,7 @@ A5. Tùy thuộc vào cách thức bên chịu trách nhiệm lựa chọn để
 
 (2) Thông tin tài chính tóm lược (ví dụ, giá trị tài sản ròng) được chiết xuất từ báo cáo tài chính đầy đủ.
 
-**Bản chất của hợp đồng dịch vụ đảm bảo hợp lý **(hướng dẫn đoạn 06 Chuẩn mực này)
+**Bản chất của hợp đồng dịch vụ đảm bảo hợp lý**(hướng dẫn đoạn 06 Chuẩn mực này)
 
 A6. Trong phạm vi Chuẩn mực này, việc mô tả các thông tin tài chính theo quy ước “được tổng hợp đúng đắn” được hiểu là các thông tin tài chính theo quy ước đã được bên chịu trách nhiệm tổng hợp, trên các khía cạnh trọng yếu, dựa trên cơ sở các tiêu chí được áp dụng.
 
@@ -5886,7 +5738,7 @@ A18. Rủi ro thông tin tài chính theo quy ước không được tổng hợ
 
 (7) Thuyết minh không đầy đủ, không chính xác hoặc thiếu sót.
 
-*Tìm hiểu** vềcách thức bên chịu trách nhiệm tổng hợp thông tin tài chínhtheo quy ước **và** hoàn cảnh cụ thểcủa hợp đồng dịch vụ* (hướng dẫn đoạn 17 Chuẩn mực này)
+*Tìm hiểu** vềcách thức bên chịu trách nhiệm tổng hợp thông tin tài chínhtheo quy ước**và** hoàn cảnh cụ thểcủa hợp đồng dịch vụ* (hướng dẫn đoạn 17 Chuẩn mực này)
 
 A19. Kiểm toán viên có thể tìm hiểu bằng cách kết hợp các thủ tục sau:
 
@@ -6134,7 +5986,7 @@ A44. Kiểm toán viên có thể phải thực hiện các hành động phù h
 
 (2) Tham khảo ý kiến chuyên gia tư vấn pháp luật.
 
-**Giải trình bằng văn bản **(hướng dẫn đoạn 28(a) Chuẩn mực này)
+**Giải trình bằng văn bản**(hướng dẫn đoạn 28(a) Chuẩn mực này)
 
 A45. Trong một số trường hợp, loại hình giao dịch mà bên chịu trách nhiệm tham gia có thể yêu cầu họ phải lựa chọn các chính sách kế toán mới cho các điều chỉnh theo quy ước do trước đó đơn vị chưa có loại hình giao dịch này. Trường hợp này, kiểm toán viên phải yêu cầu bên chịu trách nhiệm giải trình bằng văn bản, trong đó xác nhận rằng các chính sách kế toán được lựa chọn sẽ là các chính sách đơn vị áp dụng cho các loại giao dịch tương tự.
 
@@ -6232,7 +6084,7 @@ Chúng tôi tin tưởng rằng các bằng chứng mà chúng tôi đã thu th�
 
 Theo ý kiến của chúng tôi, thông tin tài chính theo quy ước đã được tổng hợp, trên các khía cạnh trọng yếu, dựa trên cơ sở* **[**các tiêu chí được áp dụng**]*/[thông tin tài chính theo quy ước đã được tổng hợp một cách đúng đắn trên cơ sở đã nêu].
 
-**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
+**Báo cáo về các yêu cầu khác của pháp luật và các quy định**
 
 [Pháp luật và các quy định có liên quan có thể yêu cầu kiểm toán viên đưa ra ý kiến về các vấn đề khác (xem hướng dẫn tại đoạn A46 - A47 Chuẩn mực này). Mẫu và nội dung của phần này trên báo cáo của kiểm toán viên sẽ thay đổi tùy theo nội dung của báo cáo về các vấn đề khác đó].
 
@@ -6287,9 +6139,9 @@ Chuẩn mực số 4400: Hợp đồng thực hiện các thủ tục thỏa thu
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Mục tiêu của hợp đồng thực hiện các thủ tục thoả thuận trước đối với thông tin tài chính**
+###**Mục tiêu của hợp đồng thực hiện các thủ tục thoả thuận trước đối với thông tin tài chính**
 
-05. **Mục tiêu của hợp đồng thực hiện các thủ tục thoả thuận trước đối với thông tin tài chính là để *người hành nghề* thực hiện các thủ tục, về bản chất là thủ tục kiểm toán mà *người hành nghề*, đơn vị thuê dịch vụ *(hoặc đơn vị được kiểm tra nếu đơn vị thuê dịch vụ không phải là đơn vị được kiểm tra)* và bất kỳ bên thứ ba có trách nhiệm liên quan nào đã thỏa thuận và báo cáo về các phát hiện thực tế.**
+05.**Mục tiêu của hợp đồng thực hiện các thủ tục thoả thuận trước đối với thông tin tài chính là để *người hành nghề* thực hiện các thủ tục, về bản chất là thủ tục kiểm toán mà *người hành nghề*, đơn vị thuê dịch vụ *(hoặc đơn vị được kiểm tra nếu đơn vị thuê dịch vụ không phải là đơn vị được kiểm tra)* và bất kỳ bên thứ ba có trách nhiệm liên quan nào đã thỏa thuận và báo cáo về các phát hiện thực tế.**
 
 06. *Người hành nghề* chỉ cung cấp “Báo cáo về các phát hiện thực tế” từ việc thực hiện các thủ tục thoả thuận trước mà không đưa ra bất kỳ sự đảm bảo nào. Do đó, người sử dụng báo cáo về các phát hiện thực tế phải tự đánh giá các thủ tục và các phát hiện do *người hành nghề* báo cáo và tự đưa ra kết luận dựa trên báo cáo về các phát hiện thực tế của *người hành nghề*.
 
@@ -6297,7 +6149,7 @@ Chuẩn mực số 4400: Hợp đồng thực hiện các thủ tục thỏa thu
 
 ### **Nguyên tắc chung của hợp đồng thực hiện các thủ tục thoả thuận trước đối với thông tin tài chính**
 
-08. ***Người hành nghề* phải tuân thủ *Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán***. Các nguyên tắc đạo đức chi phối trách nhiệm nghề nghiệp của *người hành nghề* khi thực hiện loại hợp đồng dịch vụ này gồm:
+08.***Người hành nghề* phải tuân thủ *Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán***. Các nguyên tắc đạo đức chi phối trách nhiệm nghề nghiệp của *người hành nghề* khi thực hiện loại hợp đồng dịch vụ này gồm:
 
 (a) Tính chính trực;
 
@@ -6313,7 +6165,7 @@ Tính độc lập không phải là yêu cầu bắt buộc đối với hợp 
 
 ### **Xác định các điều khoản của hợp đồng dịch vụ**
 
-09. ***Người hành nghề* phải đảm bảo với đơn vị thuê dịch vụ và các bên khác nhận báo cáo về các phát hiện thực tế rằng các bên đều đã hiểu rõ về các thủ tục thoả thuận trước và các điều kiện của hợp đồng dịch vụ**.
+09.***Người hành nghề* phải đảm bảo với đơn vị thuê dịch vụ và các bên khác nhận báo cáo về các phát hiện thực tế rằng các bên đều đã hiểu rõ về các thủ tục thoả thuận trước và các điều kiện của hợp đồng dịch vụ**.
 
 Các vấn đề được thoả thuận gồm:
 
@@ -6343,15 +6195,15 @@ Ngoài ra, *người hành nghề* có thể xem xét đính kèm theo hợp đ�
 
 ### **Lập kế hoạch**
 
-13. ***Người hành nghề* phải lập kế hoạch thực hiện công việc để hợp đồng dịch vụ được thực hiện một cách hiệu quả.**
+13.***Người hành nghề* phải lập kế hoạch thực hiện công việc để hợp đồng dịch vụ được thực hiện một cách hiệu quả.**
 
-### **Tài liệu, hồ sơ**
+###**Tài liệu, hồ sơ**
 
-14. ***Người hành nghề* phải thu thập, lưu trữ trong hồ sơ các tài liệu, thông tin cần thiết để làm cơ sở cho báo cáo về các phát hiện thực tế và làm bằng chứng cho thấy hợp đồng dịch vụ đã được thực hiện phù hợp với quy định và hướng dẫn của Chuẩn mực này cũng như các điều khoản của hợp đồng**.
+14.***Người hành nghề* phải thu thập, lưu trữ trong hồ sơ các tài liệu, thông tin cần thiết để làm cơ sở cho báo cáo về các phát hiện thực tế và làm bằng chứng cho thấy hợp đồng dịch vụ đã được thực hiện phù hợp với quy định và hướng dẫn của Chuẩn mực này cũng như các điều khoản của hợp đồng**.
 
-### **Các thủ tục và bằng chứng**
+###**Các thủ tục và bằng chứng**
 
-15. ***Người hành nghề* phải thực hiện các thủ tục đã thỏa thuận trước và sử dụng các bằng chứng thu thập được làm cơ sở cho báo cáo về các phát hiện thực tế.**
+15.***Người hành nghề* phải thực hiện các thủ tục đã thỏa thuận trước và sử dụng các bằng chứng thu thập được làm cơ sở cho báo cáo về các phát hiện thực tế.**
 
 16. Các phương pháp thu thập bằng chứng áp dụng trong một hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính có thể gồm:
 
@@ -6369,13 +6221,13 @@ Ngoài ra, *người hành nghề* có thể xem xét đính kèm theo hợp đ�
 
 Phụ lục 02 Chuẩn mực này là mẫu “Báo cáo về các phát hiện thực tế” trong đó gồm danh mục các thủ tục đã được sử dụng trong loại hợp đồng thực hiện các thủ tục thỏa thuận trước (mục 1, 2, 3, 4).
 
-### **Báo cáo về các phát hiện thực tế **
+### **Báo cáo về các phát hiện thực tế**
 
 17. Báo cáo về các phát hiện thực tế cần mô tả đầy đủ chi tiết mục đích và các thủ tục thoả thuận trước của hợp đồng để người đọc báo cáo có thể hiểu được nội dung và phạm vi công việc đã thực hiện.
 
 18. **Báo cáo về các phát hiện thực tế gồm các yếu tố sau:(a) Số hiệu và tiêu đề báo cáo (“Báo cáo về các phát hiện thực tế”); (b) Bên nhận báo cáo (thông thường là khách hàng yêu cầu *người hành nghề* thực hiện các thủ tục thỏa thuận trước);(c) Xác định phạm vi thông tin tài chính hoặc phi tài chính có áp dụng các thủ tục thoả thuận trước;(d) Nêu rõ các thủ tục đã thực hiện là các thủ tục đã thoả thuận với bên nhận báo cáo;(e) Nêu rõ công việc đã thực hiện phù hợp với các quy định và hướng dẫn của Chuẩn mực này và các chuẩn mực khác có liên quan, nếu có;(f) Khi không "độc lập" với đơn vị thuê dịch vụ *(hoặc đơn vị được kiểm tra nếu đơn vị thuê dịch vụ không phải là đơn vị được kiểm tra)* thì *người hành nghề* cần nêu rõ;(g) Xác định mục đích của các thủ tục thỏa thuận trước đã thực hiện;(h) Danh mục các thủ tục cụ thể đã thực hiện;(i) Mô tả các phát hiện thực tế của *người hành nghề* bao gồm đầy đủ chi tiết các sai sót và các ngoại lệ đã phát hiện;(j) Nêu rõ rằng các thủ tục đã được thực hiện không phải là các thủ tục của một cuộc kiểm toán hoặc soát xét và do đó *người hành nghề* không đưa ra bất kỳ sự đảm bảo nào;(k) Nêu rõ nếu *người hành nghề* thực hiện thêm các thủ tục, thực hiện kiểm toán hoặc soát xét thì sẽ có thể phát hiện và đưa vào báo cáo các kết quả khác;l) Nêu rõ báo cáo về các phát hiện thực tế sẽ chỉ được gửi cho các bên đã cùng tham gia thoả thuận về các thủ tục được thực hiện;m) Nêu rõ (nếu cần) báo cáo về các phát hiện thực tế chỉ liên quan đến các yếu tố, tài khoản, khoản mục hoặc thông tin tài chính hoặc phi tài chính xác định mà không liên quan đến toàn bộ báo cáo tài chính của đơn vị;n) Ngày lập báo cáo về các phát hiện thực tế;o) Tên và địa chỉ của doanh nghiệp kế toán, kiểm toán;p) Chữ ký, họ và tên của *người hành nghề* và đóng dấu:**
 
-*Báo cá**o về các phát hiện thực tế** phải có chữ ký của **kế toán viên hành nghề hoặc kiểm toán viên hành nghềlà người đại diện theo pháp luật** hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật của doanh nghiệp kế toán, kiểm toán**. Người đại diện theo pháp luật hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật được ký báo cáo về các phát hiện thực tế phải là thành viên Ban Giám đốc phụ trách tổng thể hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính. Dưới chữ ký phải ghi rõ họ và tên, số Giấy phép hành nghề kế toán, kiểm toán theo quy định của pháp luật. Trên chữ ký của thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ phải đóng dấu của doanh nghiệp kế toán, kiểm toán (hoặc chi nhánh doanh nghiệp kế toán, kiểm toán) phát hành báo cáo*;
+*Báo cá**o về các phát hiện thực tế** phải có chữ ký của**kế toán viên hành nghề hoặc kiểm toán viên hành nghềlà người đại diện theo pháp luật** hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật của doanh nghiệp kế toán, kiểm toán**. Người đại diện theo pháp luật hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật được ký báo cáo về các phát hiện thực tế phải là thành viên Ban Giám đốc phụ trách tổng thể hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính. Dưới chữ ký phải ghi rõ họ và tên, số Giấy phép hành nghề kế toán, kiểm toán theo quy định của pháp luật. Trên chữ ký của thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ phải đóng dấu của doanh nghiệp kế toán, kiểm toán (hoặc chi nhánh doanh nghiệp kế toán, kiểm toán) phát hành báo cáo*;
 
 *Trường hợp hợp đồng dịch vụ do cá nhân người hành nghề kế toán có đăng ký kinh doanh dịch vụ kế toán thực hiện thì báo cáo về các phát hiện thực tế có một chữ ký của kế toán viên hành nghề, dưới chữ ký phải ghi rõ họ và tên, số Giấy phép hành nghề kế toán theo quy định của pháp luật. Trên chữ ký của kế toán viên hành nghề phải đóng dấu của cơ sở kinh doanh (nếu có).*
 
@@ -6391,9 +6243,9 @@ Phụ lục số 02 Chuẩn mực này là mẫu “Báo cáo về các phát hi
 
 (Hướng dẫn đoạn 09 Chuẩn mực này)
 
-### **MẪU HỢP ĐỒNG DỊCH VỤ **
+###**MẪU HỢP ĐỒNG DỊCH VỤ **
 
-### **THỰC HIỆN CÁC THỦ TỤC THỎA THUẬN TRƯỚC**
+###**THỰC HIỆN CÁC THỦ TỤC THỎA THUẬN TRƯỚC**
 
 Hợp đồng này không nhằm đưa ra một hợp đồng chuẩn. Hợp đồng này cần được thay đổi cho phù hợp với các yêu cầu và hoàn cảnh cụ thể.
 
@@ -6417,9 +6269,7 @@ Số: * ..../*HĐDV* ***
 
 · Căn cứ Chuẩn mực Việt Nam về dịch vụ liên quan số 4400 - Hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính;
 
-Hợp đồng này được lập bởi và giữa các bên:
-
-**BÊN A : ……………………………………........................................................................Người đại diện : ……………………………………….....................................**
+Hợp đồng này được lập bởi và giữa các bên:**BÊN A : ……………………………………........................................................................Người đại diện : ……………………………………….....................................**
 
 Chức vụ : ……………………………………….....................................
 
@@ -6455,9 +6305,7 @@ Tại Ngân hàng : ………………………………………...............
 
 Bên B sẽ thực hiện các thủ tục sau và sẽ báo cáo cho Bên A về các phát hiện thực tế từ công việc của Bên B:
 
-[Mô tả nội dung, lịch trình và phạm vi của các thủ tục được thực hiện bao gồm các tham chiếu cụ thể đến các tài liệu, sổ kế toán sẽ được xem xét, những người cần tiếp xúc và những bên sẽ được yêu cầu xác nhận].
-
-**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
+[Mô tả nội dung, lịch trình và phạm vi của các thủ tục được thực hiện bao gồm các tham chiếu cụ thể đến các tài liệu, sổ kế toán sẽ được xem xét, những người cần tiếp xúc và những bên sẽ được yêu cầu xác nhận].**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
 
 *Trách nhiệm của Bên A:*
 
@@ -6481,11 +6329,9 @@ Các thủ tục mà Bên B sẽ thực hiện không hình thành một cuộc 
 
 Sau khi hoàn thành thực hiện các thủ tục thỏa thuận trước, Bên B sẽ cung cấp cho Bên A ........... bộ báo cáo về các phát hiện thực tế bằng tiếng Việt, ............. bộ báo cáo về các phát hiện thực tế bằng tiếng (Anh).
 
-Báo cáo về các phát hiện thực tế sẽ được lập bằng văn bản, gồm các nội dung theo quy định của Chuẩn mực Việt Nam về dịch vụ liên quan số 4400 - Hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính, pháp luật và các quy định có liên quan.
+Báo cáo về các phát hiện thực tế sẽ được lập bằng văn bản, gồm các nội dung theo quy định của Chuẩn mực Việt Nam về dịch vụ liên quan số 4400 - Hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính, pháp luật và các quy định có liên quan.**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
 
-**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
-
-Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: .............VND (bằng chữ: ............). **
+Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: .............VND (bằng chữ: ............).**
 
 Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, ăn ở và phụ phí khác và chưa bao gồm 10% thuế GTGT.
 
@@ -6493,17 +6339,13 @@ Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, 
 
 Phí dịch vụ sẽ được thanh toán bằng chuyển khoản trực tiếp vào tài khoản của Bên B.
 
-Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật về thuế hiện hành.
-
-**ĐIỀU 5: CAM KẾT THỰC HIỆN**
+Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật về thuế hiện hành.**ĐIỀU 5: CAM KẾT THỰC HIỆN**
 
 Hai bên cam kết thực hiện tất cả các điều khoản đã ghi trong hợp đồng. Trong quá trình thực hiện, nếu phát sinh vướng mắc, hai bên phải kịp thời thông báo cho nhau để cùng tìm phương án giải quyết. Mọi thay đổi phải được thông báo trực tiếp cho mỗi bên bằng văn bản (hoặc qua email) theo địa chỉ trên đây.
 
 Thời gian hoàn thành dịch vụ thực hiện các thủ tục thỏa thuận trước dự kiến là ........ ngày kể từ ngày hợp đồng có hiệu lực (hoặc ngày bắt đầu thực hiện dịch vụ).
 
-Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.
-
-**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
+Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
 
 Hợp đồng này được lập thành ........... bản (............... bản tiếng Việt và ............. bản tiếng (Anh), mỗi bên giữ ........... bản tiếng Việt và ........... bản tiếng (Anh)), có giá trị như nhau và có hiệu lực kể từ ngày có đủ chữ ký, con dấu của cả hai bên.
 
@@ -6511,19 +6353,17 @@ Hợp đồng này tự động được thanh lý sau khi Bên A và Bên B đ�
 
 | *Đại diện Bên A* | *Đại diện Bên B* |
 | --- | --- |
-| **CÔNG TY …………** | **CÔNG TY KIỂM TOÁN XYZ** |
-| **Giám đốc** | **Giám đốc** |
+| **CÔNG TY …………** |**CÔNG TY KIỂM TOÁN XYZ** |
+|**Giám đốc** |**Giám đốc** |
 | *(Chữ ký, họ và tên, đóng dấu)* | *(Chữ ký, họ và tên, đóng dấu)* |
 
-### **MẪU THƯ HẸN THỰC HIỆN CÁC THỦ TỤC THỎA THUẬN TRƯỚC **
+### **MẪU THƯ HẸN THỰC HIỆN CÁC THỦ TỤC THỎA THUẬN TRƯỚC**
 
 Thư hẹn này không nhằm đưa ra một thư hẹn chuẩn. Thư hẹn này cần được thay đổi cho phù hợp với các yêu cầu và hoàn cảnh cụ thể.
 
 **Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**THƯ HẸN THỰC HIỆN CÁC THỦ TỤC THỎA THUẬN TRƯỚC*Kính gửi***: [Ban Giám đốc hoặc đại diện phù hợp khác của khách hàng sử dụng dịch vụ]
+Số: ... /20x5**THƯ HẸN THỰC HIỆN CÁC THỦ TỤC THỎA THUẬN TRƯỚC*Kính gửi***: [Ban Giám đốc hoặc đại diện phù hợp khác của khách hàng sử dụng dịch vụ]
 
 Thư này để khẳng định với Quý Công ty là chúng tôi đã hiểu rõ các điều khoản và mục tiêu của dịch vụ thực hiện các thủ tục thỏa thuận trước, nội dung và giới hạn của dịch vụ mà chúng tôi sẽ cung cấp. Công việc của chúng tôi được thực hiện phù hợp với quy định của Chuẩn mực Việt Nam về dịch vụ liên quan số 4400 - Hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính và chúng tôi sẽ nêu rõ điều này trong báo cáo về các phát hiện thực tế của chúng tôi.
 
@@ -6565,11 +6405,9 @@ Giám đốc**
 
 (Hướng dẫn đoạn 18 Chuẩn mực này)
 
-### **MẪU BÁO CÁO VỀ CÁC PHÁT HIỆN THỰC TẾ LIÊN QUAN TỚI KHOẢN NỢ PHẢI TRẢ NGƯỜI BÁN Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**MẪU BÁO CÁO VỀ CÁC PHÁT HIỆN THỰC TẾ LIÊN QUAN TỚI KHOẢN NỢ PHẢI TRẢ NGƯỜI BÁN Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO VỀ CÁC PHÁT HIỆN THỰC TẾ*Kính gửi***: [Những người liên quan (các bên ký kết hợp đồng với doanh nghiệp kiểm toán)]
+Số: ... /20x5**BÁO CÁO VỀ CÁC PHÁT HIỆN THỰC TẾ*Kính gửi***: [Những người liên quan (các bên ký kết hợp đồng với doanh nghiệp kiểm toán)]
 
 Chúng tôi đã thực hiện các thủ tục thoả thuận trước với Quý Công ty và được ghi dưới đây liên quan tới khoản phải trả người bán của công ty ABC tại ngày... tháng… năm… được trình bày trong tài liệu kèm theo *(không đưa ra trong ví dụ này)*. Công việc của chúng tôi được thực hiện phù hợp với Chuẩn mực Việt Nam về dịch vụ liên quan số 4400 - Hợp đồng thực hiện các thủ tục thỏa thuận trước đối với thông tin tài chính. Các thủ tục được thực hiện chỉ nhằm hỗ trợ Quý Công ty trong việc đánh giá tính phù hợp của các khoản phải trả người bán và được tóm tắt như sau:
 
@@ -6599,7 +6437,7 @@ Báo cáo của chúng tôi chỉ sử dụng cho mục đích được trình b
 
 [(Hà Nội), ngày ... tháng ... năm...]
 
-|  | **Công ty kiểm toán XYZ** |
+|  |**Công ty kiểm toán XYZ** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán (***):… |
 
@@ -6727,7 +6565,7 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 ## **Yêu cầu**
 
-## **Thực hiện dịch vụ tổng hợp thông tin tài chính tuân thủ theo Chuẩn mực này **
+##**Thực hiện dịch vụ tổng hợp thông tin tài chính tuân thủ theo Chuẩn mực này **
 
 18. Người hành nghề phải hiểu biết về toàn bộ nội dung chuẩn mực, kể cả phần hướng dẫn áp dụng, để hiểu rõ các mục tiêu, áp dụng các quy định và hướng dẫn của Chuẩn mực này một cách phù hợp.
 
@@ -6741,11 +6579,11 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 21. Người hành nghề phải tuân thủ chuẩn mực và quy định về đạo đức nghề nghiệp có liên quan (xem hướng dẫn tại đoạn A19 - A21 Chuẩn mực này).
 
-## **Xét đoán chuyên môn**
+##**Xét đoán chuyên môn**
 
 22. Người hành nghề phải thực hiện các xét đoán chuyên môn khi thực hiện dịch vụ tổng hợp thông tin tài chính (xem hướng dẫn tại đoạn A22 - A24 Chuẩn mực này).
 
-## **Kiểm soát chất lượng hợp đồng dịch vụ**
+##**Kiểm soát chất lượng hợp đồng dịch vụ**
 
 23. Thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ phải chịu trách nhiệm về các vấn đề sau:
 
@@ -6763,7 +6601,7 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 (v) Chịu trách nhiệm về việc lưu trữ tài liệu, hồ sơ thích hợp của hợp đồng dịch vụ.
 
-## **Chấp nhận và duy trì hợp đồng dịch vụ**
+##**Chấp nhận và duy trì hợp đồng dịch vụ**
 
 *Duy trì quan hệ khách hàng, chấp nhận hợp đồng dịch vụ và thỏa thuận về các điều khoản của hợp đồng dịch vụ*
 
@@ -6797,7 +6635,7 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 27. Trong quá trình thực hiện dịch vụ tổng hợp thông tin tài chính, người hành nghề phải trao đổi kịp thời với Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ (trong phạm vi phù hợp) về các vấn đề liên quan tới dịch vụ tổng hợp mà theo xét đoán chuyên môn của người hành nghề là quan trọng và cần thiết phải thông báo cho Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ (xem hướng dẫn tại đoạn A41 Chuẩn mực này).
 
-## **Thực hiện hợp đồng dịch vụ**
+##**Thực hiện hợp đồng dịch vụ**
 
 *Hiểu biết của người hành nghề*
 
@@ -6843,7 +6681,7 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 (c) Bản chính thức của thông tin tài chính được tổng hợp mà trên đó, Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ (trong phạm vi phù hợp) đã xác nhận trách nhiệm của họ và báo cáo dịch vụ tổng hợp của người hành nghề (xem hướng dẫn tại đoạn A62 Chuẩn mực này).
 
-## **Báo cáo dịch vụ tổng hợp của người hành nghề**
+##**Báo cáo dịch vụ tổng hợp của người hành nghề**
 
 39. Mục đích quan trọng của báo cáo dịch vụ tổng hợp của người hành nghề là để trình bày rõ ràng về bản chất của dịch vụ tổng hợp, vai trò và trách nhiệm của người hành nghề trong hợp đồng dịch vụ. Báo cáo của người hành nghề không phải là phương tiện để trình bày ý kiến hoặc đưa ra kết luận về thông tin tài chính dưới bất kỳ hình thức nào.
 
@@ -6879,7 +6717,7 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 (k) Ngày lập báo cáo dịch vụ tổng hợp của người hành nghề;
 
-(l) Chữ ký, họ và tên của người hành nghề và đóng dấu: *Báo cá**o dịch vụ tổng hợp** phải có chữ ký của **kế toán viên hành nghề hoặc kiểm toán viên hành nghề** là người đại diện theo pháp luật** hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật**. Người đại diện theo pháp luật hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật ký báo cáo dịch vụ tổng hợp phải là thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ **tổng hợp thông tin tài chính**. Dưới chữ ký phải ghi rõ họ và tên, số Giấy phép hành nghề kế toán, kiểm toán theo quy định của pháp luật. Trên chữ ký của thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ phải đóng dấu của doanh nghiệp kế toán, kiểm toán (hoặc chi nhánh doanh nghiệp kế toán, kiểm toán) phát hành báo cáo*;
+(l) Chữ ký, họ và tên của người hành nghề và đóng dấu: *Báo cá**o dịch vụ tổng hợp** phải có chữ ký của**kế toán viên hành nghề hoặc kiểm toán viên hành nghề** là người đại diện theo pháp luật** hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật**. Người đại diện theo pháp luật hoặc người được ủy quyền bằng văn bản của người đại diện theo pháp luật ký báo cáo dịch vụ tổng hợp phải là thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ**tổng hợp thông tin tài chính**. Dưới chữ ký phải ghi rõ họ và tên, số Giấy phép hành nghề kế toán, kiểm toán theo quy định của pháp luật. Trên chữ ký của thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ phải đóng dấu của doanh nghiệp kế toán, kiểm toán (hoặc chi nhánh doanh nghiệp kế toán, kiểm toán) phát hành báo cáo*;
 
 *Trường hợp hợp đồng dịch vụ do cá nhân người hành nghề kế toán có đăng ký kinh doanh dịch vụ kế toán thực hiện thì báo cáo dịch vụ tổng hợp có một chữ ký của kế toán viên hành nghề, dưới chữ ký phải ghi rõ họ và tên, số Giấy phép hành nghề kế toán theo quy định của pháp luật. Trên chữ ký của kế toán viên hành nghề phải đóng dấu của cơ sở kinh doanh (nếu có).*
 
@@ -6889,7 +6727,7 @@ Khi thông tin tài chính được lập theo khuôn khổ về trình bày h�
 
 ## **III/ HƯỚNG DẪN ÁP DỤNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 *Các lưu ý chung (hướng dẫn đoạn 01 Chuẩn mực này)*
 
@@ -6999,7 +6837,7 @@ A18. Ví dụ về khuôn khổ lập và trình bày báo cáo tài chính cho 
 
 (ii) Cơ sở kế toán thực thu, thực chi để lập Báo cáo thu chi (ví dụ, cho mục đích phân bổ khoản chênh lệch giữa thu và chi cho các chủ sở hữu một tài sản cho thuê hoặc ghi nhận thu chi quỹ tiền mặt của một câu lạc bộ).
 
-**Chuẩn mực và các quy định về đạo đức nghề nghiệp **(hướng dẫn đoạn 21 Chuẩn mực này)
+**Chuẩn mực và các quy định về đạo đức nghề nghiệp**(hướng dẫn đoạn 21 Chuẩn mực này)
 
 A19. Phần A của Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán quy định các nguyên tắc cơ bản về đạo đức nghề nghiệp mà người hành nghề phải tuân thủ, đồng thời hướng dẫn áp dụng các nguyên tắc đó. Các nguyên tắc cơ bản bao gồm:
 
@@ -7055,9 +6893,7 @@ A24. Việc thực hiện xét đoán chuyên môn trong từng hợp đồng d�
 
 (2) Hiểu biết của người hành nghề về ngành nghề kinh doanh và hoạt động của đơn vị, bao gồm hệ thống kế toán và việc áp dụng khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng trong lĩnh vực mà đơn vị đang hoạt động;
 
-(3) Mức độ đòi hỏi Ban Giám đốc đơn vị đưa ra các xét đoán trong việc lập và trình bày thông tin tài chính.
-
-**Kiểm soát chất lượng ở cấp độ hợp đồng dịch vụ **(hướng dẫn đoạn 23(b) Chuẩn mực này)
+(3) Mức độ đòi hỏi Ban Giám đốc đơn vị đưa ra các xét đoán trong việc lập và trình bày thông tin tài chính.**Kiểm soát chất lượng ở cấp độ hợp đồng dịch vụ **(hướng dẫn đoạn 23(b) Chuẩn mực này)
 
 A25. Để thực hiện trách nhiệm đối với chất lượng tổng thể của hợp đồng dịch vụ, mọi hành động của thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ và mọi trao đổi với các thành viên khác trong nhóm thực hiện hợp đồng dịch vụ đều phải nhấn mạnh tầm quan trọng của việc đạt được chất lượng hợp đồng dịch vụ thông qua việc:
 
@@ -7077,7 +6913,7 @@ Xác định việc chấp nhận hoặc duy trì quan hệ khách hàng và h�
 
 A27. Chuẩn mực kiểm soát chất lượng số 1 quy định trách nhiệm của doanh nghiệp kế toán, kiểm toán trong việc xây dựng các chính sách và thủ tục để có sự đảm bảo hợp lý rằng doanh nghiệp kế toán, kiểm toán và tất cả cán bộ, nhân viên của doanh nghiệp tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan. Chuẩn mực này quy định trách nhiệm của thành viên Ban Giám đốc phụ trách tổng thể hợp đồng dịch vụ đối với việc thành viên nhóm thực hiện hợp đồng dịch vụ tuân thủ theo chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan.
 
-### **Chấp nhận và duy trì hợp đồng dịch vụ **
+### **Chấp nhận và duy trì hợp đồng dịch vụ**
 
 *Xác định mục đích sử dụng thông tin tài chính (hướng dẫn đoạn 24(a) Chuẩn mực này)*
 
@@ -7163,7 +6999,7 @@ A40. Người hành nghề có thể quyết định không lập hợp đồng 
 
 (7) Có sự thay đổi trong khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.
 
-**Trao đổi với Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ **(hướng dẫn đoạn 27 Chuẩn mực này)
+**Trao đổi với Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ**(hướng dẫn đoạn 27 Chuẩn mực này)
 
 A41. Thời gian phù hợp cho việc trao đổi sẽ thay đổi tùy theo từng hoàn cảnh cụ thể của hợp đồng dịch vụ tổng hợp. Các hoàn cảnh liên quan bao gồm tầm quan trọng và bản chất của vấn đề cần trao đổi và kỳ vọng sẽ được Ban Giám đốc hoặc Ban quản trị đơn vị sử dụng dịch vụ giải quyết. Ví dụ, người hành nghề cần trao đổi sớm nhất khi có thể về một khó khăn lớn gặp phải trong quá trình thực hiện dịch vụ nếu Ban Giám đốc hoặc Ban quản trị đơn vị có thể hỗ trợ người hành nghề giải quyết khó khăn đó.
 
@@ -7233,7 +7069,7 @@ Trường hợp yêu cầu người hành nghề rút khỏi hợp đồng dịc
 
 A52. Trong trường hợp việc rút khỏi hợp đồng dịch vụ là cần thiết như quy định trong Chuẩn mực này, người hành nghề có trách nhiệm thông báo cho Ban Giám đốc và Ban quản trị đơn vị lí do rút khỏi hợp đồng, cũng như giải thích nghĩa vụ về đạo đức nghề nghiệp của người hành nghề.
 
-**Tài liệu, hồ sơ về hợp đồng dịch vụ **(hướng dẫn đoạn 38 Chuẩn mực này)
+**Tài liệu, hồ sơ về hợp đồng dịch vụ**(hướng dẫn đoạn 38 Chuẩn mực này)
 
 A53.Tài liệu, hồ sơ quy định và hướng dẫn tại Chuẩn mực này sử dụng cho nhiều mục đích, bao gồm:
 
@@ -7245,7 +7081,7 @@ A54. Người hành nghề có thể cân nhắc việc lưu trong hồ sơ hợ
 
 A55. Trong tài liệu ghi chép về việc đối chiếu thông tin tài chính được tổng hợp với các ghi chép, tài liệu, các giải thích và thông tin khác do Ban Giám đốc đơn vị cung cấp cho mục đích tổng hợp thông tin tài chính, người hành nghề có thể lưu bảng đối chiếu số dư các tài khoản trên Sổ Cái của đơn vị với thông tin tài chính được tổng hợp, bao gồm các bút toán điều chỉnh hoặc các sửa đổi khác đối với thông tin tài chính mà người hành nghề đồng ý với Ban Giám đốc trong quá trình thực hiện hợp đồng dịch vụ.
 
-**Báo cáo dịch vụ tổng hợp của người hành nghề **(hướng dẫn đoạn 40 Chuẩn mực này)
+**Báo cáo dịch vụ tổng hợp của người hành nghề**(hướng dẫn đoạn 40 Chuẩn mực này)
 
 A56. Báo cáo của người hành nghề về dịch vụ tổng hợp thông tin tài chính phải được lập bằng văn bản, bao gồm dạng in ra giấy hoặc bằng các phương tiện điện tử.
 
@@ -7277,7 +7113,7 @@ A63. Phụ lục 02 của Chuẩn mực này bao gồm các ví dụ về báo c
 
 (Hướng dẫn đoạn 25, A37, A39 Chuẩn mực này)
 
-### **VÍ DỤ VỀ MẪU "HỢP ĐỒNG DỊCH VỤ TỔNG HỢP"**
+###**VÍ DỤ VỀ MẪU "HỢP ĐỒNG DỊCH VỤ TỔNG HỢP"**
 
 Phụ lục này cung cấp ví dụ về mẫu "Hợp đồng dịch vụ tổng hợp", thể hiện các quy định và hướng dẫn của Chuẩn mực này. Mẫu hợp đồng này là tài liệu hướng dẫn nên có thể được thay đổi cho phù hợp với hoàn cảnh cụ thể của từng hợp đồng dịch vụ tổng hợp. Mẫu hợp đồng này sử dụng cho dịch vụ tổng hợp báo cáo tài chính cho một kỳ báo cáo và được sửa đổi để áp dụng cho dịch vụ tổng hợp nhiều kỳ như quy định tại đoạn 26 Chuẩn mực này. Doanh nghiệp kế toán, kiểm toán có thể cần tham khảo ý kiến của chuyên gia tư vấn pháp luật khi soạn thảo hợp đồng dịch vụ tổng hợp.
 
@@ -7351,9 +7187,7 @@ Bên B đồng ý cung cấp cho Bên A dịch vụ tổng hợp báo cáo 
 
 Báo cáo tài chính này không bao gồm Bản thuyết minh báo cáo tài chính ngoài phần thuyết minh liên quan tới cơ sở kế toán như được trình bày trong hợp đồng này.
 
-Mục đích của báo cáo tài chính được sử dụng nhằm cung cấp thông tin tài chính tổng hợp cho cả năm, phản ánh tình hình tài chính của Bên A tại ngày 31 tháng 12 năm 20x4 cũng như kết quả hoạt động kinh doanh cho năm kết thúc cùng ngày. Báo cáo tài chính chỉ sử dụng cho Ban Giám đốc của Bên A mà không sử dụng cho các bên khác.
-
-**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
+Mục đích của báo cáo tài chính được sử dụng nhằm cung cấp thông tin tài chính tổng hợp cho cả năm, phản ánh tình hình tài chính của Bên A tại ngày 31 tháng 12 năm 20x4 cũng như kết quả hoạt động kinh doanh cho năm kết thúc cùng ngày. Báo cáo tài chính chỉ sử dụng cho Ban Giám đốc của Bên A mà không sử dụng cho các bên khác.**ĐIỀU 2: TRÁCH NHIỆM CỦA CÁC BÊN**
 
 *Trách nhiệm của Bên A*
 
@@ -7387,11 +7221,9 @@ Sau khi kết thúc công việc tổng hợp thông tin tài chính, Bên B s
 
 Báo cáo tổng hợp thông tin tài chính sẽ được lập bằng văn bản, gồm các nội dung theo quy định của Chuẩn mực Việt Nam về dịch vụ liên quan số 4410 - Dịch vụ tổng hợp thông tin tài chính, pháp luật và quy định có liên quan.
 
-Báo cáo này diễn giải về báo cáo tài chính và công việc chúng tôi đã thực hiện cho dịch vụ tổng hợp này [xem bản chi tiết công việc đính kèm]. Báo cáo này cũng sẽ lưu ý việc sử dụng báo cáo tài chính chỉ giới hạn cho mục đích đã nêu ra trong hợp đồng này, và việc cung cấp và sử dụng báo cáo dịch vụ tổng hợp của Bên B cũng chỉ giới hạn trong Ban Giám đốc của Bên A.
+Báo cáo này diễn giải về báo cáo tài chính và công việc chúng tôi đã thực hiện cho dịch vụ tổng hợp này [xem bản chi tiết công việc đính kèm]. Báo cáo này cũng sẽ lưu ý việc sử dụng báo cáo tài chính chỉ giới hạn cho mục đích đã nêu ra trong hợp đồng này, và việc cung cấp và sử dụng báo cáo dịch vụ tổng hợp của Bên B cũng chỉ giới hạn trong Ban Giám đốc của Bên A.**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
 
-**ĐIỀU 4: PHÍ DỊCH VỤ VÀ PHƯƠNG THỨC THANH TOÁNPhí dịch vụ**
-
-Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: ................ VND (bằng chữ: ............). **
+Tổng phí dịch vụ cho các dịch vụ nêu tại Điều 1 là: ................ VND (bằng chữ: ............).**
 
 Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, ăn ở và phụ phí khác và chưa bao gồm 10% thuế GTGT.
 
@@ -7399,17 +7231,13 @@ Phí dịch vụ đã bao gồm *(hoặc chưa bao gồm)* chi phí đi lại, 
 
 Phí dịch vụ sẽ được thanh toán bằng chuyển khoản trực tiếp vào tài khoản của bên B.
 
-Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật hiện hành về thuế.
-
-**ĐIỀU 5: CAM KẾT THỰC HIỆN**
+Bên B sẽ phát hành hóa đơn GTGT cho Bên A khi hoàn thành việc cung cấp dịch vụ, phù hợp với quy định của pháp luật hiện hành về thuế.**ĐIỀU 5: CAM KẾT THỰC HIỆN**
 
 Hai bên cam kết thực hiện tất cả các điều khoản đã ghi trong hợp đồng. Trong quá trình thực hiện, nếu phát sinh vướng mắc, hai bên phải kịp thời thông báo cho nhau để cùng tìm phương án giải quyết. Mọi thay đổi phải được thông báo trực tiếp cho mỗi bên bằng văn bản (hoặc qua email) theo địa chỉ trên đây.
 
 Thời gian hoàn thành dịch vụ dự kiến là .................. ngày kể từ ngày hợp đồng có hiệu lực (hoặc ngày bắt đầu thực hiện dịch vụ).
 
-Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ Luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.
-
-**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
+Mọi tranh chấp hoặc khiếu kiện phát sinh trong quá trình thực hiện hợp đồng sẽ được giải quyết bằng thương lượng hoặc theo Bộ Luật dân sự nước Cộng hoà xã hội chủ nghĩa Việt Nam và tại tòa án kinh tế do hai bên lựa chọn.**ĐIỀU 6: HIỆU LỰC, NGÔN NGỮ VÀ THỜI HẠN HỢP ĐỒNG**
 
 Hợp đồng này được lập thành ........... bản (............... bản tiếng Việt và ............. bản tiếng (Anh), mỗi bên giữ ........... bản tiếng Việt và ........... bản tiếng (Anh)), có giá trị như nhau và có hiệu lực kể từ ngày có đủ chữ ký, con dấu của cả hai bên.
 
@@ -7417,25 +7245,23 @@ Hợp đồng này tự động được thanh lý sau khi Bên A và Bên B đ�
 
 | *Đại diện Bên A* | *Đại diện Bên B* |
 | --- | --- |
-| **CÔNG TY …………** | **CÔNG TY KIỂM TOÁN XYZ** |
-| **Giám đốc** | **Giám đốc** |
+| **CÔNG TY …………** |**CÔNG TY KIỂM TOÁN XYZ** |
+|**Giám đốc** |**Giám đốc** |
 | *(Chữ ký, họ và tên, đóng dấu)* | *(Chữ ký, họ và tên, đóng dấu)* |
 
 ## **PHỤ LỤC 02**
 
 (Hướng dẫn đoạn 40, 41, A2, A63 Chuẩn mực này)
 
-### **VÍ DỤ VỀ MẪU BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA NGƯỜI HÀNH NGHỀ**
+###**VÍ DỤ VỀ MẪU BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA NGƯỜI HÀNH NGHỀ**
 
-### **Dịch vụ tổng hợp báo cáo tài chính cho mục đích chung**
+###**Dịch vụ tổng hợp báo cáo tài chính cho mục đích chung**
 
 #### ñ Ví dụ 1: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung.
 
-### **Dịch vụ tổng hợp báo cáo tài chính cho mục đích đặc biệt**
+###**Dịch vụ tổng hợp báo cáo tài chính cho mục đích đặc biệt**
 
-ñ Ví dụ 2: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt.
-
-**Dịch vụ tổng hợp thông tin tài chính cho mục đích đặc biệt khi việc cung cấp hoặc sử dụng thông tin tài chính bị giới hạn cho các đối tượng dự kiến sử dụng đã định**
+ñ Ví dụ 2: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt.**Dịch vụ tổng hợp thông tin tài chính cho mục đích đặc biệt khi việc cung cấp hoặc sử dụng thông tin tài chính bị giới hạn cho các đối tượng dự kiến sử dụng đã định**
 
 ñ Ví dụ 3: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng cơ sở kế toán được xác định cụ thể trong một hợp đồng.
 
@@ -7445,9 +7271,7 @@ Hợp đồng này tự động được thanh lý sau khi Bên A và Bên B đ�
 
 **Ví dụ 1: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung.Các báo cáo tài chính sử dụng cho mục đích chung theo quy định của pháp luật có liên quan xác định rằng báo cáo tài chính của đơn vị được lập theo các chuẩn mực kế toán, Chế độ kế toán doanh nghiệp nhỏ và vừa.Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
 
-Số: ... /20x5
-
-**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Ban Giám đốc Công ty ABC]
+Số: ... /20x5**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Ban Giám đốc Công ty ABC]
 
 Chúng tôi đã thực hiện tổng hợp báo cáo tài chính kèm theo của Công ty ABC (“Công ty”) dựa trên thông tin mà Ban Giám đốc Công ty đã cung cấp. Báo cáo tài chính này bao gồm Bảng cân đối kế toán của Công ty tại ngày 31/12/20x4, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có) và Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
@@ -7461,24 +7285,20 @@ Dịch vụ tổng hợp thông tin tài chính này không phải là dịch v�
 
 [(Hà Nội), ngày ... tháng ... năm...]
 
-|  | **Công ty kiểm toán XYZ (*)** |
+|  |**Công ty kiểm toán XYZ (*)** |
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:…(*) |
 
-***Ghi chú: **(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này.*
+***Ghi chú:**(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này.*
 Ví dụ 2: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt.**
 
 (1) Báo cáo tài chính được tổng hợp trên cơ sở áp dụng khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung đã được sửa đổi;
 
 (2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là các chuẩn mực kế toán, Chế độ kế toán doanh nghiệp nhỏ và vừa, ngoại trừ phần xử lý liên quan tới tài sản cố định được đánh giá lại chứ không phải ghi nhận theo giá gốc;
 
-(3) Việc cung cấp và sử dụng báo cáo tài chính không bị hạn chế.
+(3) Việc cung cấp và sử dụng báo cáo tài chính không bị hạn chế.**Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x5
-
-**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi : **[Ban Giám đốc Công ty ABC]
+Số: ... /20x5**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi : **[Ban Giám đốc Công ty ABC]
 
 Chúng tôi đã thực hiện tổng hợp báo cáo tài chính kèm theo của Công ty ABC (“Công ty”) dựa trên thông tin mà Ban Giám đốc Công ty đã cung cấp. Báo cáo tài chính này bao gồm Bảng cân đối kế toán của Công ty tại ngày 31/12/20x4, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày và Bản thuyết minh báo cáo tài chính.
 
@@ -7498,7 +7318,7 @@ Như được trình bày trong Thuyết minh X của Bản thuyết minh báo c
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:…(*) |
 
-***Ghi chú: **(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này.*
+***Ghi chú:**(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này.*
 Ví dụ 3: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng cơ sở kế toán được xác định cụ thể trong hợp đồng.**
 
 (1) Báo cáo tài chính được lập theo các điều khoản của hợp đồng, áp dụng cơ sở kế toán được xác định cụ thể trong hợp đồng;
@@ -7507,13 +7327,9 @@ Ví dụ 3: Báo cáo của người hành nghề cho hợp đồng dịch vụ 
 
 (3) Báo cáo tài chính chỉ dùng cho các đối tượng sử dụng được xác định trong hợp đồng;
 
-(4) Việc cung cấp và sử dụng báo cáo của người hành nghề chỉ giới hạn trong đối tượng dự kiến sử dụng báo cáo tài chính được xác định trong hợp đồng.
+(4) Việc cung cấp và sử dụng báo cáo của người hành nghề chỉ giới hạn trong đối tượng dự kiến sử dụng báo cáo tài chính được xác định trong hợp đồng.**Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
 
-**Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
-
-Số: ... /20x5
-
-**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Người nhận báo cáo dịch vụ tổng hợp xác định trong hợp đồng]
+Số: ... /20x5**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Người nhận báo cáo dịch vụ tổng hợp xác định trong hợp đồng]
 
 Chúng tôi đã thực hiện tổng hợp báo cáo tài chính kèm theo của Công ty ABC (“Công ty”) dựa trên thông tin mà Ban Giám đốc Công ty đã cung cấp. Các báo cáo tài chính này bao gồm *[tên của tất cả các báo cáo tài chính được lập trên cơ sở kế toán được xác định trong hợp đồng và cho kỳ/tại ngày có liên quan].*
 
@@ -7535,7 +7351,7 @@ Báo cáo dịch vụ tổng hợp của chúng tôi chỉ cung cấp cho các b
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:…(*) |
 
-***Ghi chú: **(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này**.*
+***Ghi chú:**(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này**.*
 Ví dụ 4: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp báo cáo tài chính sử dụng cơ sở kế toán do Ban Giám đốc đơn vị lựa chọn cho thông tin tài chính được yêu cầu cho mục đích riêng của Ban Giám đốc.**
 
 (1) Báo cáo tài chính được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt, chỉ sử dụng cho Ban Giám đốc đơn vị cho mục đích riêng của Ban Giám đốc;
@@ -7544,13 +7360,9 @@ Ví dụ 4: Báo cáo của người hành nghề cho hợp đồng dịch vụ 
 
 (3) Báo cáo tài chính chỉ sử dụng cho Ban Giám đốc đơn vị;
 
-(4) Việc cung cấp hoặc sử dụng báo cáo của người hành nghề chỉ giới hạn trong Ban Giám đốc.
+(4) Việc cung cấp hoặc sử dụng báo cáo của người hành nghề chỉ giới hạn trong Ban Giám đốc.**Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
 
-**Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
-
-Số: ... /20x5
-
-**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Ban Giám đốc Công ty ABC]
+Số: ... /20x5**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Ban Giám đốc Công ty ABC]
 
 Chúng tôi đã thực hiện tổng hợp báo cáo tài chính kèm theo của Công ty ABC (“Công ty”) dựa trên thông tin mà Ban Giám đốc Công ty đã cung cấp. Các báo cáo tài chính này bao gồm Bảng cân đối kế toán của Công ty tại ngày 31/12/20x4 và Báo cáo kết quả hoạt động kinh doanh cho năm tài chính kết thúc cùng ngày.
 
@@ -7570,21 +7382,15 @@ Báo cáo dịch vụ tổng hợp của chúng tôi chỉ cung cấp cho Ban Gi
 
 |  | **Công ty kiểm toán XYZ (*)** |
 | --- | --- |
-| ** Kiểm toán viên **(Họ và tên, chữ ký)  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:…(*) |
+|** Kiểm toán viên **(Họ và tên, chữ ký)  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:…(*) |
 
 ***Ghi chú: (*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này.*Ví dụ 5: Báo cáo của người hành nghề cho hợp đồng dịch vụ tổng hợp thông tin tài chính là một số yếu tố, tài khoản hoặc khoản mục *[bổ sung tham chiếu phù hợp đến thông tin được yêu cầu cho mục đích tuân thủ quy định của pháp luật và các quy định có liên quan].***
 
-(1) Thông tin tài chính được lập cho mục đích đặc biệt, ví dụ, tuân thủ các quy định về báo cáo tài chính do một cơ quan quản lý Nhà nước quy định, theo các điều khoản liên quan tới nội dung và hình thức của thông tin tài chính;
+(1) Thông tin tài chính được lập cho mục đích đặc biệt, ví dụ, tuân thủ các quy định về báo cáo tài chính do một cơ quan quản lý Nhà nước quy định, theo các điều khoản liên quan tới nội dung và hình thức của thông tin tài chính;**(2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ;(3) Thông tin tài chính nhằm mục đích đáp ứng nhu cầu của các đối tượng sử dụng cụ thể, và việc sử dụng thông tin tài chính cũng hạn chế trong các đối tượng sử dụng đó;**
 
-**(2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ;(3) Thông tin tài chính nhằm mục đích đáp ứng nhu cầu của các đối tượng sử dụng cụ thể, và việc sử dụng thông tin tài chính cũng hạn chế trong các đối tượng sử dụng đó;**
+(4) Việc cung cấp báo cáo của người hành nghề chỉ giới hạn trong các đối tượng dự kiến sử dụng.**Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
 
-(4) Việc cung cấp báo cáo của người hành nghề chỉ giới hạn trong các đối tượng dự kiến sử dụng.
-
-**Công ty kiểm toán XYZ (*)Địa chỉ, điện thoại, fax...**
-
-Số: ... /20x5
-
-**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Ban Giám đốc Công ty ABC]
+Số: ... /20x5**BÁO CÁO DỊCH VỤ TỔNG HỢP CỦA KIỂM TOÁN VIÊN HÀNH NGHỀ (*)Kính gửi:** [Ban Giám đốc Công ty ABC]
 
 Chúng tôi đã thực hiện tổng hợp tài liệu kèm theo, bao gồm *[xác định thông tin tài chính được tổng hợp]* của Công ty ABC (“Công ty”) tại ngày 31/12/20x4 (“Tài liệu”) dựa trên thông tin mà Ban Giám đốc Công ty cung cấp.
 
@@ -7606,7 +7412,7 @@ Báo cáo dịch vụ tổng hợp của chúng tôi chỉ cung cấp cho Công 
 | --- | --- |
 |  | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… (*) |
 
-***Ghi chú: **(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này./.*
+***Ghi chú:**(*) Được sửa đổi cho phù hợp nếu kế toán viên hành nghề thực hiện dịch vụ này./.*
 
 ###  * * *
 
@@ -7632,11 +7438,11 @@ CHUẨN MỰC ĐẠO ĐỨC NGHỀ NGHIỆP KẾ TOÁN, KIỂM TOÁN
 
 ## **PHẦN A**
 
-## **QUY ĐỊNH CHUNG VÀ CÁC NGUYÊN TẮC ĐẠO ĐỨC CƠ BẢN**
+##**QUY ĐỊNH CHUNG VÀ CÁC NGUYÊN TẮC ĐẠO ĐỨC CƠ BẢN**
 
-## **CHƯƠNG 100 - Giới thiệu và các nguyên tắc đạo đức cơ bản**
+##**CHƯƠNG 100 - Giới thiệu và các nguyên tắc đạo đức cơ bản**
 
-## **Giới thiệu **
+##**Giới thiệu **
 
 100.1 Đặc điểm nổi bật của nghề kế toán, kiểm toán là việc chấp nhận trách nhiệm vì lợi ích của công chúng. Do vậy, trách nhiệm của kế toán viên, kiểm toán viên chuyên nghiệp không chỉ dừng lại ở việc đáp ứng các nhu cầu của khách hàng đơn lẻ hoặc doanh nghiệp nơi kế toán viên, kiểm toán viên chuyên nghiệp làm việc mà còn phải nắm được và tuân thủ các quy định trong Chuẩn mực này vì lợi ích của công chúng. Trường hợp kế toán viên, kiểm toán viên chuyên nghiệp không thể tuân thủ một số quy định nhất định trong Chuẩn mực này do pháp luật và các quy định có liên quan không cho phép, thì kế toán viên, kiểm toán viên chuyên nghiệp vẫn phải tuân thủ các quy định khác trong Chuẩn mực này.
 
@@ -7664,7 +7470,7 @@ Phần B áp dụng cho kế toán viên, kiểm toán viên hành nghề. Phầ
 
 100.4 Việc sử dụng từ “phải”; “cần phải” trong Chuẩn mực này nhấn mạnh yêu cầu mà theo đó, kế toán viên, kiểm toán viên chuyên nghiệp hay doanh nghiệp dịch vụ kế toán, doanh nghiệp kiểm toán *(sau đây gọi tắt là “doanh nghiệp kế toán, kiểm toán) *phải tuân thủ, trừ các trường hợp ngoại lệ được nêu rõ trong Chuẩn mực này.
 
-## **Các nguyên tắc đạo đức cơ bản **
+## **Các nguyên tắc đạo đức cơ bản**
 
 100.5 Kế toán viên, kiểm toán viên chuyên nghiệp phải tuân thủ các nguyên tắc đạo đức cơ bản sau:
 
@@ -7694,7 +7500,7 @@ Các Chương từ 110 - 150 Chuẩn mực này quy định và hướng dẫn c
 
 100.11 Khi một kế toán viên, kiểm toán viên chuyên nghiệp gặp phải tình huống bất thường mà việc áp dụng các quy định cụ thể trong Chuẩn mực này sẽ dẫn đến một kết quả sai lệch hoặc kết quả không vì lợi ích của công chúng thì kế toán viên, kiểm toán viên chuyên nghiệp cần phải tham khảo ý kiến tư vấn của tổ chức nghề nghiệp nơi họ là thành viên hay cơ quan quản lý có liên quan.
 
-## **Các nguy cơ và biện pháp bảo vệ**
+##**Các nguy cơ và biện pháp bảo vệ**
 
 100.12 Nguy cơ có thể phát sinh từ các mối quan hệ và tình huống khác nhau. Khi một mối quan hệ hoặc tình huống làm phát sinh nguy cơ, nguy cơ đó có thể ảnh hưởng, hoặc có thể được coi là ảnh hưởng tới việc tuân thủ các nguyên tắc đạo đức cơ bản của kế toán viên, kiểm toán viên chuyên nghiệp. Một tình huống hoặc mối quan hệ có thể làm phát sinh nhiều hơn một nguy cơ, và một nguy cơ có thể gây ảnh hưởng tới việc tuân thủ nhiều hơn một nguyên tắc đạo đức cơ bản. Các nguy cơ sẽ thuộc ít nhất một trong các loại sau đây:
 
@@ -7748,7 +7554,7 @@ Phần B của Chuẩn mực này hướng dẫn về các nguy cơ quy định 
 
 100.18 Phần B và C của Chuẩn mực này sẽ lần lượt thảo luận về xung đột về lợi ích đối với kế toán viên, kiểm toán viên hành nghề và kế toán viên, kiểm toán viên chuyên nghiệp trong doanh nghiệp.
 
-## **Cách giải quyết những xung đột về đạo đức**
+##**Cách giải quyết những xung đột về đạo đức**
 
 100.19 Kế toán viên, kiểm toán viên chuyên nghiệp có thể phải giải quyết những xung đột liên quan đến việc tuân thủ các nguyên tắc đạo đức cơ bản.
 
@@ -7774,11 +7580,11 @@ Sau khi xem xét các yếu tố có liên quan, kế toán viên, kiểm toán 
 
 100.24 Sau khi sử dụng tất cả các giải pháp có thể, nếu xung đột về đạo đức vẫn không được giải quyết thì kế toán viên, kiểm toán viên chuyên nghiệp phải chấm dứt mối liên quan đến các vấn đề làm phát sinh xung đột đó, nếu có thể. Kế toán viên, kiểm toán viên chuyên nghiệp phải xác định liệu việc rút khỏi nhóm thực hiện hợp đồng dịch vụ hoặc công việc cụ thể, hoặc từ chối thực hiện hợp đồng dịch vụ, hoặc thôi việc ở doanh nghiệp kế toán, kiểm toán hay doanh nghiệp, tổ chức nơi họ làm việc có thích hợp hay không.
 
-## **Thảo luận với Ban quản trị của khách hàng**
+##**Thảo luận với Ban quản trị của khách hàng**
 
 100.25 Khi thảo luận với Ban quản trị của khách hàng theo quy định của Chuẩn mực này, tùy thuộc vào bản chất và mức độ quan trọng của tình huống và vấn đề cần thảo luận, kế toán viên, kiểm toán viên chuyên nghiệp hoặc doanh nghiệp kế toán, kiểm toán phải xác định (các) cá nhân phù hợp trong bộ máy quản trị của khách hàng để thảo luận. Nếu kế toán viên, kiểm toán viên chuyên nghiệp hoặc doanh nghiệp kế toán, kiểm toán trao đổi với một bộ phận của Ban quản trị của khách hàng, ví dụ như Ủy ban Kiểm toán hoặc một cá nhân, kế toán viên, kiểm toán viên chuyên nghiệp hoặc doanh nghiệp kế toán, kiểm toán phải đánh giá sự cần thiết của việc trao đổi vấn đề với toàn bộ Ban quản trị của khách hàng để Ban quản trị của khách hàng được cung cấp thông tin đầy đủ.
 
-## **CHƯƠNG 110 – Tính chính trực **
+##**CHƯƠNG 110 – Tính chính trực **
 
 110.1 Nguyên tắc về tính chính trực yêu cầu tất cả kế toán viên, kiểm toán viên chuyên nghiệp phải thẳng thắn và trung thực trong tất cả các mối quan hệ chuyên môn và kinh doanh. Tính chính trực cũng yêu cầu việc hành xử một cách công bằng và đáng tin cậy.
 
@@ -7794,13 +7600,13 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 110.3 Kế toán viên, kiểm toán viên chuyên nghiệp được coi là không vi phạm quy định tại đoạn 110.2 nêu trên, nếu họ cung cấp một báo cáo có kết luận không phải là chấp nhận toàn phần để mô tả cho những vấn đề được liệt kê tại đoạn 110.2 nêu trên.
 
-## **CHƯƠNG 120 – Tính khách quan **
+##**CHƯƠNG 120 – Tính khách quan **
 
 120.1 Nguyên tắc về tính khách quan yêu cầu tất cả kế toán viên, kiểm toán viên chuyên nghiệp không để sự thiên vị, xung đột lợi ích hoặc ảnh hưởng không hợp lý của những đối tượng khác chi phối các xét đoán chuyên môn hay kinh doanh của mình.
 
 120.2 Kế toán viên, kiểm toán viên chuyên nghiệp có thể gặp những tình huống ảnh hưởng tới tính khách quan. Việc xác định và chỉ rõ tất cả các tình huống đó là không khả thi. Kế toán viên, kiểm toán viên chuyên nghiệp không được thực hiện hoạt động chuyên môn hoặc cung cấp dịch vụ chuyên môn nếu gặp phải một tình huống hoặc một mối quan hệ tạo ra sự thiên vị hoặc ảnh hưởng không hợp lý đến xét đoán chuyên môn của mình liên quan đến dịch vụ đó.
 
-## **CHƯƠNG 130 – Năng lực chuyên môn và tính thận trọng **
+##**CHƯƠNG 130 – Năng lực chuyên môn và tính thận trọng **
 
 130.1 Nguyên tắc về năng lực chuyên môn và tính thận trọng yêu cầu tất cả kế toán viên, kiểm toán viên chuyên nghiệp phải:
 
@@ -7822,7 +7628,7 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 130.6 Khi thích hợp, kế toán viên, kiểm toán viên chuyên nghiệp phải thông báo cho khách hàng, chủ doanh nghiệp hoặc đối tượng sử dụng dịch vụ hoặc hoạt động của họ biết về các hạn chế vốn có của các dịch vụ hoặc hoạt động đó.
 
-## **CHƯƠNG 140 – Tính bảo mật **
+##**CHƯƠNG 140 – Tính bảo mật **
 
 140.1 Nguyên tắc về tính bảo mật yêu cầu kế toán viên, kiểm toán viên chuyên nghiệp không được:
 
@@ -7870,7 +7676,7 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 (4) Liệu đối tượng tiếp nhận thông tin có phải là đối tượng phù hợp không.
 
-## **CHƯƠNG 150 – Tư cách nghề nghiệp **
+##**CHƯƠNG 150 – Tư cách nghề nghiệp **
 
 150.1 Nguyên tắc về tư cách nghề nghiệp yêu cầu kế toán viên, kiểm toán viên chuyên nghiệp phải tuân thủ pháp luật và các quy định có liên quan và tránh bất kỳ hành vi nào mà họ biết hoặc cần phải biết rằng sẽ làm giảm uy tín nghề nghiệp của mình. Đó là các hành vi khiến cho bên thứ ba phù hợp và có đầy đủ thông tin, sau khi xem xét các sự kiện và tình huống sẵn có cho kế toán viên, kiểm toán viên chuyên nghiệp tại thời điểm đó, có thể kết luận một cách tương đối chắc chắn rằng những hành vi đó có ảnh hưởng tiêu cực đến uy tín nghề nghiệp.
 
@@ -7880,19 +7686,19 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 (b) Đưa ra những thông tin, giới thiệu làm mất uy tín hay đưa ra những so sánh không có căn cứ về công việc của các bên khác.
 
-## **PHẦN B**
+##**PHẦN B**
 
-## **ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN HÀNH NGHỀ**
+##**ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN HÀNH NGHỀ**
 
-## **CHƯƠNG 200 – Giới thiệu**
+##**CHƯƠNG 200 – Giới thiệu**
 
-## **Giới thiệu**
+##**Giới thiệu**
 
 200.1 Phần B của Chuẩn mực này hướng dẫn việc áp dụng khuôn khổ quy định trong Phần A vào một số tình huống cụ thể mà kế toán viên, kiểm toán viên hành nghề gặp phải. Phần này sẽ không hướng dẫn tất cả các tình huống và các mối quan hệ làm phát sinh hoặc có thể làm phát sinh nguy cơ kế toán viên, kiểm toán viên hành nghề không tuân thủ các nguyên tắc đạo đức cơ bản. Kế toán viên, kiểm toán viên hành nghề được khuyến khích luôn cảnh giác với những tình huống và mối quan hệ như vậy.
 
 200.2 Kế toán viên, kiểm toán viên hành nghề không được cố tình tham gia bất kỳ một loại hình kinh doanh, công việc hay hoạt động nào làm hoặc có thể làm ảnh hưởng đến tính chính trực, khách quan, uy tín nghề nghiệp và điều đó có thể dẫn tới sự mâu thuẫn với các nguyên tắc đạo đức cơ bản.
 
-## ***Nguy cơ và biện pháp bảo vệ***
+##***Nguy cơ và biện pháp bảo vệ***
 
 200.3 Có rất nhiều tình huống và mối quan hệ có thể làm phát sinh nguy cơ không tuân thủ các nguyên tắc đạo đức cơ bản. Bản chất và mức độ nghiêm trọng của các nguy cơ là khác nhau tùy thuộc vào việc liệu nguy cơ này phát sinh trong quá trình cung cấp dịch vụ cho: (i) Khách hàng kiểm toán hay không và liệu khách hàng đó có phải là đơn vị có lợi ích công chúng hay không; (ii) Khách hàng sử dụng dịch vụ đảm bảo mà không phải là khách hàng kiểm toán hay không; (iii) Khách hàng sử dụng dịch vụ phi đảm bảo hay không.
 
@@ -8042,7 +7848,7 @@ Phần A của Chuẩn mực này đã hướng dẫn chi tiết về các nguy 
 
 ## **CHƯƠNG 210 - Bổ nhiệm cung cấp dịch vụ chuyên môn**
 
-## **Chấp nhận khách hàng **
+##**Chấp nhận khách hàng **
 
 210.1 Trước khi chấp nhận một khách hàng mới, kế toán viên, kiểm toán viên hành nghề phải xác định liệu việc chấp nhận cung cấp dịch vụ cho khách hàng đó có thể làm phát sinh nguy cơ đối với việc tuân thủ các nguyên tắc đạo đức cơ bản hay không. Các nguy cơ tiềm tàng đe dọa tính chính trực hoặc tư cách nghề nghiệp có thể phát sinh từ những nghi vấn liên quan đến khách hàng (bao gồm nghi vấn đối với chủ sở hữu doanh nghiệp, đội ngũ quản lý hoặc các hoạt động).
 
@@ -8058,7 +7864,7 @@ Phần A của Chuẩn mực này đã hướng dẫn chi tiết về các nguy 
 
 210.5 Đối với các khách hàng thường xuyên, kế toán viên, kiểm toán viên hành nghề phải định kỳ thực hiện việc xem xét lại quyết định chấp nhận hợp đồng dịch vụ với khách hàng.
 
-## **Chấp nhận hợp đồng dịch vụ**
+##**Chấp nhận hợp đồng dịch vụ**
 
 210.6 Nguyên tắc đạo đức cơ bản về năng lực chuyên môn và tính thận trọng yêu cầu kế toán viên, kiểm toán viên hành nghề chỉ được cung cấp dịch vụ mà họ có đủ năng lực chuyên môn để thực hiện. Trước khi chấp nhận một hợp đồng dịch vụ cụ thể với khách hàng, kế toán viên, kiểm toán viên hành nghề phải xác định liệu việc chấp nhận hợp đồng dịch vụ đó có làm phát sinh nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản hay không. Ví dụ, nguy cơ do tư lợi sẽ ảnh hưởng tới năng lực chuyên môn và tính thận trọng nếu nhóm thực hiện hợp đồng dịch vụ không đủ năng lực để thực hiện hợp đồng.
 
@@ -8080,7 +7886,7 @@ Phần A của Chuẩn mực này đã hướng dẫn chi tiết về các nguy 
 
 210.8 Khi kế toán viên, kiểm toán viên hành nghề có ý định sử dụng công việc của chuyên gia, họ phải xác định liệu việc sử dụng đó có đáng tin cậy hay không. Các yếu tố cần xem xét bao gồm: uy tín, trình độ chuyên môn, nguồn lực sẵn có, cũng như các chuẩn mực đạo đức và nghề nghiệp áp dụng. Các thông tin này có thể có được từ kinh nghiệm làm việc trước đó với chuyên gia này hay qua tham vấn với các bên khác.
 
-## **Thay đổi việc bổ nhiệm đơn vị cung cấp dịch vụ chuyên môn**
+##**Thay đổi việc bổ nhiệm đơn vị cung cấp dịch vụ chuyên môn**
 
 210.9 Khi được yêu cầu để thay thế cho một kế toán viên, kiểm toán viên hành nghề khác, hoặc đang cân nhắc nộp hồ sơ tham gia dự thầu cung cấp dịch vụ cho khách hàng theo một hợp đồng đang được kế toán viên, kiểm toán viên hành nghề khác thực hiện, kế toán viên, kiểm toán viên hành nghề sẽ phải xác định liệu có lý do nào về mặt nghề nghiệp hoặc nguyên nhân khác để không chấp nhận hợp đồng dịch vụ, như trường hợp nếu chấp nhận hợp đồng đó sẽ làm phát sinh nguy cơ ảnh hưởng đến tính tuân thủ các nguyên tắc đạo đức cơ bản mà không thể loại trừ hoặc làm giảm các nguy cơ đó xuống mức có thể chấp nhận được bằng việc áp dụng các biện pháp bảo vệ. Ví dụ, nguy cơ ảnh hưởng đến năng lực chuyên môn và tính thận trọng sẽ phát sinh khi kế toán viên, kiểm toán viên hành nghề không nắm được đầy đủ các thông tin thích hợp trước khi chấp nhận hợp đồng dịch vụ với khách hàng.
 
@@ -8108,7 +7914,7 @@ Chương 140 Phần A Chuẩn mực này quy định các trường hợp cho ph
 
 210.14 Nhìn chung, kế toán viên, kiểm toán viên hành nghề cần được khách hàng cho phép bằng văn bản để được thảo luận với bên cung cấp dịch vụ hiện tại của khách hàng. Sau khi được cho phép, bên cung cấp dịch vụ hiện tại phải tuân thủ pháp luật và các quy định có liên quan đến việc cung cấp thông tin. Bên cung cấp dịch vụ hiện tại phải cung cấp thông tin một cách trung thực và rõ ràng. Nếu kế toán viên, kiểm toán viên hành nghề được đề nghị cung cấp dịch vụ không thể liên lạc được với bên cung cấp dịch vụ hiện tại thì họ phải tìm hiểu về các nguy cơ có thể phát sinh bằng cách thức khác, như phỏng vấn bên thứ ba hoặc tìm hiểu thông tin về lãnh đạo cấp cao hoặc Ban quản trị của khách hàng.
 
-## **CHƯƠNG 220 – Xung đột về lợi ích **
+##**CHƯƠNG 220 – Xung đột về lợi ích **
 
 220.1 Kế toán viên, kiểm toán viên hành nghề có thể gặp phải xung đột về lợi ích khi cung cấp dịch vụ chuyên môn. Xung đột về lợi ích làm phát sinh nguy cơ ảnh hưởng đến tính khách quan và có thể làm phát sinh các nguy cơ ảnh hưởng đến các nguyên tắc đạo đức cơ bản khác. Các nguy cơ này có thể phát sinh khi:
 
@@ -8286,7 +8092,7 @@ Kế toán viên, kiểm toán viên hành nghề phải lưu lại tài liệu,
 
 240.8 Kế toán viên, kiểm toán viên hành nghề có thể mua một phần hoặc toàn bộ doanh nghiệp kế toán, kiểm toán khác và thanh toán cho các chủ sở hữu doanh nghiệp hoặc người thừa kế. Những khoản thanh toán đó không được coi là hoa hồng hoặc phí giới thiệu như quy định tại đoạn 240.5 – 240.7 Chuẩn mực này.
 
-## **CHƯƠNG 250 – Quảng bá dịch vụ **
+## **CHƯƠNG 250 – Quảng bá dịch vụ**
 
 250.1 Việc kế toán viên, kiểm toán viên hành nghề có được hợp đồng mới thông qua các hình thức quảng bá hoặc tiếp thị nào đó có thể làm phát sinh các nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản. Ví dụ, nguy cơ do tư lợi ảnh hưởng đến việc tuân thủ nguyên tắc “Tư cách nghề nghiệp” sẽ phát sinh nếu kế toán viên, kiểm toán viên hành nghề quảng bá dịch vụ, thành tích và sản phẩm của mình theo cách thức không tuân thủ nguyên tắc đó.
 
@@ -8298,7 +8104,7 @@ Kế toán viên, kiểm toán viên hành nghề phải lưu lại tài liệu,
 
 Trường hợp kế toán viên, kiểm toán viên hành nghề không chắc chắn về sự phù hợp của hình thức quảng bá hoặc tiếp thị thì họ phải cân nhắc việc tham khảo ý kiến tư vấn của tổ chức nghề nghiệp có liên quan.
 
-## **CHƯƠNG 260 – Quà tặng và ưu đãi **
+## **CHƯƠNG 260 – Quà tặng và ưu đãi**
 
 260.1 Kế toán viên, kiểm toán viên hành nghề hoặc thành viên có quan hệ gia đình trực tiếp hoặc gần gũi với kế toán viên, kiểm toán viên hành nghề có thể sẽ được đề nghị nhận quà tặng hoặc ưu đãi từ khách hàng. Các đề nghị như vậy có thể làm phát sinh nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản. Ví dụ, nguy cơ do tư lợi hoặc nguy cơ từ sự quen thuộc ảnh hưởng tới tính khách quan có thể phát sinh từ việc nhận quà tặng từ khách hàng. Nếu các đề nghị này bị thông tin ra bên ngoài thì có thể làm phát sinh nguy cơ bị de dọa ảnh hưởng tới tính khách quan của kế toán viên, kiểm toán viên hành nghề.
 
@@ -8322,7 +8128,7 @@ Trường hợp kế toán viên, kiểm toán viên hành nghề không chắc 
 
 270.3 Khi thực hiện các thủ tục đánh giá chấp nhận khách hàng và hợp đồng dịch vụ, trong đó có điều khoản giữ hộ tài sản của khách hàng, kế toán viên, kiểm toán viên hành nghề phải tìm hiểu một cách hợp lý về nguồn gốc của tài sản đó cũng như các nghĩa vụ pháp lý và các quy định có liên quan. Ví dụ, nếu tài sản được hình thành từ những hoạt động bất hợp pháp, như hoạt động rửa tiền, có thể làm phát sinh các nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản. Trường hợp đó, kế toán viên, kiểm toán viên hành nghề phải cân nhắc việc tham khảo ý kiến chuyên gia tư vấn pháp luật.
 
-## **CHƯƠNG 280 – Tính khách quan - Áp dụng cho tất cả các dịch vụ **
+##**CHƯƠNG 280 – Tính khách quan - Áp dụng cho tất cả các dịch vụ **
 
 280.1 Trước khi cung cấp dịch vụ, kế toán viên, kiểm toán viên hành nghề phải xác định các nguy cơ ảnh hưởng đến tính khách quan phát sinh từ việc nắm giữ cổ phần của khách hàng, có mối quan hệ với khách hàng hoặc với thành viên Ban quản trị, Ban Giám đốc cũng như nhân viên của khách hàng. Ví dụ, có thể phát sinh nguy cơ từ sự quen thuộc đe dọa tính khách quan do mối quan hệ gia đình, mối quan hệ cá nhân thân thiết hoặc mối quan hệ kinh doanh.
 
@@ -8344,9 +8150,9 @@ Trường hợp kế toán viên, kiểm toán viên hành nghề không chắc 
 
 Nếu các biện pháp bảo vệ được áp dụng không thể loại trừ hay làm giảm các nguy cơ xuống mức có thể chấp nhận được, kế toán viên, kiểm toán viên hành nghề phải từ chối hoặc chấm dứt hợp đồng dịch vụ với khách hàng.
 
-## **CHƯƠNG 290 - Tính độc lập - Áp dụng cho dịch vụ kiểm toán và dịch vụ soát xét **
+##**CHƯƠNG 290 - Tính độc lập - Áp dụng cho dịch vụ kiểm toán và dịch vụ soát xét **
 
-## **Cấu trúc Chương**
+##**Cấu trúc Chương**
 
 290.1 Chương này quy định các yêu cầu về tính độc lập đối với dịch vụ kiểm toán và dịch vụ soát xét. Đây là các dịch vụ đảm bảo yêu cầu kiểm toán viên hành nghề phải đưa ra kết luận độc lập về báo cáo tài chính. Các dịch vụ này bao gồm dịch vụ kiểm toán và dịch vụ soát xét để đưa ra báo cáo về một bộ báo cáo tài chính đầy đủ hoặc một báo cáo tài chính riêng lẻ. Yêu cầu về tính độc lập khi thực hiện dịch vụ đảm bảo không phải là dịch vụ kiểm toán hay dịch vụ soát xét được quy định tại Chương 291 Chuẩn mực này.
 
@@ -8358,7 +8164,7 @@ Nếu các biện pháp bảo vệ được áp dụng không thể loại trừ
 
 (b) Thuật ngữ “doanh nghiệp kiểm toán” bao gồm cả công ty mạng lưới, trừ khi có quy định khác. *Ví dụ,“doanh nghiệp kiểm toán” bao gồm cả chi nhán**h.*
 
-## **Phương pháp tiếp cận tính độc lập dựa trên khuôn khổ **
+## **Phương pháp tiếp cận tính độc lập dựa trên khuôn khổ**
 
 290.4 Do cuộc kiểm toán được thực hiện vì lợi ích của công chúng, thành viên nhóm kiểm toán, các doanh nghiệp kiểm toán và các công ty mạng lưới phải duy trì tính độc lập đối với khách hàng kiểm toán theo quy định của Chuẩn mực này.
 
@@ -8428,7 +8234,7 @@ Kiểm toán viên hành nghề phải sử dụng xét đoán chuyên môn đ�
 
 290.24 Việc xác định liệu các nguồn lực chuyên môn được chia sẻ có trọng yếu hay không và do đó các doanh nghiệp kiểm toán có phải là công ty mạng lưới hay không phụ thuộc vào các sự kiện và tình huống thích hợp. Nếu các nguồn lực được chia sẻ chỉ bao gồm phương pháp luận và sổ tay hướng dẫn kiểm toán mà không có sự trao đổi về nguồn nhân lực, khách hàng, hoặc thông tin về thị trường thì sự chia sẻ này không được coi là trọng yếu. Tương tự, nếu các doanh nghiệp chỉ chia sẻ nguồn lực đào tạo thì sự chia sẻ này cũng không được coi là trọng yếu. Tuy nhiên, nếu các nguồn lực được chia sẻ bao gồm việc trao đổi nguồn lực hoặc thông tin, ví dụ, có một nguồn nhân lực (hoặc một phòng hỗ trợ kỹ thuật để cung cấp các tư vấn kỹ thuật) mà các doanh nghiệp thành viên có thể được sử dụng chung hoặc phải tuân theo và một bên thứ ba phù hợp thì có đầy đủ thông tin có thể kết luận rằng các nguồn lực được chia sẻ này là đáng kể.
 
-## **Đơn vị có lợi ích công chúng**
+##**Đơn vị có lợi ích công chúng**
 
 290.25 Chương 290 Chuẩn mực này bao gồm các quy định bổ sung phản ánh mức độ đại chúng của một số đơn vị nhất định. Trong chương này, đơn vị có lợi ích công chúng bao gồm:
 
@@ -8448,7 +8254,7 @@ Kiểm toán viên hành nghề phải sử dụng xét đoán chuyên môn đ�
 
 (3) Số lượng nhân viên.
 
-## **Các bên liên quan**
+##**Các bên liên quan**
 
 290.27 Đối với khách hàng kiểm toán là tổ chức niêm yết, thì khái niệm khách hàng kiểm toán được nêu trong Chương này được bao gồm cả các bên liên quan của khách hàng đó (trừ khi có quy định khác). Đối với tất cả các khách hàng kiểm toán khác, *thì khái niệm khách hàng kiểm toán* được nêu trong Chương này bao gồm các bên có liên quan mà khách hàng kiểm toán nắm quyền kiểm soát trực tiếp hay gián tiếp. Khi nhóm thực hiện hợp đồng dịch vụ có căn cứ để tin rằng mối quan hệ hoặc tình huống liên quan đến các bên liên quan khác của khách hàng có ảnh hưởng đến tính độc lập của doanh nghiệp kiểm toán với khách hàng kiểm toán, nhóm thực hiện hợp đồng dịch vụ phải xem xét cả các bên liên quan này khi xác định và đánh giá các nguy cơ đe dọa tính độc lập cũng như áp dụng các biện pháp bảo vệ thích hợp.
 
@@ -8466,7 +8272,7 @@ Việc trao đổi thường xuyên này cũng có thể đặc biệt hữu d�
 
 Khi thảo luận với Ban quản trị của khách hàng theo quy định của Chuẩn mực này, tùy thuộc vào bản chất và mức độ quan trọng của tình huống và vấn đề cần thảo luận, doanh nghiệp kiểm toán phải xác định (các) cá nhân phù hợp trong Ban quản trị của khách hàng để thảo luận. Nếu doanh nghiệp kiểm toán trao đổi với một bộ phận của Ban quản trị của khách hàng, ví dụ như Ủy ban Kiểm toán hoặc một cá nhân, doanh nghiệp kiểm toán phải đánh giá sự cần thiết của việc trao đổi vấn đề với toàn bộ Ban quản trị của khách hàng để Ban quản trị của khách hàng được cung cấp thông tin đầy đủ.
 
-## **Tài liệu, hồ sơ**
+##**Tài liệu, hồ sơ**
 
 290.29 Các tài liệu, hồ sơ cung cấp bằng chứng làm cơ sở đưa ra kết luận của kiểm toán viên hành* *nghề* *liên* *quan đến việc tuân thủ các yêu cầu về tính độc lập. Việc thiếu tài liệu, hồ sơ không phải là yếu tố quyết định liệu doanh nghiệp kiểm toán đã cân nhắc một vấn đề cụ thể hay chưa hoặc liệu doanh nghiệp kiểm toán có độc lập hay không.
 
@@ -8476,7 +8282,7 @@ Kiểm toán viên hành nghề phải ghi chép kết luận về việc tuân 
 
 (b) Khi có các nguy cơ cần phải được phân tích một cách tỉ mỉ và kỹ càng để xác định liệu có cần các biện pháp bảo vệ hay không và kiểm toán viên hành nghề kết luận rằng không cần các biện pháp bảo vệ do các nguy cơ đã ở mức có thể chấp nhận được, kiểm toán viên hành nghề phải ghi chép lại bản chất của các nguy cơ và cơ sở để đưa ra kết luận.
 
-## **Thời gian thực hiện hợp đồng dịch vụ **
+## **Thời gian thực hiện hợp đồng dịch vụ**
 
 290.30 Kiểm toán viên hành nghề cần phải độc lập với khách hàng kiểm toán trong suốt thời gian thực hiện hợp đồng dịch vụ và kỳ kế toán được lập báo cáo tài chính.* *
 
@@ -8598,7 +8404,7 @@ Doanh nghiệp kiểm toán phải trao đổi với Ban quản trị của khá
 
 290.101 Các đoạn từ 290.102 - 290.125 Chuẩn mực này đưa ra các ví dụ tham khảo về tính trọng yếu của lợi ích tài chính, khoản vay hay bảo lãnh, hoặc tầm quan trọng của mối quan hệ kinh doanh. Để xác định lợi ích nào là trọng yếu đối với các cá nhân, có thể xem xét giá trị lợi ích tổng thể của cá nhân và những thành viên có quan hệ gia đình trực tiếp với cá nhân đó.
 
-## **Lợi ích tài chính**
+##**Lợi ích tài chính**
 
 290.102 Việc nắm giữ lợi ích tài chính ở khách hàng kiểm toán có thể làm phát sinh nguy cơ do tư lợi. Sự hiện hữu và mức độ nghiêm trọng của các nguy cơ phụ thuộc vào:
 
@@ -8728,7 +8534,7 @@ c) Nếu cá nhân không phải là thành viên nhóm kiểm toán, hoặc th�
 
 290.122 Nếu một doanh nghiệp kiểm toán hoặc thành viên nhóm kiểm toán hoặc thành viên có quan hệ gia đình trực tiếp với thành viên nhóm kiểm toán có tài khoản tiền gửi hoặc tài khoản môi giới với khách hàng kiểm toán là một ngân hàng, công ty môi giới chứng khoán hay một tổ chức tương tự thì không làm phát sinh nguy cơ đe dọa tính độc lập nếu tài khoản tiền gửi hay tài khoản môi giới đó được thực hiện theo các điều khoản thương mại thông thường.
 
-## **Các mối quan hệ kinh doanh**
+##**Các mối quan hệ kinh doanh**
 
 290.123 Mối quan hệ kinh doanh mật thiết giữa doanh nghiệp kiểm toán, thành viên nhóm kiểm toán hoặc thành viên có quan hệ gia đình trực tiếp của họ với khách hàng kiểm toán hoặc Ban Giám đốc của khách hàng phát sinh từ mối quan hệ thương mại hoặc lợi ích tài chính chung sẽ có thể làm phát sinh nguy cơ do tư lợi hoặc nguy cơ bị đe dọa. Ví dụ về các mối quan hệ bao gồm:
 
@@ -8758,7 +8564,7 @@ Nếu thành viên có quan hệ gia đình trực tiếp của thành viên nh�
 
 (2) Rút thành viên đó ra khỏi nhóm kiểm toán.
 
-## **Các mối quan hệ cá nhân và mối quan hệ gia đình**
+##**Các mối quan hệ cá nhân và mối quan hệ gia đình**
 
 290.126 Quan hệ cá nhân và quan hệ gia đình giữa thành viên nhóm kiểm toán với Giám đốc, nhân sự cấp cao hoặc nhân viên khác (tùy theo vai trò của họ) của khách hàng kiểm toán, có thể làm phát sinh các nguy cơ do tư lợi, nguy cơ từ sự quen thuộc hoặc nguy cơ bị đe dọa. Sự tồn tại và mức độ nghiêm trọng của các nguy cơ này phụ thuộc vào các yếu tố, bao gồm: trách nhiệm của cá nhân đó trong nhóm kiểm toán, vai trò của thành viên gia đình hoặc cá nhân khác đối với khách hàng và mức độ gần gũi của mối quan hệ.
 
@@ -8834,7 +8640,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (2) Cử kiểm toán viên chuyên nghiệp khác soát xét lại các công việc kiểm toán đã thực hiện.
 
-## **Làm việc cho khách hàng kiểm toán**
+##**Làm việc cho khách hàng kiểm toán**
 
 290.132 Nguy cơ từ sự quen thuộc hoặc nguy cơ bị đe dọa có thể phát sinh nếu Giám đốc, nhân sự cấp cao của khách hàng kiểm toán hoặc nhân viên nắm giữ vị trí có ảnh hưởng đáng kể đối với việc ghi sổ kế toán và lập báo cáo tài chính mà doanh nghiệp kiểm toán sẽ đưa ra ý kiến kiểm toán đã từng là thành viên nhóm kiểm toán hoặc của Ban Giám đốc doanh nghiệp kiểm toán.
 
@@ -8940,9 +8746,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 290.146 Nếu thành viên Ban Giám đốc hoặc nhân viên chuyên nghiệp của doanh nghiệp kiểm toán giữ vai trò là Thư ký Công ty của khách hàng kiểm toán thì nguy cơ tự kiểm tra và nguy cơ về sự bào chữa sẽ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm các nguy cơ đó xuống mức có thể chấp nhận được. Mặc dù đã được quy định tại đoạn 290.144 Chuẩn mực này nhưng khi việc nắm giữ vị trí Thư ký Công ty là phù hợp với pháp luật và chuẩn mực chuyên môn, và với điều kiện là Ban Giám đốc tự đưa ra tất cả các quyết định, thì nhiệm vụ và hoạt động của Thư ký Công ty của khách hàng kiểm toán chỉ giới hạn ở các công việc có tính chất hành chính và theo thủ tục như chuẩn bị các biên bản họp, lưu giữ tài liệu, báo cáo của khách hàng kiểm toán. Trong trường hợp đó, doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của nguy cơ và phải áp dụng các biện pháp bảo vệ cần thiết để làm giảm nguy cơ đó xuống mức có thể chấp nhận được.
 
-290.147 Nếu nhân viên của doanh nghiệp kiểm toán chỉ hỗ trợ thực hiện công việc có tính chất hành chính và theo thủ tục của khách hàng kiểm toán hoặc tư vấn các vấn đề liên quan đến hành chính của khách hàng kiểm toán thì thường không làm ảnh hưởng đến tính độc lập, với điều kiện là Ban Giám đốc của khách hàng kiểm toán tự đưa ra tất cả các quyết định có liên quan.
-
-**Cung cấp dịch vụ kiểm toán cho khách hàng kiểm toán trong nhiều năm *(bao gồm việc luân chuyển kiểm toán viên hành nghề ký báo cáo và thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán) ***
+290.147 Nếu nhân viên của doanh nghiệp kiểm toán chỉ hỗ trợ thực hiện công việc có tính chất hành chính và theo thủ tục của khách hàng kiểm toán hoặc tư vấn các vấn đề liên quan đến hành chính của khách hàng kiểm toán thì thường không làm ảnh hưởng đến tính độc lập, với điều kiện là Ban Giám đốc của khách hàng kiểm toán tự đưa ra tất cả các quyết định có liên quan.**Cung cấp dịch vụ kiểm toán cho khách hàng kiểm toán trong nhiều năm *(bao gồm việc luân chuyển kiểm toán viên hành nghề ký báo cáo và thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán) ***
 
 ## *Quy định chung*
 
@@ -9502,7 +9306,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 290.227 Việc chấp nhận quà tặng hoặc ưu đãi từ một khách hàng kiểm toán có thể làm phát sinh nguy cơ do tư lợi và nguy cơ từ sự quen thuộc. Nếu một doanh nghiệp kiểm toán hoặc thành viên nhóm kiểm toán chấp nhận quà tặng hoặc ưu đãi, trừ khi giá trị không đáng kể, các nguy cơ phát sinh sẽ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được. Do đó, doanh nghiệp kiểm toán hoặc thành viên nhóm kiểm toán không được chấp nhận quà tặng hoặc ưu đãi đó.
 
-### **Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
+###**Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
 
 290.228 Khi xảy ra hoặc có khả năng xảy ra kiện tụng, tranh chấp giữa doanh nghiệp kiểm toán hoặc một thành viên nhóm kiểm toán với khách hàng kiểm toán sẽ làm phát sinh nguy cơ do tư lợi và nguy cơ bị đe dọa. Mối quan hệ giữa Ban Giám đốc của khách hàng và các thành viên nhóm kiểm toán phải dựa trên nguyên tắc hoàn toàn vô tư và công khai về tất cả các mặt hoạt động kinh doanh của khách hàng. Khi doanh nghiệp kiểm toán và Ban Giám đốc của khách hàng rơi vào tình thế đối đầu do xảy ra kiện tụng, tranh chấp hoặc có nguy cơ xảy ra kiện tụng, tranh chấp, ảnh hưởng đến việc Ban Giám đốc sẵn sàng công khai đầy đủ các thông tin cần thiết thì sẽ làm phát sinh nguy cơ do tư lợi và nguy cơ bị đe dọa. Mức độ nghiêm trọng của các nguy cơ phụ thuộc vào các yếu tố như:
 
@@ -9518,9 +9322,9 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 Nếu các biện pháp bảo vệ không làm giảm các nguy cơ đó xuống mức có thể chấp nhận được, biện pháp thích hợp duy nhất là rút khỏi hoặc từ chối cuộc kiểm toán.
 
-### **Báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo" **
+###**Báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo" **
 
-## ***Quy định chung***
+##***Quy định chung***
 
 290.500 Các yêu cầu về tính độc lập trong Chương 290 được áp dụng cho tất cả các cuộc kiểm toán. Tuy nhiên, trong một số tình huống liên quan đến cuộc kiểm toán dẫn đến báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo", và đáp ứng các điều kiện quy định từ đoạn 290.501 - 290.502 Chương này, các yêu cầu về tính độc lập trong Chương này có thể được sửa đổi theo quy định từ đoạn 290.505 - 290.514 Chương này. Các quy định này chỉ áp dụng cho cuộc kiểm toán báo cáo tài chính cho mục đích đặc biệt: (i) Nhằm mục đích đưa ra kết luận dạng khẳng định hoặc phủ định rằng báo cáo tài chính đã được lập, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, kể cả trường hợp khuôn khổ về trình bày hợp lý, rằng báo cáo tài chính đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng; và (ii) Khi báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo". Việc sửa đổi là không được phép trong trường hợp cuộc kiểm toán báo cáo tài chính được thực hiện theo yêu cầu của pháp luật và các quy định có liên quan.
 
@@ -9572,7 +9376,7 @@ Nhóm kiểm toán phải đánh giá mức độ nghiêm trọng của bất k�
 
 ### **CHƯƠNG 291 - Tính độc lập – Áp dụng cho các hợp đồng dịch vụ đảm bảo**
 
-### **Cấu trúc Chương**
+###**Cấu trúc Chương**
 
 291.1 Chương này quy định các yêu cầu về tính độc lập đối với dịch vụ đảm bảo mà không phải là dịch vụ kiểm toán hoặc dịch vụ soát xét *(sau đây gọi là “dịch vụ đảm bảo”*). Yêu cầu về tính độc lập khi thực hiện dịch vụ kiểm toán hoặc dịch vụ soát xét được quy định tại Chương 290 Chuẩn mực này. Nếu khách hàng sử dụng dịch vụ đảm bảo cũng đồng thời là khách hàng sử dụng dịch vụ kiểm toán hoặc dịch vụ soát xét, các quy định trong Chương 290 cũng sẽ được áp dụng cho doanh nghiệp kiểm toán, công ty mạng lưới và các thành viên trong nhóm kiểm toán hoặc soát xét. Trong một số dịch vụ đảm bảo mà báo cáo dịch vụ đảm bảo có đoạn “Hạn chế việc cung cấp và sử dụng báo cáo” và thỏa mãn một số điều kiện cụ thể, các yêu cầu về tính độc lập trong Chương này có thể được sửa đổi như quy định từ đoạn 291.21 - 291.27 dưới đây.
 
@@ -9636,7 +9440,7 @@ Kiểm toán viên hành nghề phải sử dụng xét đoán chuyên môn khi 
 
 291.20 Trong hợp đồng dịch vụ đảm bảo trực tiếp, thành viên nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán phải độc lập với khách hàng sử dụng dịch vụ đảm bảo (bên chịu trách nhiệm đối với đối tượng dịch vụ đảm bảo). Doanh nghiệp kiểm toán phải đánh giá bất kỳ nguy cơ nào mà họ có cơ sở để tin rằng nguy cơ đó phát sinh do lợi ích và mối quan hệ của công ty mạng lưới.
 
-### **Báo cáo có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo"**
+###**Báo cáo có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo"**
 
 291.21 Trong một số tình huống khi báo cáo đảm bảo có đoạn *"Hạn chế việc cung cấp và sử dụng báo cáo", *và đáp ứng các điều kiện quy định trong đoạn này và đoạn 291.22 dưới đây, các yêu cầu về tính độc lập trong Chương này có thể được sửa đổi. Việc sửa đổi yêu cầu quy định tại Chương 291 chỉ được phép nếu người sử dụng báo cáo dịch vụ đảm bảo: (i) Biết được mục đích, thông tin về đối tượng dịch vụ đảm bảo và những hạn chế của báo cáo, và (ii) Hoàn toàn đồng ý áp dụng sửa đổi các yêu cầu về tính độc lập. Người sử dụng báo cáo có thể thu thập được các hiểu biết về mục đích, thông tin của đối tượng dịch vụ đảm bảo và hạn chế của báo cáo bằng việc tham gia trực tiếp hoặc gián tiếp (qua người đại diện được ủy quyền), vào việc xác định nội dung và phạm vi của dịch vụ đảm bảo. Sự tham gia đó sẽ làm tăng khả năng trao đổi các vấn đề về tính độc lập giữa doanh nghiệp kiểm toán và người sử dụng báo cáo, bao gồm các trường hợp có liên quan đến việc đánh giá các nguy cơ đe dọa tính độc lập và các biện pháp bảo vệ cần thiết được áp dụng để loại trừ hoặc làm giảm nguy cơ đó xuống mức có thể chấp nhận được, và để nhận được sự đồng ý của người sử dụng về việc áp dụng các sửa đổi đối với yêu cầu về tính độc lập.
 
@@ -9668,7 +9472,7 @@ Nhóm thực hiện dịch vụ đảm bảo phải đánh giá, trên cơ sở 
 
 Nếu doanh nghiệp kiểm toán xác định rằng nguy cơ đe dọa tính độc lập phát sinh từ những lợi ích hoặc mối quan hệ với bên chịu trách nhiệm cụ thể là không đáng kể, doanh nghiệp kiểm toán có thể không cần áp dụng tất cả các quy định trong Chương này đối với bên chịu trách nhiệm đó.
 
-### **Tài liệu, hồ sơ**
+###**Tài liệu, hồ sơ**
 
 291.29 Các tài liệu, hồ sơ cung cấp bằng chứng làm cơ sở đưa ra kết luận của kiểm toán viên hành nghề liên quan đến việc tuân thủ các yêu cầu về tính độc lập. Việc thiếu tài liệu, hồ sơ không phải là yếu tố quyết định liệu doanh nghiệp kiểm toán đã cân nhắc một vấn đề cụ thể hay chưa hoặc liệu doanh nghiệp kiểm toán có độc lập hay không.
 
@@ -9678,7 +9482,7 @@ a) Khi biện pháp bảo vệ là cần thiết để làm giảm các nguy cơ
 
 b) Khi các nguy cơ cần phải được phân tích một cách tỉ mỉ và kỹ càng để xác định liệu có cần các biện pháp bảo vệ hay không và kiểm toán viên hành nghề kết luận rằng không cần các biện pháp bảo vệ do các nguy cơ đã ở mức có thể chấp nhận được, kiểm toán viên hành nghề phải ghi chép lại bản chất của các nguy cơ và cơ sở để đưa ra kết luận.
 
-### **Thời gian thực hiện hợp đồng dịch vụ**
+###**Thời gian thực hiện hợp đồng dịch vụ**
 
 291.30 Kiểm toán viên hành nghề cần phải độc lập với khách hàng sử dụng dịch vụ đảm bảo trong suốt thời gian thực hiện hợp đồng dịch vụ và giai đoạn của thông tin về đối tượng dịch vụ đảm bảo. Thời gian thực hiện hợp đồng dịch vụ được tính từ khi nhóm thực hiện dịch vụ đảm bảo bắt đầu thực hiện công việc cho đến khi báo cáo dịch vụ đảm bảo được phát hành. Nếu dịch vụ được cung cấp cho nhiều kỳ báo cáo, thời gian thực hiện hợp đồng dịch vụ sẽ kết thúc vào ngày một trong hai bên thông báo kết thúc hợp đồng hoặc ngày phát hành báo cáo cuối cùng, tùy theo ngày nào muộn hơn.
 
@@ -9704,7 +9508,7 @@ Tuy nhiên, nếu dịch vụ phi đảm bảo chưa được hoàn thành và v
 
 Trong suốt thời gian thực hiện dịch vụ phi đảm bảo, các biện pháp bảo vệ phải được áp dụng khi cần thiết. Ngoài ra, vấn đề này cũng phải được thảo luận với Ban quản trị của khách hàng sử dụng dịch vụ đảm bảo.
 
-### **Vi phạm quy định của Chương 291 Chuẩn mực này**
+###**Vi phạm quy định của Chương 291 Chuẩn mực này**
 
 291.33 Khi doanh nghiệp kiểm toán kết luận rằng các quy định của Chương này đã bị vi phạm, doanh nghiệp kiểm toán phải chấm dứt, tạm ngừng hoặc loại bỏ lợi ích hoặc mối quan hệ là nguyên nhân dẫn đến vi phạm các quy định và phải đánh giá mức độ nghiêm trọng của vi phạm, ảnh hưởng của vi phạm đến tính khách quan của doanh nghiệp kiểm toán và khả năng phát hành báo cáo dịch vụ đảm bảo. Doanh nghiệp kiểm toán phải xác định liệu có biện pháp nào để có thể xử lý thỏa đáng hậu quả của vi phạm hay không. Doanh nghiệp kiểm toán phải sử dụng xét đoán chuyên môn và xem xét liệu một bên thứ ba phù hợp và có đầy đủ thông tin, sau khi xem xét mức độ nghiêm trọng của vi phạm, biện pháp xử lý được thực hiện và tất cả các sự kiện và tình huống có sẵn cho kiểm toán viên hành nghề tại thời điểm đó, có thể kết luận rằng tính khách quan của doanh nghiệp kiểm toán sẽ bị ảnh hưởng và do đó doanh nghiệp kiểm toán không thể phát hành báo cáo dịch vụ đảm bảo hay không.
 
@@ -9792,7 +9596,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (b) Nếu thành viên nhóm thực hiện dịch vụ đảm bảo hoặc thành viên có quan hệ gia đình trực tiếp của họ nhận được lợi ích, thì phải chuyển nhượng ngay toàn bộ lợi ích tài chính trực tiếp này hoặc chuyển nhượng một phần lợi ích tài chính gián tiếp sao cho phần còn lại là không trọng yếu.
 
-### **Các khoản cho vay và bảo lãnh**
+###**Các khoản cho vay và bảo lãnh**
 
 291.112 Một khoản cho vay, hoặc bảo lãnh vay cho thành viên nhóm thực hiện dịch vụ đảm bảo, cho thành viên có quan hệ gia đình trực tiếp của họ hoặc cho doanh nghiệp kiểm toán từ khách hàng sử dụng dịch vụ đảm bảo là một ngân hàng hay tổ chức tương tự có thể làm phát sinh nguy cơ đe dọa tính độc lập. Nếu khoản cho vay hoặc bảo lãnh vay không được thực hiện theo các thủ tục, điều khoản và điều kiện cho vay thông thường thì có thể làm phát sinh nguy cơ do tư lợi nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được. Do vậy, bất kỳ thành viên nhóm thực hiện dịch vụ đảm bảo, thành viên có quan hệ gia đình trực tiếp của họ hoặc doanh nghiệp kiểm toán không được phép nhận khoản vay hay bảo lãnh vay này.
 
@@ -9806,7 +9610,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.117 Nếu doanh nghiệp kiểm toán, thành viên nhóm thực hiện dịch vụ đảm bảo, hoặc thành viên có quan hệ gia đình trực tiếp của họ có tài khoản tiền gửi hoặc tài khoản môi giới tại khách hàng sử dụng dịch vụ đảm bảo là ngân hàng, công ty môi giới chứng khoán hay tổ chức tương tự, thì sẽ không làm phát sinh nguy cơ đe dọa tính độc lập nếu tài khoản tiền gửi hoặc tài khoản môi giới đó được thực hiện theo các điều khoản thương mại thông thường.
 
-### **Các mối quan hệ kinh doanh**
+###**Các mối quan hệ kinh doanh**
 
 291.118 Mối quan hệ kinh doanh mật thiết giữa doanh nghiệp kiểm toán, thành viên nhóm thực hiện dịch vụ đảm bảo hoặc thành viên có quan hệ gia đình trực tiếp của họ với khách hàng sử dụng dịch vụ đảm bảo hoặc Ban Giám đốc của khách hàng phát sinh từ mối quan hệ thương mại hoặc lợi ích tài chính chung và có thể làm phát sinh nguy cơ do tư lợi hoặc nguy cơ bị đe dọa. Ví dụ về các mối quan hệ gồm:
 
@@ -9828,7 +9632,7 @@ Nếu có mối quan hệ kinh doanh giữa thành viên có quan hệ gia đìn
 
 (2) Rút thành viên đó ra khỏi nhóm thực hiện dịch vụ đảm bảo.
 
-### **Các mối quan hệ cá nhân và mối quan hệ gia đình**
+###**Các mối quan hệ cá nhân và mối quan hệ gia đình**
 
 291.120 Quan hệ cá nhân và quan hệ gia đình giữa thành viên nhóm thực hiện dịch vụ đảm bảo với Giám đốc, nhân sự cấp cao hoặc nhân viên khác (tùy theo vai trò của họ) của khách hàng sử dụng dịch vụ đảm bảo có thể làm phát sinh nguy cơ do tư lợi, nguy cơ từ sự quen thuộc hoặc nguy cơ bị đe dọa. Sự tồn tại và mức độ nghiêm trọng của các nguy cơ này phụ thuộc vào các yếu tố, bao gồm trách nhiệm của cá nhân đó trong nhóm thực hiện dịch vụ đảm bảo, vai trò của thành viên gia đình hoặc cá nhân khác đối với khách hàng và mức độ gần gũi của mối quan hệ.
 
@@ -9938,7 +9742,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (2) Xem xét lại các xét đoán quan trọng của cá nhân đó khi còn là thành viên nhóm thực hiện dịch vụ đảm bảo.
 
-### **Các dịch vụ gần đây cung cấp cho khách hàng sử dụng dịch vụ đảm bảo **
+### **Các dịch vụ gần đây cung cấp cho khách hàng sử dụng dịch vụ đảm bảo**
 
 291.130 Các nguy cơ do tư lợi, nguy cơ tự kiểm tra hay nguy cơ từ sự quen thuộc có thể phát sinh nếu thành viên nhóm thực hiện dịch vụ đảm bảo gần đây đã từng là Giám đốc, nhân sự cấp cao hoặc nhân viên của khách hàng sử dụng dịch vụ đảm bảo. Điều này có thể xảy ra trong trường hợp thành viên nhóm thực hiện dịch vụ đảm bảo đánh giá thông tin về đối tượng dịch vụ đảm bảo do chính thành viên đó *chịu trách nhiệm khi còn làm việc tại khách hàng sử dụng dịch vụ đảm bảo.*
 
@@ -9988,7 +9792,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (3) Định kỳ thực hiện kiểm soát chất lượng nội bộ hoặc độc lập từ bên ngoài đối với các hợp đồng dịch vụ đảm bảo này.
 
-### **Cung cấp dịch vụ phi đảm bảo cho khách hàng sử dụng dịch vụ đảm bảo**
+###**Cung cấp dịch vụ phi đảm bảo cho khách hàng sử dụng dịch vụ đảm bảo**
 
 291.138 Doanh nghiệp kiểm toán thường cung cấp cho khách hàng sử dụng dịch vụ đảm bảo các dịch vụ phi đảm bảo phù hợp với chuyên môn và kinh nghiệm của họ. Tuy nhiên, việc cung cấp dịch vụ phi đảm bảo có thể làm phát sinh các nguy cơ đe dọa tính độc lập của doanh nghiệp kiểm toán, hay các thành viên trong nhóm thực hiện dịch vụ đảm bảo. Các nguy cơ đe dọa tính độc lập thường thấy là nguy cơ tự kiểm tra, nguy cơ do tư lợi và nguy cơ về sự bào chữa.
 
@@ -9996,7 +9800,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.140 Trước khi chấp nhận hợp đồng dịch vụ phi đảm bảo cho khách hàng sử dụng dịch vụ đảm bảo, doanh nghiệp kiểm toán phải cân nhắc liệu việc chấp nhận đó có làm phát sinh nguy cơ đe dọa tính độc lập của doanh nghiệp kiểm toán hay không. Khi đánh giá mức độ nghiêm trọng của các nguy cơ phát sinh từ việc cung cấp một dịch vụ phi đảm bảo, doanh nghiệp kiểm toán phải xem xét nguy cơ phát sinh từ việc cung cấp dịch vụ phi đảm bảo khác có liên quan. Nếu phát sinh nguy cơ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được thì doanh nghiệp kiểm toán không được cung cấp dịch vụ phi đảm bảo đó.
 
-### ***Trách nhiệm quản lý ***
+###***Trách nhiệm quản lý ***
 
 291.141 Việc quản lý một doanh nghiệp bao gồm nhiều hoạt động để đảm bảo lợi ích cao nhất cho *các cổ đông và* các bên có lợi ích liên quan của đơn vị. Không thể xác định được cụ thể từng hoạt động liên quan đến trách nhiệm quản lý. Tuy nhiên, trách nhiệm quản lý thường liên quan đến việc định hướng và lãnh đạo hoạt động của doanh nghiệp, kể cả việc đưa ra các quyết định quan trọng liên quan đến việc mua bán doanh nghiệp, triển khai và kiểm soát các nguồn lực về nhân sự, tài chính, hữu hình và vô hình.
 
@@ -10026,7 +9830,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.148 Khi doanh nghiệp kiểm toán thực hiện dịch vụ định giá và kết quả định giá này là một phần trong thông tin về đối tượng dịch vụ đảm bảo, doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của nguy cơ tự kiểm tra có thể phát sinh và áp dụng các biện pháp bảo vệ cần thiết để loại trừ hoặc làm giảm nguy cơ này xuống mức có thể chấp nhận được.
 
-### **Phí dịch vụ**
+###**Phí dịch vụ**
 
 *Phí dịch vụ lớn *
 
@@ -10080,7 +9884,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.156 Việc chấp nhận quà tặng hoặc ưu đãi từ một khách hàng sử dụng dịch vụ đảm bảo có thể làm phát sinh nguy cơ do tư lợi và nguy cơ từ sự quen thuộc. Nếu một doanh nghiệp kiểm toán hoặc thành viên nhóm thực hiện dịch vụ đảm bảo chấp nhận quà tặng hoặc ưu đãi, trừ khi giá trị không đáng kể, các nguy cơ phát sinh sẽ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được. Do đó, doanh nghiệp kiểm toán hoặc thành viên nhóm thực hiện dịch vụ đảm bảo không được chấp nhận quà tặng hoặc ưu đãi đó.
 
-### **Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
+###**Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
 
 291.157 Khi xảy ra hoặc có khả năng xảy ra kiện tụng, tranh chấp giữa doanh nghiệp kiểm toán hoặc một thành viên nhóm thực hiện dịch vụ đảm bảo với khách hàng sử dụng dịch vụ đảm bảo, nguy cơ do tư lợi và nguy cơ bị đe dọa sẽ phát sinh. Mối quan hệ giữa Ban Giám đốc của khách hàng và các thành viên nhóm thực hiện dịch vụ đảm bảo phải dựa trên nguyên tắc hoàn toàn vô tư công khai về tất cả các mặt hoạt động kinh doanh của khách hàng. Khi doanh nghiệp kiểm toán và Ban Giám đốc của khách hàng rơi vào tình thế đối đầu do xảy ra kiện tụng, tranh chấp hoặc có nguy cơ xảy ra kiện tụng, tranh chấp, ảnh hưởng đến việc Ban Giám đốc sẵn sàng công khai đầy đủ các *thông tin cần thiết* thì nguy cơ do tư lợi và nguy cơ bị đe dọa sẽ phát sinh. Mức độ nghiêm trọng của các nguy cơ này phụ thuộc vào các yếu tố như:
 
@@ -10098,7 +9902,7 @@ Nếu các biện pháp bảo vệ không làm giảm các nguy cơ đó xuống
 
 ### **HƯỚNG DẪN ĐOẠN 291.102 CHUẨN MỰC NÀY**
 
-### **Áp dụng Chương 291 đối với dịch vụ đảm bảo không phải là dịch vụ kiểm toán báo cáo tài chính**
+###**Áp dụng Chương 291 đối với dịch vụ đảm bảo không phải là dịch vụ kiểm toán báo cáo tài chính**
 
 Phần này đưa ra hướng dẫn về việc áp dụng các yêu cầu về tính độc lập quy định tại Chương 291 đối với dịch vụ đảm bảo không phải là dịch vụ kiểm toán báo cáo tài chính.
 
@@ -10140,30 +9944,28 @@ Doanh nghiệp kiểm toán thực hiện dịch vụ đảm bảo đối với 
 
 *Đơn vị tính: 1000 thùng*
 
-| ** ** | ***Trữ lượng dầu thực tế *** | ** | ***Trữ lượng dầu thực tế *** |
+| ** ** |***Trữ lượng dầu thực tế *** |** | ***Trữ lượng dầu thực tế*** |
 | --- | --- | --- | --- |
 | Công ty 1 | 5.200 | Công ty 6 | 39.126 |
 | Công ty 2 | 725 | Công ty 7 | 345 |
 | Công ty 3 | 3.260 | Công ty 8 | 175 |
 | Công ty 4 | 15.000 | Công ty 9 | 24.135 |
 | Công ty 5 | 6.700 | Công ty 10 | 9.635 |
-| **Tổng** | **104.301** |  |  |
+| **Tổng** |**104.301** |  |  |**Hợp đồng dịch vụ đảm bảo có thể được cơ cấu theo các cách khác nhau:**
 
-**Hợp đồng dịch vụ đảm bảo có thể được cơ cấu theo các cách khác nhau:**
-
-### ***Hợp đồng dịch vụ đảm bảo chứng thực***
+###***Hợp đồng dịch vụ đảm bảo chứng thực***
 
 A1 Mỗi công ty đo trữ lượng của mình và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng; hoặc
 
 A2 Một tổ chức độc lập đo trữ lượng của các công ty này và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng.
 
-### ***Hợp đồng dịch vụ đảm bảo trực tiếp***
+###***Hợp đồng dịch vụ đảm bảo trực tiếp***
 
 D1 Mỗi công ty đo trữ lượng của mình và cung cấp cho doanh nghiệp kiểm toán giải trình bằng văn bản rằng công ty đã đo trữ lượng dựa trên các tiêu chí đã được thiết lập để đo lường trữ lượng thực tế. Giải trình này không được công bố cho đối tượng sử dụng hoặc;
 
 D2 Doanh nghiệp kiểm toán trực tiếp đo trữ lượng của một vài công ty.
 
-### **Áp dụng phương pháp tiếp cận*A1 Mỗi công ty đo trữ lượng của mình và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
+###**Áp dụng phương pháp tiếp cận*A1 Mỗi công ty đo trữ lượng của mình và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
 
 Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). Khi xác định liệu có cần áp dụng các quy định về tính độc lập với tất cả các công ty hay không, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không. Doanh nghiệp kiểm toán sẽ xem xét các yếu tố như:
 
@@ -10173,13 +9975,9 @@ Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). K
 
 Ví dụ, công ty 8 chiếm 0,17% tổng trữ lượng, vì vậy lợi ích và mối quan hệ kinh doanh với công ty 8 sẽ làm phát sinh ít nguy cơ hơn so với mối quan hệ tương tự đối với công ty 6, công ty chiếm tới gần 37,5% tổng trữ lượng.
 
-Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).
+Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).***A2 Một tổ chức độc lập đo trữ lượng của các công ty và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
 
-***A2 Một tổ chức độc lập đo trữ lượng của các công ty và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
-
-Doanh nghiệp kiểm toán phải độc lập với tổ chức đo trữ lượng và cung cấp các báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng (xem quy định tại đoạn 291.19 Chuẩn mực này). Tổ chức này không chịu trách nhiệm về đối tượng dịch vụ đảm bảo và vì thế, doanh nghiệp kiểm toán phải đánh giá bất kỳ nguy cơ nào mà doanh nghiệp kiểm toán có cơ sở để tin rằng nguy đó có thể phát sinh từ các lợi ích/ mối quan hệ với bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo (đoạn 291.19 Chuẩn mực này). Có nhiều bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo ở trong hợp đồng này (10 công ty). Như đã đề cập ở ví dụ A1 bên trên, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không.
-
-***D1 Mỗi công ty đo trữ lượng của mình và cung cấp cho doanh nghiệp kiểm toán giải trình bằng văn bản rằng công ty đã đo trữ lượng dựa trên các tiêu chí đã được thiết lập để đo lường trữ lượng thực tế. Giải trình này không được công bố cho đối tượng sử dụng***
+Doanh nghiệp kiểm toán phải độc lập với tổ chức đo trữ lượng và cung cấp các báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng (xem quy định tại đoạn 291.19 Chuẩn mực này). Tổ chức này không chịu trách nhiệm về đối tượng dịch vụ đảm bảo và vì thế, doanh nghiệp kiểm toán phải đánh giá bất kỳ nguy cơ nào mà doanh nghiệp kiểm toán có cơ sở để tin rằng nguy đó có thể phát sinh từ các lợi ích/ mối quan hệ với bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo (đoạn 291.19 Chuẩn mực này). Có nhiều bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo ở trong hợp đồng này (10 công ty). Như đã đề cập ở ví dụ A1 bên trên, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không.***D1 Mỗi công ty đo trữ lượng của mình và cung cấp cho doanh nghiệp kiểm toán giải trình bằng văn bản rằng công ty đã đo trữ lượng dựa trên các tiêu chí đã được thiết lập để đo lường trữ lượng thực tế. Giải trình này không được công bố cho đối tượng sử dụng***
 
 Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). Khi xác định liệu có cần áp dụng các quy định về tính độc lập với tất cả các công ty hay không, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không. Doanh nghiệp sẽ xem xét các yếu tố như:
 
@@ -10189,15 +9987,13 @@ Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). K
 
 Ví dụ, công ty 8 chiếm 0,17% tổng trữ lượng, vì vậy lợi ích và mối quan hệ kinh doanh với công ty 8 sẽ tạo ra ít nguy cơ hơn so với mối quan hệ tương tự đối với công ty 6, công ty chiếm tới gần 37,5% tổng trữ lượng.
 
-Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).
-
-***D2 Doanh nghiệp kiểm toán trực tiếp đo trữ lượng của một vài công ty***
+Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).***D2 Doanh nghiệp kiểm toán trực tiếp đo trữ lượng của một vài công ty***
 
 Áp dụng giống như ví dụ D1 nói trên.
 
-### **PHẦN C**
+###**PHẦN C**
 
-### **ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN CHUYÊN NGHIỆP TRONG DOANH NGHIỆP**
+###**ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN CHUYÊN NGHIỆP TRONG DOANH NGHIỆP**
 
 ## CHƯƠNG 300 - Giới thiệu
 
@@ -10463,7 +10259,7 @@ Bản chất của hoạt động chuyên môn cũng như các lợi ích và m�
 
 350.8 Trường hợp bị sức ép phải đưa ra các đề nghị ưu đãi không phù hợp với chuẩn mực đạo đức nghề nghiệp từ chính nội bộ doanh nghiệp nơi mình làm việc, kế toán viên, kiểm toán viên chuyên nghiệp phải tuân theo các quy định và hướng dẫn liên quan đến việc giải quyết xung đột về đạo đức nghề nghiệp quy định trong Phần A Chuẩn mực này.
 
-### **GIẢI THÍCH THUẬT NGỮ**
+###**GIẢI THÍCH THUẬT NGỮ**
 
 Trong *Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán, *các thuật ngữ dưới đây được hiểu như sau:
 

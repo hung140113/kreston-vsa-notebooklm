@@ -26,7 +26,7 @@ Chuẩn mực kiểm soát chất lượng số 1: Kiểm soát chất lượng 
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực kiểm soát chất lượng (VSQC1) này quy định và hướng dẫn trách nhiệm của doanh nghiệp kiểm toán đối với hệ thống kiểm soát chất lượng kiểm toán và soát xét báo cáo tài chính, dịch vụ đảm bảo và các dịch vụ liên quan khác*.* Khi thực hiện Chuẩn mực này, cần tham khảo chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan.
 
@@ -34,7 +34,7 @@ Chuẩn mực kiểm soát chất lượng số 1: Kiểm soát chất lượng 
 
 03. Hệ thống kiểm soát chất lượng bao gồm các chính sách được xây dựng nhằm đạt được mục tiêu đề ra tại đoạn 11 Chuẩn mực này và các thủ tục cần thiết để thực hiện và giám sát việc tuân thủ các chính sách đó.
 
-### **Cơ sở áp dụng **
+### **Cơ sở áp dụng**
 
 04. Chuẩn mực này được áp dụng cho tất cả các doanh nghiệp kiểm toán thực hiện kiểm toán và soát xét báo cáo tài chính, dịch vụ đảm bảo và các dịch vụ liên quan khác. Nội dung, phạm vi của các chính sách và thủ tục mà từng doanh nghiệp kiểm toán xây dựng nhằm tuân thủ Chuẩn mực này sẽ phụ thuộc vào nhiều yếu tố như quy mô, đặc thù hoạt động của doanh nghiệp kiểm toán, và việc liệu doanh nghiệp kiểm toán đó có thuộc một mạng lưới hay không.
 
@@ -70,7 +70,7 @@ Hướng dẫn đưa ra cách thức áp dụng các quy định một các
 
 (b) Báo cáo được doanh nghiệp kiểm toán phát hành là phù hợp với hoàn cảnh cụ thể.
 
-### **Giải thích thuật ngữ**
+###**Giải thích thuật ngữ**
 
 12. Trong Chuẩn mực này, các thuật ngữ dưới đây được hiểu như sau:
 
@@ -118,9 +118,9 @@ Hướng dẫn đưa ra cách thức áp dụng các quy định một các
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu **
+###**Yêu cầu **
 
-### **Áp dụng và tuân thủ các quy định liên quan**
+###**Áp dụng và tuân thủ các quy định liên quan**
 
 13. Những người trong doanh nghiệp kiểm toán chịu trách nhiệm xây dựng và duy trì hệ thống kiểm soát chất lượng của doanh nghiệp phải có hiểu biết về toàn bộ nội dung Chuẩn mực này, kể cả phần hướng dẫn áp dụng để hiểu được mục tiêu của chuẩn mực và áp dụng đúng các quy định và hướng dẫn của Chuẩn mực này.
 
@@ -128,7 +128,7 @@ Hướng dẫn đưa ra cách thức áp dụng các quy định một các
 
 15. Các quy định và hướng dẫn được xây dựng để giúp doanh nghiệp kiểm toán đạt được các mục tiêu quy định trong Chuẩn mực này và việc áp dụng phù hợp các quy định của Chuẩn mực này sẽ cung cấp đầy đủ cơ sở nhằm đạt được mục tiêu đó. Tuy nhiên, do hoàn cảnh thực tế có thể thay đổi và khó dự đoán, doanh nghiệp kiểm toán phải xem xét liệu có các vấn đề hoặc hoàn cảnh cụ thể nào yêu cầu doanh nghiệp kiểm toán xây dựng các chính sách và thủ tục khác ngoài các chính sách và thủ tục được quy định và hướng dẫn tại Chuẩn mực này nhằm đạt được mục tiêu đề ra hay không.
 
-### **Các yếu tố của hệ thống kiểm soát chất lượng
+###**Các yếu tố của hệ thống kiểm soát chất lượng
 
 16. Doanh nghiệp kiểm toán phải xây dựng và duy trì hệ thống kiểm soát chất lượng bao gồm các chính sách và thủ tục cho từng yếu tố sau:
 
@@ -152,7 +152,7 @@ Hướng dẫn đưa ra cách thức áp dụng các quy định một các
 
 19. Doanh nghiệp kiểm toán phải xây dựng các chính sách và thủ tục để bất cứ cá nhân nào được Tổng Giám đốc/Giám đốc doanh nghiệp hoặc Chủ tịch Hội đồng thành viên (trong phạm vi phù hợp) phân công trách nhiệm điều hành hệ thống kiểm soát chất lượng của doanh nghiệp cũng có đầy đủ kinh nghiệm, khả năng phù hợp và có quyền hạn cần thiết để thực hiện trách nhiệm đó (xem hướng dẫn tại đoạn A6 Chuẩn mực này).
 
-### **Chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan**
+###**Chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan**
 
 20. Doanh nghiệp kiểm toán phải xây dựng các chính sách và thủ tục để có sự đảm bảo hợp lý rằng doanh nghiệp kiểm toán và tất cả cán bộ, nhân viên của doanh nghiệp tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp có liên quan (xem hướng dẫn tại đoạn A7 - A10 Chuẩn mực này).
 
@@ -416,7 +416,7 @@ Quy trình giám sát cũng yêu cầu doanh nghiệp kiểm toán phải xây d
 
 59. Doanh nghiệp kiểm toán phải xây dựng các chính sách và thủ tục quy định về tài liệu, hồ sơ liên quan đến các phàn nàn và cáo buộc cũng như các biện pháp xử lý đối với các phàn nàn, cáo buộc đó.
 
-## **III/ HƯỚNG DẪN ÁP DỤNG**
+##**III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
@@ -426,7 +426,7 @@ Quy trình giám sát cũng yêu cầu doanh nghiệp kiểm toán phải xây d
 
 A1. Doanh nghiệp kiểm toán nhỏ vẫn phải tuân thủ các quy định trong Chuẩn mực này như quy định về các chính sách và thủ tục đối với việc phân công nhân sự thích hợp cho nhóm kiểm toán (xem đoạn 31 Chuẩn mực này), quy định về trách nhiệm soát xét (xem đoạn 33 Chuẩn mực này) và quy định về việc trao đổi hàng năm về kết quả giám sát với các thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán trong doanh nghiệp kiểm toán (xem đoạn 53 Chuẩn mực này).
 
-**Các yếu tố của hệ thống kiểm soát chất lượng **(hướng dẫn đoạn 17 Chuẩn mực này) **
+**Các yếu tố của hệ thống kiểm soát chất lượng**(hướng dẫn đoạn 17 Chuẩn mực này) **
 
 A2. Nhìn chung, việc phổ biến các chính sách và thủ tục kiểm soát chất lượng cho các cán bộ, nhân viên của doanh nghiệp kiểm toán bao gồm mô tả các chính sách và thủ tục kiểm soát chất lượng, các mục tiêu cần đạt được với thông điệp rằng mỗi cá nhân đều có trách nhiệm đối với chất lượng và phải tuân thủ các chính sách và thủ tục này. Việc khuyến khích các cán bộ, nhân viên của doanh nghiệp kiểm toán trao đổi các quan điểm hoặc những vấn đề họ quan tâm liên quan đến kiểm soát chất lượng cho thấy tầm quan trọng của việc thu thập các ý kiến phản hồi về hệ thống kiểm soát chất lượng của doanh nghiệp kiểm toán.
 
@@ -594,7 +594,7 @@ A22. Các chính sách và thủ tục về việc rút khỏi hợp đồng d�
 
 A23. Theo quy định của pháp luật, kiểm toán viên có thể được bổ nhiệm thực hiện kiểm toán trong lĩnh vực công. Do đó, một số yêu cầu và lưu ý liên quan đến việc chấp nhận và duy trì quan hệ khách hàng và các hợp đồng cụ thể theo quy định tại đoạn 26-28 và hướng dẫn tại đoạn A18 - A22 Chuẩn mực này có thể không phù hợp. Tuy nhiên, việc xây dựng các chính sách và thủ tục như đã hướng dẫn tại đoạn A18 - A22 Chuẩn mực này có thể cung cấp cho kiểm toán viên trong lĩnh vực công những thông tin có giá trị cho việc đánh giá rủi ro và thực hiện trách nhiệm báo cáo.
 
-**Nguồn nhân lực **(hướng dẫn đoạn 29 Chuẩn mực này)
+**Nguồn nhân lực**(hướng dẫn đoạn 29 Chuẩn mực này)
 
 A24. Ví dụ về các chính sách và thủ tục của doanh nghiệp kiểm toán về nguồn nhân lực bao gồm:
 
@@ -666,7 +666,7 @@ A31. Khi phân công nhóm thực hiện hợp đồng dịch vụ và xác đ�
 
 (6) Hiểu biết về các chính sách và thủ tục kiểm soát chất lượng của doanh nghiệp kiểm toán.
 
-### **Thực hiện hợp đồng dịch vụ **
+### **Thực hiện hợp đồng dịch vụ**
 
 *Tính nhất quán trong chất lượng thực hiện hợp đồng dịch vụ *(hướng dẫn đoạn 32(a) Chuẩn mực này)
 
@@ -985,8 +985,6 @@ A74. Tài liệu, hồ sơ phù hợp liên quan đến việc giám sát bao g�
 Lưu ý đối với các doanh nghiệp kiểm toán nhỏ
 
 A75. Các doanh nghiệp kiểm toán nhỏ có thể sử dụng các phương pháp không chính thức trong tài liệu, hồ sơ về hệ thống kiểm soát chất lượng của doanh nghiệp kiểm toán như các ghi chú, bảng câu hỏi và các biểu mẫu./.
-
-*
 
 
 

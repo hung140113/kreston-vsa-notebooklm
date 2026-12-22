@@ -143,7 +143,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 (iv) Dịch vụ không được trình bày là dịch vụ đảm bảo trong báo cáo của kiểm toán viên.
 
-## **Báo cáo dịch vụ phi đảm bảo**
+##**Báo cáo dịch vụ phi đảm bảo**
 
 20. Báo cáo của kiểm toán viên khi thực hiện các dịch vụ không phải là dịch vụ đảm bảo *(“dịch vụ phi đảm bảo”)* thuộc phạm vi điều chỉnh của Khuôn khổ này phải khác biệt với báo cáo dịch vụ đảm bảo. Để đối tượng sử dụng không bị nhầm lẫn, báo cáo dịch vụ phi đảm bảo cần phải tránh:
 
@@ -189,7 +189,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 25. Khi đã được chấp nhận thực hiện hợp đồng dịch vụ đảm bảo, kiểm toán viên không được thay đổi từ một hợp đồng dịch vụ đảm bảo sang một hợp đồng dịch vụ phi đảm bảo, hay thay đổi từ một hợp đồng dịch vụ đảm bảo hợp lý sang một hợp đồng dịch vụ đảm bảo có giới hạn mà không có cơ sở xác đáng. Cơ sở xác đáng để yêu cầu thay đổi một hợp đồng dịch vụ có thể là sự thay đổi về hoàn cảnh làm ảnh hưởng tới các yêu cầu của đối tượng sử dụng báo cáo, hoặc có sự hiểu sai về bản chất của dịch vụ. Nếu có thay đổi, kiểm toán viên không được bỏ qua các bằng chứng đã thu thập trước khi thay đổi dịch vụ. Kiểm toán viên không được thay đổi từ một hợp đồng dịch vụ đảm bảo hợp lý sang một hợp đồng dịch vụ đảm bảo có giới hạn trong trường hợp không có khả năng thu thập đầy đủ các bằng chứng thích hợp để hình thành một kết luận đảm bảo hợp lý.
 
-## **Các yếu tố của hợp đồng dịch vụ đảm bảo **
+##**Các yếu tố của hợp đồng dịch vụ đảm bảo **
 
 26. Hợp đồng dịch vụ đảm bảo bao gồm các yếu tố sau:
 
@@ -203,7 +203,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 (e) Báo cáo dịch vụ đảm bảo bằng văn bản theo hình thức phù hợp đối với dịch vụ đảm bảo hợp lý hoặc dịch vụ đảm bảo có giới hạn.
 
-## **Mối quan hệ ba bên**
+##**Mối quan hệ ba bên**
 
 27. Tất cả các hợp đồng dịch vụ đảm bảo phải có ít nhất 3 bên: kiểm toán viên, bên chịu trách nhiệm và đối tượng sử dụng báo cáo dịch vụ đảm bảo. Tùy theo từng hoàn cảnh, hợp đồng dịch vụ có thể có sự tham gia của bên đo lường hoặc đánh giá riêng biệt, hoặc bên thuê dịch vụ (xem thêm Phụ lục 03 Khuôn khổ này).
 
@@ -239,7 +239,7 @@ Thuật ngữ “thông tin về đối tượng dịch vụ đảm bảo” đ�
 
 38. Trong một số trường hợp, đối tượng sử dụng báo cáo dịch vụ đảm bảo (ví dụ, ngân hàng, cơ quan quản lý Nhà nước) có thể đưa ra yêu cầu hoặc đề nghị các bên thực hiện một dịch vụ đảm bảo cho một mục đích đặc biệt. Khi dịch vụ sử dụng các tiêu chí được xây dựng cho mục đích đặc biệt, báo cáo dịch vụ đảm bảo phải lưu ý người đọc những thông tin này. Ngoài ra, kiểm toán viên có thể chỉ ra rằng báo cáo dịch vụ đảm bảo chỉ phục vụ cho các đối tượng sử dụng đặc biệt. Tùy thuộc hoàn cảnh cụ thể của hợp đồng dịch vụ, *kiểm toán viên* có thể hạn chế việc cung cấp hoặc sử dụng báo cáo dịch vụ đảm bảo để đạt được mục đích này. Khi báo cáo dịch vụ đảm bảo bị hạn chế sử dụng cho một số đối tượng hoặc cho mục đích đặc biệt thì kiểm toán viên không chịu trách nhiệm pháp lý đối với *đối tượng sử dụng hoặc mục đích ngoài phạm vi bị hạn chế*. Việc kiểm toán viên có phải chịu trách nhiệm pháp lý hay không còn phụ thuộc vào hoàn cảnh cụ thể, pháp luật và các quy định có liên quan.
 
-## **Đối tượng dịch vụ đảm bảo **
+## **Đối tượng dịch vụ đảm bảo**
 
 39. Đối tượng dịch vụ đảm bảo của một hợp đồng dịch vụ đảm bảo có thể tồn tại nhiều hình thức, ví dụ:
 
@@ -303,7 +303,7 @@ Báo cáo dịch vụ đảm bảo có thể ghi rõ các đặc tính cụ th�
 
 49. Theo yêu cầu của hợp đồng dịch vụ, kiểm toán viên cần đánh giá liệu các tiêu chí có phù hợp hay không.
 
-## **Bằng chứng **
+## **Bằng chứng**
 
 50. Hợp đồng dịch vụ đảm bảo được lập kế hoạch và thực hiện với thái độ hoài nghi nghề nghiệp để thu thập đầy đủ bằng chứng thích hợp, làm cơ sở cho việc báo cáo kết quả đo lường hoặc đánh giá đối tượng dịch vụ đảm bảo dựa trên các tiêu chí. *Kiểm toán viên cần sử dụng* xét đoán chuyên môn khi xem xét tính trọng yếu, rủi ro của dịch vụ và số lượng cũng như chất lượng của các bằng chứng sẵn có khi lập kế hoạch và thực hiện dịch vụ, cụ thể là khi xác định nội dung, lịch trình, phạm vi của thủ tục thực hiện.
 

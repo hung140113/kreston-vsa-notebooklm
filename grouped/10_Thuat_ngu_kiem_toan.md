@@ -1,7 +1,7 @@
 # Thuật ngữ Chuẩn mực Kiểm toán Việt Nam
 
 - **Nguồn**: https://thuvien.kreston.vn/kiem-toan/thuat-ngu/
-- **Mô tả**: Định nghĩa nguyên văn theo từng chuẩn mực kiểm toán Việt Nam (gồm 151 thuật ngữ từ 47 chuẩn mực).
+- **Mô tả**: Định nghĩa nguyên văn theo từng chuẩn mực kiểm toán Việt Nam.
 
 ---
 
@@ -13,7 +13,7 @@ Tra cứu
 
 Định nghĩa nguyên văn theo từng chuẩn mực. Bản giống hệt được gộp chung nguồn; bản khác chữ được tách riêng để so sánh.
 
-**Chuẩn mực kế toán**130 thuật ngữ · 27 chuẩn mực **Chuẩn mực kiểm toán**151 thuật ngữ · 47 chuẩn mực
+**Chuẩn mực kế toán**130 thuật ngữ · 27 chuẩn mực**Chuẩn mực kiểm toán**151 thuật ngữ · 47 chuẩn mực
 
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 

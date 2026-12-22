@@ -28,7 +28,7 @@ Chuẩn mực kiểm toán số 800: Lưu ý khi kiểm toán báo cáo tài ch�
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Các chuẩn mực kiểm toán Việt Nam (VSA) có số hiệu từ *nhóm* 100 đến *nhóm* 700 được áp dụng cho cuộc kiểm toán báo cáo tài chính. Chuẩn mực kiểm toán này quy định và hướng dẫn các vấn đề mà kiểm toán viên *và doanh nghiệp kiểm toán* *(sau đây gọi là “kiểm toán viên”)* cần lưu ý khi áp dụng các chuẩn mực kiểm toán Việt Nam nêu trên cho cuộc kiểm toán báo cáo tài chính được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt.
 
@@ -60,11 +60,11 @@ Chuẩn mực kiểm toán số 800: Lưu ý khi kiểm toán báo cáo tài ch�
 
 07. Thuật ngữ “Báo cáo tài chính” trong Chuẩn mực này có nghĩa là "một bộ báo cáo tài chính (đầy đủ) cho mục đích đặc biệt, kể cả các thuyết minh có liên quan". Các thuyết minh có liên quan thường gồm bản tóm tắt các chính sách kế toán chủ yếu và các thông tin giải thích khác. Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng quy định về hình thức, nội dung của báo cáo tài chính và những bộ phận tạo thành một bộ báo cáo tài chính đầy đủ.
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Lưu ý khi chấp nhận hợp đồng kiểm toán**
+###**Lưu ý khi chấp nhận hợp đồng kiểm toán**
 
 *Tính có thể chấp nhận được của khuôn khổ về lập và trình bày báo cáo tài chính*
 
@@ -84,7 +84,7 @@ Khi kiểm toán báo cáo tài chính cho mục đích đặc biệt, kiểm to
 
 10. Đoạn 11(c) Chuẩn mực kiểm toán Việt Nam số 315 quy định kiểm toán viên phải tìm hiểu về việc lựa chọn và áp dụng các chính sách kế toán của đơn vị. Trong trường hợp báo cáo tài chính được lập và trình bày theo các điều khoản của thỏa thuận cho mục đích đặc biệt, kiểm toán viên phải tìm hiểu về những diễn giải quan trọng của thỏa thuận trong hợp đồng mà Ban Giám đốc đơn vị được kiểm toán thể hiện trong việc lập báo cáo tài chính đó. Một diễn giải được coi là quan trọng khi áp dụng một diễn giải hợp lý khác sẽ tạo nên sự khác biệt trọng yếu trong các thông tin được trình bày trong báo cáo tài chính.
 
-### **Lưu ý khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán**
+###**Lưu ý khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán**
 
 11. Khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán về báo cáo tài chính cho mục đích đặc biệt, kiểm toán viên phải áp dụng các quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 700 (xem hướng dẫn tại đoạn A13 Chuẩn mực này).
 
@@ -124,7 +124,7 @@ A3. Trong trường hợp mô tả tại đoạn A2 Chuẩn mực này, khuôn k
 
 A4. Báo cáo tài chính được lập và trình bày theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt có thể là báo cáo tài chính duy nhất mà đơn vị lập ra. Trong trường hợp đó, báo cáo tài chính có thể có những đối tượng sử dụng khác ngoài những đối tượng được xác định theo khuôn khổ về lập và trình bày báo cáo tài chính. Mặc dù báo cáo tài chính này có thể được lưu hành rộng rãi nhưng trong trường hợp này, báo cáo tài chính vẫn được coi là báo cáo tài chính cho mục đích đặc biệt theo quy định của các chuẩn mực kiểm toán Việt Nam. Các quy định tại đoạn 13 - 14 Chuẩn mực này nhằm tránh sự hiểu lầm về mục đích lập báo cáo tài chính.
 
-### **Lưu ý khi chấp nhận hợp đồng kiểm toán**
+###**Lưu ý khi chấp nhận hợp đồng kiểm toán**
 
 *Tính có thể chấp nhận được của khuôn khổ về lập và trình bày báo cáo tài chính* (hướng dẫn đoạn 08 Chuẩn mực này)
 
@@ -136,7 +136,7 @@ A7. Khi có các quy định mang tính pháp lý bổ sung cho các chuẩn m�
 
 A8. Ngoài các trường hợp đã hướng dẫn trong đoạn A6 và A7 Chuẩn mực này, khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng có thể bao gồm các quy định về lập và trình bày báo cáo tài chính theo thỏa thuận, hoặc các nguồn tài liệu khác. Trong trường hợp đó, tính có thể chấp nhận được của khuôn khổ về lập và trình bày báo cáo tài chính trong hoàn cảnh cụ thể của hợp đồng kiểm toán được kiểm toán viên xác định bằng cách xem xét liệu khuôn khổ đó có thể hiện các đặc điểm thường thấy của các khuôn khổ về lập và trình bày báo cáo tài chính có thể chấp nhận được như mô tả tại Phụ lục 02 Chuẩn mực kiểm toán Việt Nam số 210 hay không. Đối với khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt, kiểm toán viên phải sử dụng xét đoán chuyên môn để xác định tầm quan trọng của các đặc điểm thường thấy của các khuôn khổ về lập và trình bày báo cáo tài chính có thể chấp nhận được đối với một thỏa thuận cụ thể. Ví dụ, với mục đích xác định giá trị tài sản thuần của đơn vị tại thời điểm thanh lý (bán), người bán và người mua phải thống nhất rằng các ước tính mang tính thận trọng cho các khoản dự phòng nợ phải thu khó đòi là phù hợp với nhu cầu của họ, mặc dù thông tin tài chính đó là khác biệt khi đối chiếu với cùng thông tin đó nhưng được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung.
 
-**Lưu ý khi lập kế hoạch và thực hiện kiểm toán **(hướng dẫn đoạn 09 Chuẩn mực này)
+**Lưu ý khi lập kế hoạch và thực hiện kiểm toán**(hướng dẫn đoạn 09 Chuẩn mực này)
 
 A9. Chuẩn mực kiểm toán Việt Nam số 200 yêu cầu kiểm toán viên phải tuân thủ: (a) chuẩn mực và các quy định về đạo đức nghề nghiệp, bao gồm cả tính độc lập, liên quan đến hợp đồng kiểm toán báo cáo tài chính, và (b) tất cả các chuẩn mực kiểm toán Việt Nam có liên quan đến cuộc kiểm toán. Đoạn 14, 18, 22 - 23 Chuẩn mực kiểm toán Việt Nam số 200 cũng yêu cầu kiểm toán viên phải tuân thủ tất cả các quy định của từng chuẩn mực kiểm toán, trừ khi trong hoàn cảnh cụ thể của cuộc kiểm toán, toàn bộ chuẩn mực kiểm toán đó là không liên quan đến cuộc kiểm toán; hoặc một số quy định là không phù hợp bởi vì quy định đó phải được áp dụng có điều kiện và điều kiện đó lại không tồn tại. Trong trường hợp ngoại lệ, kiểm toán viên có thể xét thấy cần phải thực hiện khác với một quy định nào đó của một chuẩn mực kiểm toán, bằng cách thực hiện các thủ tục kiểm toán thay thế để đạt được mục tiêu của quy định đó.
 
@@ -146,7 +146,7 @@ A11. Đối với báo cáo tài chính cho mục đích đặc biệt, ví dụ
 
 A12. Việc trao đổi với Ban quản trị đơn vị được kiểm toán theo các quy định và hướng dẫn của chuẩn mực kiểm toán Việt Nam được căn cứ vào mối liên hệ giữa Ban quản trị và báo cáo tài chính được kiểm toán, cụ thể là Ban quản trị có chịu trách nhiệm giám sát việc lập và trình bày báo cáo tài chính đó hay không. Đối với báo cáo tài chính cho mục đích đặc biệt, Ban quản trị đơn vị được kiểm toán có thể không có trách nhiệm giám sát này; ví dụ, khi các thông tin tài chính chỉ được lập riêng cho Ban Giám đốc sử dụng. Trường hợp này, các quy định của Chuẩn mực kiểm toán Việt Nam số 260 có thể không liên quan đến cuộc kiểm toán báo cáo tài chính cho mục đích đặc biệt, trừ khi kiểm toán viên cũng thực hiện kiểm toán báo cáo tài chính cho mục đích chung của đơn vị; hoặc kiểm toán viên đã nhất trí với Ban quản trị đơn vị là sẽ trao đổi với Ban quản trị về các vấn đề có liên quan được phát hiện trong quá trình kiểm toán báo cáo tài chính cho mục đích đặc biệt.
 
-**Lưu ý khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán **(hướng dẫn đoạn 11 Chuẩn mực này)
+**Lưu ý khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán**(hướng dẫn đoạn 11 Chuẩn mực này)
 
 A13. Phụ lục của Chuẩn mực này cung cấp các ví dụ minh họa về báo cáo kiểm toán về báo cáo tài chính cho mục đích đặc biệt.
 
@@ -160,19 +160,15 @@ A15. Ngoài việc thông báo cho người sử dụng theo quy định tại �
 
 ## **Phụ lục(Hướng dẫn đoạn A13 Chuẩn mực này)**
 
-### **VÍ DỤ VỀ BÁO CÁO KIỂM TOÁN VỀ BÁO CÁO TÀI CHÍNH CHO MỤC ĐÍCH ĐẶC BIỆTVí dụ 1: **
+###**VÍ DỤ VỀ BÁO CÁO KIỂM TOÁN VỀ BÁO CÁO TÀI CHÍNH CHO MỤC ĐÍCH ĐẶC BIỆTVí dụ 1: **
 
-Báo cáo kiểm toán về một bộ báo cáo tài chính (đầy đủ) được lập theo các quy định về lập và trình bày báo cáo tài chính theo điều khoản thỏa thuận cho mục đích đặc biệt (trong ví dụ này là khuôn khổ về tuân thủ).
+Báo cáo kiểm toán về một bộ báo cáo tài chính (đầy đủ) được lập theo các quy định về lập và trình bày báo cáo tài chính theo điều khoản thỏa thuận cho mục đích đặc biệt (trong ví dụ này là khuôn khổ về tuân thủ).**Áp dụng cho trường hợp sau: (1) Báo cáo tài chính do Ban Giám đốc đơn vị lập theo các quy định về lập và trình bày báo cáo tài chính theo điều khoản thỏa thuận cho mục đích đặc biệt (khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt) để đảm bảo tuân thủ các điều khoản thỏa thuận cho mục đích đặc biệt đó. Ban Giám đốc không được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ;(3) Các điều khoản của hợp đồng kiểm toán nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính theo Chuẩn mực kiểm toán Việt Nam số 210;(4) Đối tượng được nhận và sử dụng báo cáo kiểm toán là hạn chế.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau: (1) Báo cáo tài chính do Ban Giám đốc đơn vị lập theo các quy định về lập và trình bày báo cáo tài chính theo điều khoản thỏa thuận cho mục đích đặc biệt (khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt) để đảm bảo tuân thủ các điều khoản thỏa thuận cho mục đích đặc biệt đó. Ban Giám đốc không được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ;(3) Các điều khoản của hợp đồng kiểm toán nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính theo Chuẩn mực kiểm toán Việt Nam số 210;(4) Đối tượng được nhận và sử dụng báo cáo kiểm toán là hạn chế.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
 
 Chúng tôi đã kiểm toán báo cáo tài chính kèm theo của Công ty ABC*, được lập ngày ..., từ trang...đến trang...,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính. Báo cáo tài chính này đã được Ban Giám đốc Công ty ABC lập theo các quy định về lập và trình bày báo cáo tài chính tại phần Z của thỏa thuận ngày 01/01/20x1 giữa Công ty ABC và Công ty DEF (“Thỏa thuận”).
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính theo các quy định về lập và trình bày báo cáo tài chính tại phần Z của Thỏa thuận và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -182,9 +178,7 @@ Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chí
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên đã xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về hiệu quả của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.
-
-***Ý kiến của kiểm toán viên *
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.***Ý kiến của kiểm toán viên *
 
 Theo ý kiến của chúng tôi, báo cáo tài chính của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x1 đã được lập, trên các khía cạnh trọng yếu, tuân thủ theo các quy định về lập và trình bày báo cáo tài chính tại phần Z của Thỏa thuận.
 
@@ -194,23 +188,21 @@ Không phủ nhận ý kiến nêu trên, chúng tôi lưu ý người đọc b�
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu) * Số Giấy CN ĐKHN kiểm toán:... Kiểm toán viên ** (Họ và tên, chữ ký) ** | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...  |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu) * Số Giấy CN ĐKHN kiểm toán:... Kiểm toán viên ** (Họ và tên, chữ ký)** | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...  |
 
-**Ví dụ 2: **
+**Ví dụ 2:**
 
 Báo cáo kiểm toán về một bộ báo cáo tài chính (đầy đủ) được lập theo cơ sở kế toán thuế (trong ví dụ này là khuôn khổ về tuân thủ).
 
 **Áp dụng cho trường hợp sau: (1) Báo cáo tài chính do Ban Giám đốc của một công ty hợp danh lập theo cơ sở kế toán thuế (khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt) để giúp các bên góp vốn lập Báo cáo thuế thu nhập doanh nghiệp. Ban Giám đốc không được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ;(3) Các điều khoản của hợp đồng kiểm toán nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính theo Chuẩn mực kiểm toán Việt Nam số 210;(4) Đối tượng được nhận báo cáo kiểm toán là hạn chế.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
 
 Chúng tôi đã kiểm toán báo cáo tài chính kèm theo của Công ty hợp danh ABC, *được lập ngày..., từ trang...đến trang...,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính. Báo cáo tài chính này đã được Ban Giám đốc Công ty hợp danh ABC lập theo cơ sở kế toán thuế của nước (X).
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính theo cơ sở kế toán thuế của nước (X) và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -220,9 +212,7 @@ Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chí
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên đã xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về hiệu quả của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.
-
-***Ý kiến của kiểm toán viên *
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.***Ý kiến của kiểm toán viên *
 
 Theo ý kiến của chúng tôi, báo cáo tài chính của Công ty hợp danh ABC cho năm tài chính kết thúc ngày 31/12/20x1 đã được lập, trên các khía cạnh trọng yếu, tuân thủ theo... [mô tả Luật thuế thu nhập doanh nghiệp được áp dụng].
 
@@ -232,23 +222,21 @@ Không phủ nhận ý kiến nêu trên, chúng tôi lưu ý người đọc b�
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu) * Số Giấy CN ĐKHN kiểm toán:... Kiểm toán viên ** (Họ và tên, chữ ký) ** | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...  |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu) * Số Giấy CN ĐKHN kiểm toán:... Kiểm toán viên ** (Họ và tên, chữ ký)** | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...  |
 
-**Ví dụ 3: **
+**Ví dụ 3:**
 
 Báo cáo kiểm toán về một bộ báo cáo tài chính (đầy đủ) được lập theo *yêu cầu riêng trong* quy định về lập và trình bày báo cáo tài chính của cơ quan quản lý Nhà nước (trong ví dụ này là khuôn khổ về trình bày hợp lý).
 
 **Áp dụng cho trường hợp sau: (1) Báo cáo tài chính do Ban Giám đốc đơn vị lập theo các quy định về lập và trình bày báo cáo tài chính theo yêu cầu riêng của cơ quan quản lý Nhà nước (khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt) để đáp ứng các quy định của cơ quan quản lý đó. Ban Giám đốc không được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(2) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về trình bày hợp lý;(3) Các điều khoản của hợp đồng kiểm toán nêu rõ trách nhiệm của Ban Giám đốc đối với báo cáo tài chính theo Chuẩn mực kiểm toán Việt Nam số 210;(4) Đối tượng được nhận hoặc sử dụng báo cáo kiểm toán là không hạn chế;(5) Đoạn “Vấn đề khác” trong báo cáo kiểm toán đề cập đến việc kiểm toán viên đã phát hành báo cáo kiểm toán về báo cáo tài chính cùng kỳ kế toán đó của Công ty ABC, được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
 
 Chúng tôi đã kiểm toán báo cáo tài chính kèm theo của Công ty ABC*, được lập ngày..., từ trang...đến trang...,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính. Báo cáo tài chính này đã được Ban Giám đốc Công ty ABC lập theo các quy định về lập và trình bày báo cáo tài chính tại phần Y của văn bản Z.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính theo các quy định về lập và trình bày báo cáo tài chính tại phần Y của văn bản Z và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -258,13 +246,11 @@ Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chí
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên đã xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về hiệu quả của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.
-
-***Ý kiến của kiểm toán viên *
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.***Ý kiến của kiểm toán viên *
 
 Theo ý kiến của chúng tôi, báo cáo tài chính đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, tình hình tài chính của Công ty ABC tại ngày 31/12/20x1, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với các quy định về lập và trình bày báo cáo tài chính tại phần Y của văn bản Z.
 
-***Chính sách kế toán ***
+***Chính sách kế toán***
 
 Không phủ nhận ý kiến nêu trên, chúng tôi lưu ý người đọc báo cáo tài chính đến Thuyết minh X của báo cáo tài chính mô tả chính sách kế toán. Báo cáo tài chính này được lập để giúp Công ty ABC đáp ứng các yêu cầu của cơ quan quản lý DEF. Vì thế, báo cáo tài chính này có thể không phù hợp để sử dụng cho mục đích khác.
 
@@ -274,11 +260,9 @@ Công ty ABC đã lập một bộ báo cáo tài chính riêng cho năm tài ch
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| *Tổng Giám đốc * *(Chữ ký, họ và tên, đóng dấu) * Số Giấy CN ĐKHN kiểm toán:...* Kiểm toán viên ** (Họ và tên, chữ ký) *** | *Kiểm toán viên * *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:... ** |
-
-*
+| *Tổng Giám đốc * *(Chữ ký, họ và tên, đóng dấu) * Số Giấy CN ĐKHN kiểm toán:...* Kiểm toán viên ** (Họ và tên, chữ ký)*** | *Kiểm toán viên * *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:... ** |
 
 
 
@@ -306,7 +290,7 @@ Chuẩn mực kiểm toán số 805: Lưu ý khi kiểm toán báo cáo tài ch�
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Các chuẩn mực kiểm toán Việt Nam (VSA) có số hiệu từ 100 đến 700 được áp dụng cho cuộc kiểm toán báo cáo tài chính và nếu cần, cũng được vận dụng cho cuộc kiểm toán thông tin tài chính quá khứ. Chuẩn mực kiểm toán này quy định và hướng dẫn các vấn đề mà kiểm toán viên *và doanh nghiệp kiểm toán* *(sau đây gọi là “kiểm toán viên”)* cần lưu ý khi áp dụng các chuẩn mực kiểm toán Việt Nam nêu trên cho cuộc kiểm toán báo cáo tài chính riêng lẻ hoặc kiểm toán một yếu tố, tài khoản, khoản mục cụ thể của một báo cáo tài chính. Báo cáo tài chính riêng lẻ hoặc yếu tố, tài khoản, khoản mục cụ thể này có thể được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích chung hoặc theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt. Khi kiểm toán báo cáo tài chính riêng lẻ hoặc yếu tố, tài khoản, khoản mục cụ thể được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho mục đích đặc biệt, kiểm toán viên cũng phải áp dụng các quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 800 (xem hướng dẫn tại đoạn A1 - A4 Chuẩn mực này).
 
@@ -340,9 +324,9 @@ Chuẩn mực kiểm toán số 805: Lưu ý khi kiểm toán báo cáo tài ch�
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Lưu ý khi chấp nhận hợp đồng kiểm toán**
+###**Lưu ý khi chấp nhận hợp đồng kiểm toán**
 
 ### *Áp dụng các chuẩn mực kiểm toán Việt Nam *
 
@@ -390,7 +374,7 @@ Chuẩn mực kiểm toán số 805: Lưu ý khi kiểm toán báo cáo tài ch�
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200 .*
 
-### **Phạm vi áp dụng **(hướng dẫn đoạn 01 Chuẩn mực này)
+### **Phạm vi áp dụng**(hướng dẫn đoạn 01 Chuẩn mực này)
 
 A1. Đoạn 13(g) Chuẩn mực kiểm toán Việt Nam số 200 định nghĩa thuật ngữ “Thông tin tài chính trong quá khứ” là thông tin được trình bày bằng thuật ngữ tài chính liên quan đến một đơn vị cụ thể, phát sinh chủ yếu từ hệ thống kế toán của đơn vị, phản ánh các sự kiện kinh tế đã xảy ra trong các kỳ trước hoặc các điều kiện kinh tế tại một thời điểm trong quá khứ.
 
@@ -422,7 +406,7 @@ A8. Theo quy định tại đoạn 08 Chuẩn mực kiểm toán Việt Nam số
 
 A9. Đối với báo cáo tài chính riêng lẻ hoặc yếu tố cụ thể của một báo cáo tài chính, khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng có thể không quy định rõ việc trình bày báo cáo tài chính riêng lẻ hoặc yếu tố cụ thể của một báo cáo tài chính. Điều này có thể xảy ra trong trường hợp khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng được dựa trên cơ sở khuôn khổ về lập và trình bày báo cáo tài chính áp dụng cho việc lập và trình bày một bộ báo cáo tài chính *(đầy đủ)* do cơ quan, tổ chức có chức năng soạn thảo chuẩn mực ban hành (ví dụ, Chuẩn mực lập và trình bày báo cáo tài chính quốc tế (IFRS)). Khi đó, kiểm toán viên cần xem xét dạng ý kiến kiểm toán dự kiến đưa ra có phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không.
 
-### **Lưu ý khi lập kế hoạch và thực hiện kiểm toán **(hướng dẫn đoạn 10 Chuẩn mực này)
+### **Lưu ý khi lập kế hoạch và thực hiện kiểm toán**(hướng dẫn đoạn 10 Chuẩn mực này)
 
 A10. Kiểm toán viên cần xem xét kỹ lưỡng để xác định các chuẩn mực kiểm toán được coi là có liên quan đến cuộc kiểm toán. Ngay cả trong cuộc kiểm toán một yếu tố cụ thể của một báo cáo tài chính, về nguyên tắc, các Chuẩn mực kiểm toán Việt Nam số 240, số 550 và số 570 vẫn được coi là có liên quan đến cuộc kiểm toán, vì yếu tố được kiểm toán có thể bị sai sót do gian lận, do ảnh hưởng của các nghiệp vụ với các bên liên quan hoặc do việc áp dụng không đúng giả định về tính hoạt động liên tục theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng.
 
@@ -434,7 +418,7 @@ A13. Từng báo cáo tài chính cấu thành nên bộ báo cáo tài chính *
 
 A14. Ngoài ra, mức trọng yếu được xác định đối với báo cáo tài chính riêng lẻ hay yếu tố cụ thể của một báo cáo tài chính có thể thấp hơn mức trọng yếu được xác định đối với bộ báo cáo tài chính *(đầy đủ)* của đơn vị được kiểm toán. Điều này sẽ ảnh hưởng đến nội dung, lịch trình và phạm vi các thủ tục kiểm toán cũng như ảnh hưởng đến việc đánh giá các sai sót chưa điều chỉnh.
 
-### **Lưu ý khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán **(hướng dẫn đoạn 11 Chuẩn mực này)
+### **Lưu ý khi hình thành ý kiến kiểm toán và lập báo cáo kiểm toán**(hướng dẫn đoạn 11 Chuẩn mực này)
 
 A15. Đoạn 13(e) Chuẩn mực kiểm toán Việt Nam số 700 quy định khi hình thành ý kiến kiểm toán, kiểm toán viên phải đánh giá xem liệu báo cáo tài chính có cung cấp đầy đủ các thuyết minh giúp người sử dụng báo cáo tài chính hiểu được ảnh hưởng của các giao dịch và sự kiện trọng yếu đối với các thông tin được trình bày trong báo cáo tài chính hay không. Đối với báo cáo tài chính riêng lẻ hay yếu tố cụ thể của một báo cáo tài chính, điều quan trọng là báo cáo tài chính riêng lẻ hoặc yếu tố cụ thể của báo cáo tài chính đó đã bao gồm cả các thuyết minh liên quan, theo quy định của khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, phải cung cấp đầy đủ các thuyết minh giúp người sử dụng hiểu được ảnh hưởng các thông tin được trình bày trong báo cáo tài chính riêng lẻ hay yếu tố của một báo cáo tài chính, cũng như hiểu được ảnh hưởng của các giao dịch và sự kiện trọng yếu đối với các thông tin được trình bày trong báo cáo tài chính riêng lẻ hay yếu tố của một báo cáo tài chính.
 
@@ -452,7 +436,7 @@ A18. Theo hướng dẫn tại đoạn A8 Chuẩn mực kiểm toán Việt Nam 
 
 (Hướng dẫn đoạn A3 Chuẩn mực này)
 
-### **VÍ DỤ VỀ CÁC YẾU TỐ, TÀI KHOẢN HOẶC KHOẢN MỤC CỤ THỂ CỦA MỘT BÁO CÁO TÀI CHÍNH**
+###**VÍ DỤ VỀ CÁC YẾU TỐ, TÀI KHOẢN HOẶC KHOẢN MỤC CỤ THỂ CỦA MỘT BÁO CÁO TÀI CHÍNH**
 
 (1) Các tài khoản phải thu, dự phòng nợ phải thu khó đòi, hàng tồn kho, bao gồm cả các thuyết minh liên quan;
 
@@ -464,23 +448,19 @@ A18. Theo hướng dẫn tại đoạn A8 Chuẩn mực kiểm toán Việt Nam 
 
 (5) Danh sách phân chia lợi nhuận hoặc thưởng cho nhân viên, bao gồm cả các thuyết minh chi tiết.
 
-## **Phụ lục 02**
+##**Phụ lục 02**
 
 (Hướng dẫn đoạn A16 Chuẩn mực này)
 
-### **VÍ DỤ MINH HỌA VỀ BÁO CÁO KIỂM TOÁN VỀ BÁO CÁO TÀI CHÍNH RIÊNG LẺ VÀ YẾU TỐ CỤ THỂ CỦA MỘT BÁO CÁO TÀI CHÍNH Ví dụ 1: **
+###**VÍ DỤ MINH HỌA VỀ BÁO CÁO KIỂM TOÁN VỀ BÁO CÁO TÀI CHÍNH RIÊNG LẺ VÀ YẾU TỐ CỤ THỂ CỦA MỘT BÁO CÁO TÀI CHÍNH Ví dụ 1: **
 
-Báo cáo kiểm toán về báo cáo tài chính riêng lẻ được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho ***mục đích chung*** (trong ví dụ này là khuôn khổ về trình bày hợp lý)
+Báo cáo kiểm toán về báo cáo tài chính riêng lẻ được lập theo khuôn khổ về lập và trình bày báo cáo tài chính cho***mục đích chung*** (trong ví dụ này là khuôn khổ về trình bày hợp lý)**Áp dụng cho trường hợp sau:(1) Kiểm toán Bảng cân đối kế toán (tức là một báo cáo tài chính riêng lẻ);(2) Bảng cân đối kế toán do Ban Giám đốc đơn vị lập theo quy định của khuôn khổ về lập và trình bày báo cáo tài chính của Việt Nam (hoặc theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam) liên quan đến lập Bảng cân đối kế toán;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về trình bày hợp lý được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của đông đảo người sử dụng; (4) Các điều khoản của hợp đồng kiểm toán phản ánh trách nhiệm của Ban Giám đốc đơn vị đối với báo cáo tài chính theo quy định tại Chuẩn mực kiểm toán Việt Nam số 210. Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau:(1) Kiểm toán Bảng cân đối kế toán (tức là một báo cáo tài chính riêng lẻ);(2) Bảng cân đối kế toán do Ban Giám đốc đơn vị lập theo quy định của khuôn khổ về lập và trình bày báo cáo tài chính của Việt Nam (hoặc theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam) liên quan đến lập Bảng cân đối kế toán;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về trình bày hợp lý được xây dựng nhằm thỏa mãn nhu cầu chung về thông tin tài chính của đông đảo người sử dụng; (4) Các điều khoản của hợp đồng kiểm toán phản ánh trách nhiệm của Ban Giám đốc đơn vị đối với báo cáo tài chính theo quy định tại Chuẩn mực kiểm toán Việt Nam số 210. Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
 
 Chúng tôi đã kiểm toán Bảng cân đối kế toán tại ngày 31/12/20x1 của Công ty ABC và bản tóm tắt các chính sách kế toán quan trọng và các thông tin thuyết minh khác kèm theo, *được lập ngày..., từ trang...đến trang.... *(sau đây gọi là “báo cáo tài chính”).
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính của Công ty theo chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -490,31 +470,25 @@ Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chí
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên đã xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về tính hữu hiệu của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.
-
-***Ý kiến của kiểm toán viên***
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.***Ý kiến của kiểm toán viên***
 
 Theo ý kiến của chúng tôi, báo cáo tài chính đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty ABC tại ngày 31/12/20x1, phù hợp với chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên **(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...   |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...   |
 
-**Ví dụ 2: **
+**Ví dụ 2:**
 
-Báo cáo kiểm toán về báo cáo tài chính riêng lẻ được lập theo khuôn khổ về lập và trình bày báo cáo tài chính ***cho mục đích đặc biệt*** (trong ví dụ này là khuôn khổ về trình bày hợp lý)
+Báo cáo kiểm toán về báo cáo tài chính riêng lẻ được lập theo khuôn khổ về lập và trình bày báo cáo tài chính ***cho mục đích đặc biệt*** (trong ví dụ này là khuôn khổ về trình bày hợp lý)**Áp dụng cho trường hợp sau:(1) Kiểm toán Báo cáo thu chi (tức là một báo cáo tài chính riêng lẻ);(2) Báo cáo tài chính do Ban Giám đốc đơn vị lập theo cơ sở kế toán thực thu, thực chi nhằm đáp ứng yêu cầu thông tin về dòng tiền của bên cho vay. Ban Giám đốc được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về trình bày hợp lý được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể;(4) Không hạn chế đối tượng nhận và sử dụng báo cáo kiểm toán.Công ty kiểm toán ZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau:(1) Kiểm toán Báo cáo thu chi (tức là một báo cáo tài chính riêng lẻ);(2) Báo cáo tài chính do Ban Giám đốc đơn vị lập theo cơ sở kế toán thực thu, thực chi nhằm đáp ứng yêu cầu thông tin về dòng tiền của bên cho vay. Ban Giám đốc được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về trình bày hợp lý được xây dựng nhằm thỏa mãn nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể;(4) Không hạn chế đối tượng nhận và sử dụng báo cáo kiểm toán.Công ty kiểm toán ZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
 
 Chúng tôi đã kiểm toán Báo cáo thu chi của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x1 và bản tóm tắt các chính sách kế toán quan trọng và các thông tin thuyết minh khác kèm theo, *được lập ngày..., từ trang...đến trang....* (sau đây gọi là “báo cáo tài chính”). Báo cáo tài chính này đã được Ban Giám đốc lập theo cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính của Công ty theo cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X; bao gồm việc xác định cơ sở kế toán thực thu, thực chi là cơ sở có thể chấp nhận được cho việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -524,9 +498,7 @@ Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chí
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên đã xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về tính hữu hiệu của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.
-
-***Ý kiến của kiểm toán viên***
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.***Ý kiến của kiểm toán viên***
 
 Theo ý kiến của chúng tôi, báo cáo tài chính *đính kèm* đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình thu, chi của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x1, phù hợp với cơ sở kế toán thực thu, thực chi như mô tả tại Thuyết minh X.
 
@@ -536,23 +508,19 @@ Không phủ nhận ý kiến nêu trên, chúng tôi lưu ý người đọc b�
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán Z** |  |
+|**Công ty kiểm toán Z** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên **(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...   |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...   |
 
-**Ví dụ 3: **
+**Ví dụ 3:**
 
-Báo cáo kiểm toán về yếu tố, tài khoản, khoản mục cụ thể của một báo cáo tài chính được lập theo khuôn khổ về lập và trình bày báo cáo tài chính ***vì mục đích đặc biệt*** (trong ví dụ này là khuôn khổ về tuân thủ)
+Báo cáo kiểm toán về yếu tố, tài khoản, khoản mục cụ thể của một báo cáo tài chính được lập theo khuôn khổ về lập và trình bày báo cáo tài chính ***vì mục đích đặc biệt*** (trong ví dụ này là khuôn khổ về tuân thủ)**Áp dụng cho trường hợp sau:(1) Kiểm toán khoản mục “dự phòng bồi thường phát sinh nhưng chưa được ghi nhận” của một danh mục bảo hiểm (tức là, một yếu tố, tài khoản hay khoản mục của một báo cáo tài chính);(2) Thông tin tài chính này do Ban Giám đốc đơn vị lập theo quy định về trích lập dự phòng tài chính theo quy định của pháp luật. Ban Giám đốc không được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ được xây dựng để đáp ứng nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể;(4) Các điều khoản của hợp đồng kiểm toán phản ánh trách nhiệm của Ban Giám đốc đơn vị đối với báo cáo tài chính theo quy định tại Chuẩn mực kiểm toán Việt Nam số 210;(5) Đối tượng được nhận báo cáo kiểm toán là hạn chế.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau:(1) Kiểm toán khoản mục “dự phòng bồi thường phát sinh nhưng chưa được ghi nhận” của một danh mục bảo hiểm (tức là, một yếu tố, tài khoản hay khoản mục của một báo cáo tài chính);(2) Thông tin tài chính này do Ban Giám đốc đơn vị lập theo quy định về trích lập dự phòng tài chính theo quy định của pháp luật. Ban Giám đốc không được lựa chọn khuôn khổ về lập và trình bày báo cáo tài chính;(3) Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng là khuôn khổ về tuân thủ được xây dựng để đáp ứng nhu cầu về thông tin tài chính của một số đối tượng sử dụng cụ thể;(4) Các điều khoản của hợp đồng kiểm toán phản ánh trách nhiệm của Ban Giám đốc đơn vị đối với báo cáo tài chính theo quy định tại Chuẩn mực kiểm toán Việt Nam số 210;(5) Đối tượng được nhận báo cáo kiểm toán là hạn chế.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
 
 Chúng tôi đã kiểm toán Bảng kê các khoản dự phòng bồi thường phát sinh nhưng chưa được ghi nhận của Công ty Bảo hiểm ABC tại ngày 31/12/20x1, *được lập ngày....., từ trang......đến trang.....* kèm theo (sau đây gọi tắt là “Bảng kê”). Bảng kê này do Ban Giám đốc Công ty lập phù hợp với [mô tả quy định về báo cáo trích lập dự phòng].
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm lập Bảng kê theo [mô tả quy định về báo cáo trích lập dự phòng] và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập Bảng kê không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
 
@@ -562,23 +530,17 @@ Trách nhiệm của chúng tôi là đưa ra ý kiến về Bảng kê dựa tr
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên Bảng kê. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong Bảng kê do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên đã xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập Bảng kê nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về tính hữu hiệu của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể Bảng kê.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán của chúng tôi.***Ý kiến của kiểm toán viên***
 
-***Ý kiến của kiểm toán viên***
-
-Theo ý kiến của chúng tôi, các thông tin tài chính trình bày trong Bảng kê các khoản dự phòng bồi thường phát sinh nhưng chưa được ghi nhận của Công ty Bảo hiểm ABC cho năm tài chính kết thúc ngày 31/12/20x1 đã được lập, trên các khía cạnh trọng yếu, tuân thủ [mô tả quy định về báo cáo trích lập dự phòng].
-
-***Cơ sở kế toán và giới hạn về đối tượng nhận báo cáo kiểm toán***
+Theo ý kiến của chúng tôi, các thông tin tài chính trình bày trong Bảng kê các khoản dự phòng bồi thường phát sinh nhưng chưa được ghi nhận của Công ty Bảo hiểm ABC cho năm tài chính kết thúc ngày 31/12/20x1 đã được lập, trên các khía cạnh trọng yếu, tuân thủ [mô tả quy định về báo cáo trích lập dự phòng].***Cơ sở kế toán và giới hạn về đối tượng nhận báo cáo kiểm toán***
 
 Không phủ nhận ý kiến nêu trên, chúng tôi lưu ý người đọc Bảng kê đến Thuyết minh X của Bảng kê mô tả cơ sở kế toán. Bảng kê này được lập để giúp Công ty Bảo hiểm ABC đáp ứng yêu cầu của Cơ quan quản lý Nhà nước. Vì thế, Bảng kê này có thể không phù hợp để sử dụng vào mục đích khác. Báo cáo kiểm toán của chúng tôi chỉ dành riêng cho Công ty Bảo hiểm ABC và Cơ quan quản lý Nhà nước và không được cung cấp cho bên nào khác ngoài Công ty Bảo hiểm ABC và Cơ quan quản lý Nhà nước.
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên **(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...   |
-
-*
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký)  | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...   |
 
 
 
@@ -604,7 +566,7 @@ Chuẩn mực kiểm toán số 810: Dịch vụ báo cáo về báo cáo tài c
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* liên quan tới việc đưa ra ý kiến về báo cáo tài chính tóm tắt được trích từ báo cáo tài chính *(đầy đủ)* đã được kiểm toán viên đó kiểm toán theo các chuẩn mực kiểm toán Việt Nam.
 
@@ -636,7 +598,7 @@ Chuẩn mực kiểm toán số 810: Dịch vụ báo cáo về báo cáo tài c
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
 ## Chấp nhận hợp đồng *dịch vụ báo cáo về báo cáo tài chính tóm tắt*
 
@@ -798,7 +760,7 @@ báo cáo tài chính *(đầy đủ)*;
 
 Nếu không đảm bảo các yêu cầu tại điểm (a) và (b) thì kiểm toán viên phải đề nghị Ban Giám đốc đơn vị được kiểm toán thay đổi việc công bố thông tin để đảm bảo các yêu cầu đó, hoặc đề nghị Ban Giám đốc không công bố thông tin về kiểm toán viên trong tài liệu này. Thay vào đó, đơn vị có thể thuê cùng một kiểm toán viên vừa thực hiện kiểm toán báo cáo tài chính *(đầy đủ)* và vừa thực hiện dịch vụ báo cáo về báo cáo tài chính tóm tắt thì đơn vị mới được công bố báo cáo và kiểm toán viên liên quan trong tài liệu này. Nếu Ban Giám đốc không thay đổi việc công bố thông tin, không xóa bỏ các thông tin về kiểm toán viên hoặc không công bố báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt trong tài liệu có báo cáo tài chính tóm tắt thì kiểm toán viên phải xác định và thực hiện những hành động phù hợp để ngăn cản việc Ban Giám đốc công bố thông tin về kiểm toán viên (xem hướng dẫn tại đoạn A20 Chuẩn mực này).
 
-## **III/ HƯỚNG DẪN ÁP DỤNG **
+## **III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
@@ -908,29 +870,23 @@ A20. Khi Ban Giám đốc đơn vị được kiểm toán không thực hiện 
 
 (Hướng dẫn đoạn A15 Chuẩn mực này)
 
-### **VÍ DỤ MINH HỌA VỀ BÁO CÁO CỦA KIỂM TOÁN VIÊN VỀ BÁO CÁO TÀI CHÍNH TÓM TẮTVí dụ 1 **(hướng dẫn đoạn A15(a) Chuẩn mực này):**
+###**VÍ DỤ MINH HỌA VỀ BÁO CÁO CỦA KIỂM TOÁN VIÊN VỀ BÁO CÁO TÀI CHÍNH TÓM TẮTVí dụ 1 **(hướng dẫn đoạn A15(a) Chuẩn mực này):**
 
-Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt có ý kiến chấp nhận toàn phần. Báo cáo tài chính tóm tắt được lập theo các tiêu thức được quy định bởi pháp luật và các quy định.
+Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt có ý kiến chấp nhận toàn phần. Báo cáo tài chính tóm tắt được lập theo các tiêu thức được quy định bởi pháp luật và các quy định.**Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến chấp nhận toàn phần;(2) Pháp luật và các quy định có quy định về các tiêu thức đối với việc lập báo cáo tài chính tóm tắt;(3) Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt được lập sau ngày lập báo cáo kiểm toán về báo cáo tài chính *(đầy đủ)* mà báo cáo tài chính tóm tắt được trích từ báo cáo tài chính *(đầy đủ)* đó.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến chấp nhận toàn phần;(2) Pháp luật và các quy định có quy định về các tiêu thức đối với việc lập báo cáo tài chính tóm tắt;(3) Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt được lập sau ngày lập báo cáo kiểm toán về báo cáo tài chính *(đầy đủ)* mà báo cáo tài chính tóm tắt được trích từ báo cáo tài chính *(đầy đủ)* đó.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬP VỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
+Số: ... /20x2**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬP VỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
 
 Báo cáo tài chính tóm tắt kèm theo, *được lập ngày...,* *từ trang...đến trang....*, bao gồm Bảng cân đối kế toán tóm tắt tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh tóm tắt, Báo cáo thay đổi vốn chủ sở hữu tóm tắt (nếu có), Báo cáo lưu chuyển tiền tệ tóm tắt cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính tóm tắt, được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán. Chúng tôi đã đưa ra ý kiến kiểm toán chấp nhận toàn phần đối với báo cáo tài chính *(đầy đủ)* này tại Báo cáo kiểm toán lập ngày 15/2/20x2. Báo cáo tài chính này và báo cáo tài chính tóm tắt không phản ánh ảnh hưởng của các sự kiện phát sinh sau ngày lập Báo cáo kiểm toán nói trên.
 
 Báo cáo tài chính tóm tắt không bao gồm tất cả các thuyết minh cần phải công bố theo [khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho việc lập báo cáo tài chính *(đầy đủ)* của Công ty ABC]. Do đó, việc đọc báo cáo tài chính tóm tắt không thể thay thế cho việc đọc báo cáo tài chính *(đầy đủ)* của Công ty ABC.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính tóm tắt theo [tiêu thức được quy định bởi pháp luật và các quy định].
 
 ***Trách nhiệm của Kiểm toán viên***
 
-Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi đã thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.
-
-***Ý kiến của Kiểm toán viên***
+Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi đã thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.***Ý kiến của Kiểm toán viên***
 
 Theo ý kiến của chúng tôi, báo cáo tài chính tóm tắt - được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán – đã phản ánh nhất quán, trên các khía cạnh trọng yếu, với báo cáo tài chính *(đầy đủ)* đã được kiểm toán, phù hợp với [tiêu thức được quy định bởi pháp luật và các quy định].
 
@@ -938,31 +894,25 @@ Theo ý kiến của chúng tôi, báo cáo tài chính tóm tắt - được tr
 
 | **Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên  **(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
 
-**Ví dụ 2 **(hướng dẫn đoạn A15(a) Chuẩn mực này):**
+**Ví dụ 2**(hướng dẫn đoạn A15(a) Chuẩn mực này):**
 
-Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt có ý kiến chấp nhận toàn phần. Báo cáo tài chính tóm tắt được lập theo các tiêu thức do Ban Giám đốc đơn vị tự xây dựng và các tiêu thức đó được công bố đầy đủ trong báo cáo tài chính tóm tắt.
+Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt có ý kiến chấp nhận toàn phần. Báo cáo tài chính tóm tắt được lập theo các tiêu thức do Ban Giám đốc đơn vị tự xây dựng và các tiêu thức đó được công bố đầy đủ trong báo cáo tài chính tóm tắt.**Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến chấp nhận toàn phần;(2) Ban Giám đốc tự xây dựng các tiêu thức đối với việc lập và trình bày báo cáo tài chính tóm tắt và đã công bố đầy đủ về các tiêu thức này trong thuyết minh X. Kiểm toán viên đánh giá các tiêu thức này là có thể chấp nhận được đối với hoàn cảnh cụ thể của đơn vị.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến chấp nhận toàn phần;(2) Ban Giám đốc tự xây dựng các tiêu thức đối với việc lập và trình bày báo cáo tài chính tóm tắt và đã công bố đầy đủ về các tiêu thức này trong thuyết minh X. Kiểm toán viên đánh giá các tiêu thức này là có thể chấp nhận được đối với hoàn cảnh cụ thể của đơn vị.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬP VỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
+Số: ... /20x2**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬP VỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
 
 Báo cáo tài chính tóm tắt kèm theo, *được lập ngày...,* *từ trang...đến trang....*, bao gồm Bảng cân đối kế toán tóm tắt tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh tóm tắt, Báo cáo thay đổi vốn chủ sở hữu tóm tắt (nếu có), Báo cáo lưu chuyển tiền tệ tóm tắt cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính tóm tắt, được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán. Chúng tôi đã đưa ra ý kiến kiểm toán chấp nhận toàn phần đối với báo cáo tài chính *(đầy đủ)* này tại Báo cáo kiểm toán lập ngày 15/2/20x2. Báo cáo tài chính này và báo cáo tài chính tóm tắt không phản ánh ảnh hưởng của các sự kiện phát sinh sau ngày lập Báo cáo kiểm toán nói trên.
 
 Báo cáo tài chính tóm tắt không bao gồm tất cả các thuyết minh cần phải công bố theo [khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho việc lập báo cáo tài chính *(đầy đủ)* của Công ty ABC]. Do đó, việc đọc báo cáo tài chính tóm tắt không thể thay thế cho việc đọc báo cáo tài chính *(đầy đủ)* của Công ty ABC.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính tóm tắt theo tiêu thức được mô tả tại thuyết minh X.
 
 ***Trách nhiệm của Kiểm toán viên***
 
-Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi đã thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.
-
-***Ý kiến của Kiểm toán viên***
+Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi đã thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.***Ý kiến của Kiểm toán viên***
 
 Theo ý kiến của chúng tôi, báo cáo tài chính tóm tắt - được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán – đã phản ánh nhất quán, trên các khía cạnh trọng yếu với báo cáo tài chính *(đầy đủ)* đã được kiểm toán, phù hợp với tiêu thức được mô tả tại thuyết minh X.
 
@@ -970,31 +920,27 @@ Theo ý kiến của chúng tôi, báo cáo tài chính tóm tắt - được tr
 
 | **Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên  **(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
 
-**Ví dụ 3 **(hướng dẫn đoạn A15(b) Chuẩn mực này):**
+**Ví dụ 3**(hướng dẫn đoạn A15(b) Chuẩn mực này):**
 
 Báo cáo của kiểm toán viên khi báo cáo tài chính tóm tắt được trích từ báo cáo tài chính *(đầy đủ)* đã được kiểm toán mà kiểm toán viên đã đưa ra ý kiến kiểm toán ngoại trừ đối với báo cáo tài chính *(đầy đủ)* đó
 
 **Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến ngoại trừ;(2) Ban Giám đốc tự xây dựng các tiêu thức đối với việc lập và trình bày báo cáo tài chính tóm tắt và đã công bố đầy đủ về các tiêu thức này trong thuyết minh X. Kiểm toán viên đánh giá các tiêu thức này là có thể chấp nhận được đối với hoàn cảnh cụ thể của đơn vị.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬPVỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
+Số: ... /20x2**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬPVỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
 
 Báo cáo tài chính tóm tắt kèm theo, *được lập ngày...,* *từ trang...đến trang....*, bao gồm Bảng cân đối kế toán tóm tắt tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh tóm tắt, Báo cáo thay đổi vốn chủ sở hữu tóm tắt (nếu có), Báo cáo lưu chuyển tiền tệ tóm tắt cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính tóm tắt, được trích từ báo cáo tài chính *(đầy đủ) *cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán. Chúng tôi đã đưa ra ý kiến kiểm toán ngoại trừ đối với báo cáo tài chính *(đầy đủ)* này tại Báo cáo kiểm toán lập ngày 15/2/20x2 (xem dưới đây). Báo cáo tài chính này và báo cáo tài chính tóm tắt không phản ánh ảnh hưởng của các sự kiện phát sinh sau ngày lập Báo cáo kiểm toán nói trên.
 
 Báo cáo tài chính tóm tắt không bao gồm tất cả các thuyết minh cần phải công bố theo [khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho việc lập báo cáo tài chính *(đầy đủ)* của Công ty ABC]. Do đó, việc đọc báo cáo tài chính tóm tắt không thể thay thế cho việc đọc báo cáo tài chính *(đầy đủ)* của Công ty ABC.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính tóm tắt theo tiêu thức được mô tả tại thuyết minh X.
 
 ***Trách nhiệm của Kiểm toán viên***
 
-Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi đã thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.
-
-***Ý kiến của Kiểm toán viên***
+Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi đã thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.***Ý kiến của Kiểm toán viên***
 
 Theo ý kiến của chúng tôi, báo cáo tài chính tóm tắt - được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán – đã phản ánh nhất quán, trên các khía cạnh trọng yếu với báo cáo tài chính *(đầy đủ)* đã được kiểm toán, phù hợp với tiêu thức được mô tả tại thuyết minh X. Tuy nhiên, báo cáo tài chính tóm tắt bị sai sót tương ứng với sai sót của báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán.
 
@@ -1004,31 +950,27 @@ Chúng tôi đã mô tả về sai sót của báo cáo tài chính *(đầy đ�
 
 | **Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên  **(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
 
-**Ví dụ 4 **(hướng dẫn đoạn A15(b) Chuẩn mực này):**
+**Ví dụ 4**(hướng dẫn đoạn A15(b) Chuẩn mực này):**
 
 Báo cáo của kiểm toán viên khi báo cáo tài chính tóm tắt được trích từ báo cáo tài chính *(đầy đủ)* đã được kiểm toán mà kiểm toán viên đã đưa ra ý kiến kiểm toán trái ngược đối với báo cáo tài chính *(đầy đủ)* đó.
 
 **Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến trái ngược;(2) Ban Giám đốc tự xây dựng các tiêu thức đối với việc lập và trình bày báo cáo tài chính tóm tắt và đã công bố đầy đủ về các tiêu thức này trong thuyết minh X. Kiểm toán viên đánh giá các tiêu thức này là có thể chấp nhận được đối với hoàn cảnh cụ thể của đơn vị.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬPVỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
+Số: ... /20x2**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬPVỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
 
 Báo cáo tài chính tóm tắt kèm theo, *được lập ngày...,* *từ trang...đến trang...*, bao gồm Bảng cân đối kế toán tóm tắt tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh tóm tắt, Báo cáo thay đổi vốn chủ sở hữu tóm tắt (nếu có), Báo cáo lưu chuyển tiền tệ tóm tắt cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính tóm tắt, được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán. Báo cáo tài chính *(đầy đủ)* này và báo cáo tài chính tóm tắt không phản ánh ảnh hưởng của các sự kiện phát sinh sau ngày lập Báo cáo kiểm toán nói trên.
 
 Báo cáo tài chính tóm tắt không bao gồm tất cả các thuyết minh cần phải công bố theo [khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho việc lập báo cáo tài chính *(đầy đủ)* của Công ty ABC]. Do đó, việc đọc báo cáo tài chính tóm tắt không thể thay thế cho việc đọc báo cáo tài chính *(đầy đủ)* của Công ty ABC.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính tóm tắt theo tiêu thức được mô tả tại thuyết minh X.
 
 ***Trách nhiệm của Kiểm toán viên***
 
-Trách nhiệm của chúng tôi là đưa ra ý kiến về cáo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.
-
-***Từ chối đưa ra ý kiến ***
+Trách nhiệm của chúng tôi là đưa ra ý kiến về cáo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.***Từ chối đưa ra ý kiến ***
 
 Tại Báo cáo kiểm toán lập ngày 15/2/20x2, chúng tôi đã đưa ra ý kiến kiểm toán trái ngược về báo cáo tài chính cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC. Cơ sở của ý kiến kiểm toán trái ngược là [mô tả cơ sở ý kiến trái ngược]. Ý kiến kiểm toán trái ngược chỉ ra rằng [mô tả ý kiến trái ngược].
 
@@ -1036,33 +978,27 @@ Do ảnh hưởng nghiêm trọng của vấn đề nêu trên, chúng tôi khô
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
-| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên  **(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...  |
+| Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:...  ** Kiểm toán viên**(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:...  |
 
-**Ví dụ 5 **(hướng dẫn đoạn A15(c) Chuẩn mực này):**
+**Ví dụ 5**(hướng dẫn đoạn A15(c) Chuẩn mực này):**
 
-Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt có ý kiến trái ngược
+Báo cáo của kiểm toán viên về báo cáo tài chính tóm tắt có ý kiến trái ngược**Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến chấp nhận toàn phần;(2) Pháp luật và các quy định có quy định về các tiêu thức đối với việc lập báo cáo tài chính tóm tắt;(3) Kiểm toán viên kết luận rằng không thể đưa ra ý kiến chấp nhận toàn phần đối với báo cáo tài chính tóm tắt.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Áp dụng cho trường hợp sau:(1) Ý kiến kiểm toán về báo cáo tài chính *(đầy đủ)* là ý kiến chấp nhận toàn phần;(2) Pháp luật và các quy định có quy định về các tiêu thức đối với việc lập báo cáo tài chính tóm tắt;(3) Kiểm toán viên kết luận rằng không thể đưa ra ý kiến chấp nhận toàn phần đối với báo cáo tài chính tóm tắt.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬP VỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
+Số: ... /20x2**BÁO CÁO CỦA KIỂM TOÁN ĐỘC LẬP VỀ BÁO CÁO TÀI CHÍNH TÓM TẮT*Kính gửi:*** [Người nhận báo cáo]
 
 Báo cáo tài chính tóm tắt kèm theo, *được lập ngày*..., *từ trang...đến trang....*, bao gồm Bảng cân đối kế toán tóm tắt tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh tóm tắt, Báo cáo thay đổi vốn chủ sở hữu tóm tắt (nếu có), Báo cáo lưu chuyển tiền tệ tóm tắt cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính tóm tắt, được trích từ báo cáo tài chính *(đầy đủ)* cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC đã được kiểm toán. Chúng tôi đã đưa ra ý kiến kiểm toán chấp nhận toàn phần đối với báo cáo tài chính *(đầy đủ)* này tại Báo cáo kiểm toán lập ngày 15/2/20x2. Báo cáo tài chính này và báo cáo tài chính tóm tắt không phản ánh ảnh hưởng của các sự kiện phát sinh sau ngày lập Báo cáo kiểm toán nói trên.
 
 Báo cáo tài chính tóm tắt không bao gồm tất cả các thuyết minh cần phải công bố theo [khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho việc lập báo cáo tài chính (*đầy đủ*) của Công ty ABC]. Do đó, việc đọc báo cáo tài chính tóm tắt không thể thay thế cho việc đọc báo cáo tài chính *(đầy đủ)* của Công ty ABC.
 
-***Trách nhiệm của Ban Giám đốc ***
+***Trách nhiệm của Ban Giám đốc***
 
 Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày báo cáo tài chính tóm tắt theo [tiêu thức được quy định bởi pháp luật và các quy định].
 
 ***Trách nhiệm của Kiểm toán viên***
 
-Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.
-
-***Cơ sở của ý kiến trái ngược***
+Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính tóm tắt dựa trên các thủ tục mà chúng tôi thực hiện theo quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 810 – “Dịch vụ báo cáo về báo cáo tài chính tóm tắt”.***Cơ sở của ý kiến trái ngược***
 
 [Mô tả vấn đề dẫn đến báo cáo tài chính tóm tắt không phản ánh nhất quán, trên các khía cạnh trọng yếu với báo cáo tài chính *(đầy đủ)* đã được kiểm toán, phù hợp với tiêu thức áp dụng].
 
@@ -1075,8 +1011,6 @@ Theo ý kiến của chúng tôi, do ảnh hưởng nghiêm trọng của vấn 
 | **Công ty kiểm toán XYZ** |  |
 | --- | --- |
 | Tổng Giám đốc *(Chữ ký, họ và tên, đóng dấu)* Số Giấy CN ĐKHN kiểm toán:… ** Kiểm toán viên  * **(Họ và tên, chữ ký) | Kiểm toán viên *(Chữ ký, họ và tên)* Số Giấy CN ĐKHN kiểm toán:… |
-
-*
 
 
 

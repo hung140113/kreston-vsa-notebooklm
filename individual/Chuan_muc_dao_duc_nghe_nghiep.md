@@ -15,11 +15,11 @@ CHUẨN MỰC ĐẠO ĐỨC NGHỀ NGHIỆP KẾ TOÁN, KIỂM TOÁN
 
 ## **PHẦN A**
 
-## **QUY ĐỊNH CHUNG VÀ CÁC NGUYÊN TẮC ĐẠO ĐỨC CƠ BẢN**
+##**QUY ĐỊNH CHUNG VÀ CÁC NGUYÊN TẮC ĐẠO ĐỨC CƠ BẢN**
 
-## **CHƯƠNG 100 - Giới thiệu và các nguyên tắc đạo đức cơ bản**
+##**CHƯƠNG 100 - Giới thiệu và các nguyên tắc đạo đức cơ bản**
 
-## **Giới thiệu **
+##**Giới thiệu **
 
 100.1 Đặc điểm nổi bật của nghề kế toán, kiểm toán là việc chấp nhận trách nhiệm vì lợi ích của công chúng. Do vậy, trách nhiệm của kế toán viên, kiểm toán viên chuyên nghiệp không chỉ dừng lại ở việc đáp ứng các nhu cầu của khách hàng đơn lẻ hoặc doanh nghiệp nơi kế toán viên, kiểm toán viên chuyên nghiệp làm việc mà còn phải nắm được và tuân thủ các quy định trong Chuẩn mực này vì lợi ích của công chúng. Trường hợp kế toán viên, kiểm toán viên chuyên nghiệp không thể tuân thủ một số quy định nhất định trong Chuẩn mực này do pháp luật và các quy định có liên quan không cho phép, thì kế toán viên, kiểm toán viên chuyên nghiệp vẫn phải tuân thủ các quy định khác trong Chuẩn mực này.
 
@@ -47,7 +47,7 @@ Phần B áp dụng cho kế toán viên, kiểm toán viên hành nghề. Phầ
 
 100.4 Việc sử dụng từ “phải”; “cần phải” trong Chuẩn mực này nhấn mạnh yêu cầu mà theo đó, kế toán viên, kiểm toán viên chuyên nghiệp hay doanh nghiệp dịch vụ kế toán, doanh nghiệp kiểm toán *(sau đây gọi tắt là “doanh nghiệp kế toán, kiểm toán) *phải tuân thủ, trừ các trường hợp ngoại lệ được nêu rõ trong Chuẩn mực này.
 
-## **Các nguyên tắc đạo đức cơ bản **
+## **Các nguyên tắc đạo đức cơ bản**
 
 100.5 Kế toán viên, kiểm toán viên chuyên nghiệp phải tuân thủ các nguyên tắc đạo đức cơ bản sau:
 
@@ -77,7 +77,7 @@ Các Chương từ 110 - 150 Chuẩn mực này quy định và hướng dẫn c
 
 100.11 Khi một kế toán viên, kiểm toán viên chuyên nghiệp gặp phải tình huống bất thường mà việc áp dụng các quy định cụ thể trong Chuẩn mực này sẽ dẫn đến một kết quả sai lệch hoặc kết quả không vì lợi ích của công chúng thì kế toán viên, kiểm toán viên chuyên nghiệp cần phải tham khảo ý kiến tư vấn của tổ chức nghề nghiệp nơi họ là thành viên hay cơ quan quản lý có liên quan.
 
-## **Các nguy cơ và biện pháp bảo vệ**
+##**Các nguy cơ và biện pháp bảo vệ**
 
 100.12 Nguy cơ có thể phát sinh từ các mối quan hệ và tình huống khác nhau. Khi một mối quan hệ hoặc tình huống làm phát sinh nguy cơ, nguy cơ đó có thể ảnh hưởng, hoặc có thể được coi là ảnh hưởng tới việc tuân thủ các nguyên tắc đạo đức cơ bản của kế toán viên, kiểm toán viên chuyên nghiệp. Một tình huống hoặc mối quan hệ có thể làm phát sinh nhiều hơn một nguy cơ, và một nguy cơ có thể gây ảnh hưởng tới việc tuân thủ nhiều hơn một nguyên tắc đạo đức cơ bản. Các nguy cơ sẽ thuộc ít nhất một trong các loại sau đây:
 
@@ -131,7 +131,7 @@ Phần B của Chuẩn mực này hướng dẫn về các nguy cơ quy định 
 
 100.18 Phần B và C của Chuẩn mực này sẽ lần lượt thảo luận về xung đột về lợi ích đối với kế toán viên, kiểm toán viên hành nghề và kế toán viên, kiểm toán viên chuyên nghiệp trong doanh nghiệp.
 
-## **Cách giải quyết những xung đột về đạo đức**
+##**Cách giải quyết những xung đột về đạo đức**
 
 100.19 Kế toán viên, kiểm toán viên chuyên nghiệp có thể phải giải quyết những xung đột liên quan đến việc tuân thủ các nguyên tắc đạo đức cơ bản.
 
@@ -157,11 +157,11 @@ Sau khi xem xét các yếu tố có liên quan, kế toán viên, kiểm toán 
 
 100.24 Sau khi sử dụng tất cả các giải pháp có thể, nếu xung đột về đạo đức vẫn không được giải quyết thì kế toán viên, kiểm toán viên chuyên nghiệp phải chấm dứt mối liên quan đến các vấn đề làm phát sinh xung đột đó, nếu có thể. Kế toán viên, kiểm toán viên chuyên nghiệp phải xác định liệu việc rút khỏi nhóm thực hiện hợp đồng dịch vụ hoặc công việc cụ thể, hoặc từ chối thực hiện hợp đồng dịch vụ, hoặc thôi việc ở doanh nghiệp kế toán, kiểm toán hay doanh nghiệp, tổ chức nơi họ làm việc có thích hợp hay không.
 
-## **Thảo luận với Ban quản trị của khách hàng**
+##**Thảo luận với Ban quản trị của khách hàng**
 
 100.25 Khi thảo luận với Ban quản trị của khách hàng theo quy định của Chuẩn mực này, tùy thuộc vào bản chất và mức độ quan trọng của tình huống và vấn đề cần thảo luận, kế toán viên, kiểm toán viên chuyên nghiệp hoặc doanh nghiệp kế toán, kiểm toán phải xác định (các) cá nhân phù hợp trong bộ máy quản trị của khách hàng để thảo luận. Nếu kế toán viên, kiểm toán viên chuyên nghiệp hoặc doanh nghiệp kế toán, kiểm toán trao đổi với một bộ phận của Ban quản trị của khách hàng, ví dụ như Ủy ban Kiểm toán hoặc một cá nhân, kế toán viên, kiểm toán viên chuyên nghiệp hoặc doanh nghiệp kế toán, kiểm toán phải đánh giá sự cần thiết của việc trao đổi vấn đề với toàn bộ Ban quản trị của khách hàng để Ban quản trị của khách hàng được cung cấp thông tin đầy đủ.
 
-## **CHƯƠNG 110 – Tính chính trực **
+##**CHƯƠNG 110 – Tính chính trực **
 
 110.1 Nguyên tắc về tính chính trực yêu cầu tất cả kế toán viên, kiểm toán viên chuyên nghiệp phải thẳng thắn và trung thực trong tất cả các mối quan hệ chuyên môn và kinh doanh. Tính chính trực cũng yêu cầu việc hành xử một cách công bằng và đáng tin cậy.
 
@@ -177,13 +177,13 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 110.3 Kế toán viên, kiểm toán viên chuyên nghiệp được coi là không vi phạm quy định tại đoạn 110.2 nêu trên, nếu họ cung cấp một báo cáo có kết luận không phải là chấp nhận toàn phần để mô tả cho những vấn đề được liệt kê tại đoạn 110.2 nêu trên.
 
-## **CHƯƠNG 120 – Tính khách quan **
+##**CHƯƠNG 120 – Tính khách quan **
 
 120.1 Nguyên tắc về tính khách quan yêu cầu tất cả kế toán viên, kiểm toán viên chuyên nghiệp không để sự thiên vị, xung đột lợi ích hoặc ảnh hưởng không hợp lý của những đối tượng khác chi phối các xét đoán chuyên môn hay kinh doanh của mình.
 
 120.2 Kế toán viên, kiểm toán viên chuyên nghiệp có thể gặp những tình huống ảnh hưởng tới tính khách quan. Việc xác định và chỉ rõ tất cả các tình huống đó là không khả thi. Kế toán viên, kiểm toán viên chuyên nghiệp không được thực hiện hoạt động chuyên môn hoặc cung cấp dịch vụ chuyên môn nếu gặp phải một tình huống hoặc một mối quan hệ tạo ra sự thiên vị hoặc ảnh hưởng không hợp lý đến xét đoán chuyên môn của mình liên quan đến dịch vụ đó.
 
-## **CHƯƠNG 130 – Năng lực chuyên môn và tính thận trọng **
+##**CHƯƠNG 130 – Năng lực chuyên môn và tính thận trọng **
 
 130.1 Nguyên tắc về năng lực chuyên môn và tính thận trọng yêu cầu tất cả kế toán viên, kiểm toán viên chuyên nghiệp phải:
 
@@ -205,7 +205,7 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 130.6 Khi thích hợp, kế toán viên, kiểm toán viên chuyên nghiệp phải thông báo cho khách hàng, chủ doanh nghiệp hoặc đối tượng sử dụng dịch vụ hoặc hoạt động của họ biết về các hạn chế vốn có của các dịch vụ hoặc hoạt động đó.
 
-## **CHƯƠNG 140 – Tính bảo mật **
+##**CHƯƠNG 140 – Tính bảo mật **
 
 140.1 Nguyên tắc về tính bảo mật yêu cầu kế toán viên, kiểm toán viên chuyên nghiệp không được:
 
@@ -253,7 +253,7 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 (4) Liệu đối tượng tiếp nhận thông tin có phải là đối tượng phù hợp không.
 
-## **CHƯƠNG 150 – Tư cách nghề nghiệp **
+##**CHƯƠNG 150 – Tư cách nghề nghiệp **
 
 150.1 Nguyên tắc về tư cách nghề nghiệp yêu cầu kế toán viên, kiểm toán viên chuyên nghiệp phải tuân thủ pháp luật và các quy định có liên quan và tránh bất kỳ hành vi nào mà họ biết hoặc cần phải biết rằng sẽ làm giảm uy tín nghề nghiệp của mình. Đó là các hành vi khiến cho bên thứ ba phù hợp và có đầy đủ thông tin, sau khi xem xét các sự kiện và tình huống sẵn có cho kế toán viên, kiểm toán viên chuyên nghiệp tại thời điểm đó, có thể kết luận một cách tương đối chắc chắn rằng những hành vi đó có ảnh hưởng tiêu cực đến uy tín nghề nghiệp.
 
@@ -263,19 +263,19 @@ Khi kế toán viên, kiểm toán viên chuyên nghiệp nhận thấy họ đa
 
 (b) Đưa ra những thông tin, giới thiệu làm mất uy tín hay đưa ra những so sánh không có căn cứ về công việc của các bên khác.
 
-## **PHẦN B**
+##**PHẦN B**
 
-## **ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN HÀNH NGHỀ**
+##**ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN HÀNH NGHỀ**
 
-## **CHƯƠNG 200 – Giới thiệu**
+##**CHƯƠNG 200 – Giới thiệu**
 
-## **Giới thiệu**
+##**Giới thiệu**
 
 200.1 Phần B của Chuẩn mực này hướng dẫn việc áp dụng khuôn khổ quy định trong Phần A vào một số tình huống cụ thể mà kế toán viên, kiểm toán viên hành nghề gặp phải. Phần này sẽ không hướng dẫn tất cả các tình huống và các mối quan hệ làm phát sinh hoặc có thể làm phát sinh nguy cơ kế toán viên, kiểm toán viên hành nghề không tuân thủ các nguyên tắc đạo đức cơ bản. Kế toán viên, kiểm toán viên hành nghề được khuyến khích luôn cảnh giác với những tình huống và mối quan hệ như vậy.
 
 200.2 Kế toán viên, kiểm toán viên hành nghề không được cố tình tham gia bất kỳ một loại hình kinh doanh, công việc hay hoạt động nào làm hoặc có thể làm ảnh hưởng đến tính chính trực, khách quan, uy tín nghề nghiệp và điều đó có thể dẫn tới sự mâu thuẫn với các nguyên tắc đạo đức cơ bản.
 
-## ***Nguy cơ và biện pháp bảo vệ***
+##***Nguy cơ và biện pháp bảo vệ***
 
 200.3 Có rất nhiều tình huống và mối quan hệ có thể làm phát sinh nguy cơ không tuân thủ các nguyên tắc đạo đức cơ bản. Bản chất và mức độ nghiêm trọng của các nguy cơ là khác nhau tùy thuộc vào việc liệu nguy cơ này phát sinh trong quá trình cung cấp dịch vụ cho: (i) Khách hàng kiểm toán hay không và liệu khách hàng đó có phải là đơn vị có lợi ích công chúng hay không; (ii) Khách hàng sử dụng dịch vụ đảm bảo mà không phải là khách hàng kiểm toán hay không; (iii) Khách hàng sử dụng dịch vụ phi đảm bảo hay không.
 
@@ -425,7 +425,7 @@ Phần A của Chuẩn mực này đã hướng dẫn chi tiết về các nguy 
 
 ## **CHƯƠNG 210 - Bổ nhiệm cung cấp dịch vụ chuyên môn**
 
-## **Chấp nhận khách hàng **
+##**Chấp nhận khách hàng **
 
 210.1 Trước khi chấp nhận một khách hàng mới, kế toán viên, kiểm toán viên hành nghề phải xác định liệu việc chấp nhận cung cấp dịch vụ cho khách hàng đó có thể làm phát sinh nguy cơ đối với việc tuân thủ các nguyên tắc đạo đức cơ bản hay không. Các nguy cơ tiềm tàng đe dọa tính chính trực hoặc tư cách nghề nghiệp có thể phát sinh từ những nghi vấn liên quan đến khách hàng (bao gồm nghi vấn đối với chủ sở hữu doanh nghiệp, đội ngũ quản lý hoặc các hoạt động).
 
@@ -441,7 +441,7 @@ Phần A của Chuẩn mực này đã hướng dẫn chi tiết về các nguy 
 
 210.5 Đối với các khách hàng thường xuyên, kế toán viên, kiểm toán viên hành nghề phải định kỳ thực hiện việc xem xét lại quyết định chấp nhận hợp đồng dịch vụ với khách hàng.
 
-## **Chấp nhận hợp đồng dịch vụ**
+##**Chấp nhận hợp đồng dịch vụ**
 
 210.6 Nguyên tắc đạo đức cơ bản về năng lực chuyên môn và tính thận trọng yêu cầu kế toán viên, kiểm toán viên hành nghề chỉ được cung cấp dịch vụ mà họ có đủ năng lực chuyên môn để thực hiện. Trước khi chấp nhận một hợp đồng dịch vụ cụ thể với khách hàng, kế toán viên, kiểm toán viên hành nghề phải xác định liệu việc chấp nhận hợp đồng dịch vụ đó có làm phát sinh nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản hay không. Ví dụ, nguy cơ do tư lợi sẽ ảnh hưởng tới năng lực chuyên môn và tính thận trọng nếu nhóm thực hiện hợp đồng dịch vụ không đủ năng lực để thực hiện hợp đồng.
 
@@ -463,7 +463,7 @@ Phần A của Chuẩn mực này đã hướng dẫn chi tiết về các nguy 
 
 210.8 Khi kế toán viên, kiểm toán viên hành nghề có ý định sử dụng công việc của chuyên gia, họ phải xác định liệu việc sử dụng đó có đáng tin cậy hay không. Các yếu tố cần xem xét bao gồm: uy tín, trình độ chuyên môn, nguồn lực sẵn có, cũng như các chuẩn mực đạo đức và nghề nghiệp áp dụng. Các thông tin này có thể có được từ kinh nghiệm làm việc trước đó với chuyên gia này hay qua tham vấn với các bên khác.
 
-## **Thay đổi việc bổ nhiệm đơn vị cung cấp dịch vụ chuyên môn**
+##**Thay đổi việc bổ nhiệm đơn vị cung cấp dịch vụ chuyên môn**
 
 210.9 Khi được yêu cầu để thay thế cho một kế toán viên, kiểm toán viên hành nghề khác, hoặc đang cân nhắc nộp hồ sơ tham gia dự thầu cung cấp dịch vụ cho khách hàng theo một hợp đồng đang được kế toán viên, kiểm toán viên hành nghề khác thực hiện, kế toán viên, kiểm toán viên hành nghề sẽ phải xác định liệu có lý do nào về mặt nghề nghiệp hoặc nguyên nhân khác để không chấp nhận hợp đồng dịch vụ, như trường hợp nếu chấp nhận hợp đồng đó sẽ làm phát sinh nguy cơ ảnh hưởng đến tính tuân thủ các nguyên tắc đạo đức cơ bản mà không thể loại trừ hoặc làm giảm các nguy cơ đó xuống mức có thể chấp nhận được bằng việc áp dụng các biện pháp bảo vệ. Ví dụ, nguy cơ ảnh hưởng đến năng lực chuyên môn và tính thận trọng sẽ phát sinh khi kế toán viên, kiểm toán viên hành nghề không nắm được đầy đủ các thông tin thích hợp trước khi chấp nhận hợp đồng dịch vụ với khách hàng.
 
@@ -491,7 +491,7 @@ Chương 140 Phần A Chuẩn mực này quy định các trường hợp cho ph
 
 210.14 Nhìn chung, kế toán viên, kiểm toán viên hành nghề cần được khách hàng cho phép bằng văn bản để được thảo luận với bên cung cấp dịch vụ hiện tại của khách hàng. Sau khi được cho phép, bên cung cấp dịch vụ hiện tại phải tuân thủ pháp luật và các quy định có liên quan đến việc cung cấp thông tin. Bên cung cấp dịch vụ hiện tại phải cung cấp thông tin một cách trung thực và rõ ràng. Nếu kế toán viên, kiểm toán viên hành nghề được đề nghị cung cấp dịch vụ không thể liên lạc được với bên cung cấp dịch vụ hiện tại thì họ phải tìm hiểu về các nguy cơ có thể phát sinh bằng cách thức khác, như phỏng vấn bên thứ ba hoặc tìm hiểu thông tin về lãnh đạo cấp cao hoặc Ban quản trị của khách hàng.
 
-## **CHƯƠNG 220 – Xung đột về lợi ích **
+##**CHƯƠNG 220 – Xung đột về lợi ích **
 
 220.1 Kế toán viên, kiểm toán viên hành nghề có thể gặp phải xung đột về lợi ích khi cung cấp dịch vụ chuyên môn. Xung đột về lợi ích làm phát sinh nguy cơ ảnh hưởng đến tính khách quan và có thể làm phát sinh các nguy cơ ảnh hưởng đến các nguyên tắc đạo đức cơ bản khác. Các nguy cơ này có thể phát sinh khi:
 
@@ -669,7 +669,7 @@ Kế toán viên, kiểm toán viên hành nghề phải lưu lại tài liệu,
 
 240.8 Kế toán viên, kiểm toán viên hành nghề có thể mua một phần hoặc toàn bộ doanh nghiệp kế toán, kiểm toán khác và thanh toán cho các chủ sở hữu doanh nghiệp hoặc người thừa kế. Những khoản thanh toán đó không được coi là hoa hồng hoặc phí giới thiệu như quy định tại đoạn 240.5 – 240.7 Chuẩn mực này.
 
-## **CHƯƠNG 250 – Quảng bá dịch vụ **
+## **CHƯƠNG 250 – Quảng bá dịch vụ**
 
 250.1 Việc kế toán viên, kiểm toán viên hành nghề có được hợp đồng mới thông qua các hình thức quảng bá hoặc tiếp thị nào đó có thể làm phát sinh các nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản. Ví dụ, nguy cơ do tư lợi ảnh hưởng đến việc tuân thủ nguyên tắc “Tư cách nghề nghiệp” sẽ phát sinh nếu kế toán viên, kiểm toán viên hành nghề quảng bá dịch vụ, thành tích và sản phẩm của mình theo cách thức không tuân thủ nguyên tắc đó.
 
@@ -681,7 +681,7 @@ Kế toán viên, kiểm toán viên hành nghề phải lưu lại tài liệu,
 
 Trường hợp kế toán viên, kiểm toán viên hành nghề không chắc chắn về sự phù hợp của hình thức quảng bá hoặc tiếp thị thì họ phải cân nhắc việc tham khảo ý kiến tư vấn của tổ chức nghề nghiệp có liên quan.
 
-## **CHƯƠNG 260 – Quà tặng và ưu đãi **
+## **CHƯƠNG 260 – Quà tặng và ưu đãi**
 
 260.1 Kế toán viên, kiểm toán viên hành nghề hoặc thành viên có quan hệ gia đình trực tiếp hoặc gần gũi với kế toán viên, kiểm toán viên hành nghề có thể sẽ được đề nghị nhận quà tặng hoặc ưu đãi từ khách hàng. Các đề nghị như vậy có thể làm phát sinh nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản. Ví dụ, nguy cơ do tư lợi hoặc nguy cơ từ sự quen thuộc ảnh hưởng tới tính khách quan có thể phát sinh từ việc nhận quà tặng từ khách hàng. Nếu các đề nghị này bị thông tin ra bên ngoài thì có thể làm phát sinh nguy cơ bị de dọa ảnh hưởng tới tính khách quan của kế toán viên, kiểm toán viên hành nghề.
 
@@ -705,7 +705,7 @@ Trường hợp kế toán viên, kiểm toán viên hành nghề không chắc 
 
 270.3 Khi thực hiện các thủ tục đánh giá chấp nhận khách hàng và hợp đồng dịch vụ, trong đó có điều khoản giữ hộ tài sản của khách hàng, kế toán viên, kiểm toán viên hành nghề phải tìm hiểu một cách hợp lý về nguồn gốc của tài sản đó cũng như các nghĩa vụ pháp lý và các quy định có liên quan. Ví dụ, nếu tài sản được hình thành từ những hoạt động bất hợp pháp, như hoạt động rửa tiền, có thể làm phát sinh các nguy cơ ảnh hưởng đến việc tuân thủ các nguyên tắc đạo đức cơ bản. Trường hợp đó, kế toán viên, kiểm toán viên hành nghề phải cân nhắc việc tham khảo ý kiến chuyên gia tư vấn pháp luật.
 
-## **CHƯƠNG 280 – Tính khách quan - Áp dụng cho tất cả các dịch vụ **
+##**CHƯƠNG 280 – Tính khách quan - Áp dụng cho tất cả các dịch vụ **
 
 280.1 Trước khi cung cấp dịch vụ, kế toán viên, kiểm toán viên hành nghề phải xác định các nguy cơ ảnh hưởng đến tính khách quan phát sinh từ việc nắm giữ cổ phần của khách hàng, có mối quan hệ với khách hàng hoặc với thành viên Ban quản trị, Ban Giám đốc cũng như nhân viên của khách hàng. Ví dụ, có thể phát sinh nguy cơ từ sự quen thuộc đe dọa tính khách quan do mối quan hệ gia đình, mối quan hệ cá nhân thân thiết hoặc mối quan hệ kinh doanh.
 
@@ -727,9 +727,9 @@ Trường hợp kế toán viên, kiểm toán viên hành nghề không chắc 
 
 Nếu các biện pháp bảo vệ được áp dụng không thể loại trừ hay làm giảm các nguy cơ xuống mức có thể chấp nhận được, kế toán viên, kiểm toán viên hành nghề phải từ chối hoặc chấm dứt hợp đồng dịch vụ với khách hàng.
 
-## **CHƯƠNG 290 - Tính độc lập - Áp dụng cho dịch vụ kiểm toán và dịch vụ soát xét **
+##**CHƯƠNG 290 - Tính độc lập - Áp dụng cho dịch vụ kiểm toán và dịch vụ soát xét **
 
-## **Cấu trúc Chương**
+##**Cấu trúc Chương**
 
 290.1 Chương này quy định các yêu cầu về tính độc lập đối với dịch vụ kiểm toán và dịch vụ soát xét. Đây là các dịch vụ đảm bảo yêu cầu kiểm toán viên hành nghề phải đưa ra kết luận độc lập về báo cáo tài chính. Các dịch vụ này bao gồm dịch vụ kiểm toán và dịch vụ soát xét để đưa ra báo cáo về một bộ báo cáo tài chính đầy đủ hoặc một báo cáo tài chính riêng lẻ. Yêu cầu về tính độc lập khi thực hiện dịch vụ đảm bảo không phải là dịch vụ kiểm toán hay dịch vụ soát xét được quy định tại Chương 291 Chuẩn mực này.
 
@@ -741,7 +741,7 @@ Nếu các biện pháp bảo vệ được áp dụng không thể loại trừ
 
 (b) Thuật ngữ “doanh nghiệp kiểm toán” bao gồm cả công ty mạng lưới, trừ khi có quy định khác. *Ví dụ,“doanh nghiệp kiểm toán” bao gồm cả chi nhán**h.*
 
-## **Phương pháp tiếp cận tính độc lập dựa trên khuôn khổ **
+## **Phương pháp tiếp cận tính độc lập dựa trên khuôn khổ**
 
 290.4 Do cuộc kiểm toán được thực hiện vì lợi ích của công chúng, thành viên nhóm kiểm toán, các doanh nghiệp kiểm toán và các công ty mạng lưới phải duy trì tính độc lập đối với khách hàng kiểm toán theo quy định của Chuẩn mực này.
 
@@ -811,7 +811,7 @@ Kiểm toán viên hành nghề phải sử dụng xét đoán chuyên môn đ�
 
 290.24 Việc xác định liệu các nguồn lực chuyên môn được chia sẻ có trọng yếu hay không và do đó các doanh nghiệp kiểm toán có phải là công ty mạng lưới hay không phụ thuộc vào các sự kiện và tình huống thích hợp. Nếu các nguồn lực được chia sẻ chỉ bao gồm phương pháp luận và sổ tay hướng dẫn kiểm toán mà không có sự trao đổi về nguồn nhân lực, khách hàng, hoặc thông tin về thị trường thì sự chia sẻ này không được coi là trọng yếu. Tương tự, nếu các doanh nghiệp chỉ chia sẻ nguồn lực đào tạo thì sự chia sẻ này cũng không được coi là trọng yếu. Tuy nhiên, nếu các nguồn lực được chia sẻ bao gồm việc trao đổi nguồn lực hoặc thông tin, ví dụ, có một nguồn nhân lực (hoặc một phòng hỗ trợ kỹ thuật để cung cấp các tư vấn kỹ thuật) mà các doanh nghiệp thành viên có thể được sử dụng chung hoặc phải tuân theo và một bên thứ ba phù hợp thì có đầy đủ thông tin có thể kết luận rằng các nguồn lực được chia sẻ này là đáng kể.
 
-## **Đơn vị có lợi ích công chúng**
+##**Đơn vị có lợi ích công chúng**
 
 290.25 Chương 290 Chuẩn mực này bao gồm các quy định bổ sung phản ánh mức độ đại chúng của một số đơn vị nhất định. Trong chương này, đơn vị có lợi ích công chúng bao gồm:
 
@@ -831,7 +831,7 @@ Kiểm toán viên hành nghề phải sử dụng xét đoán chuyên môn đ�
 
 (3) Số lượng nhân viên.
 
-## **Các bên liên quan**
+##**Các bên liên quan**
 
 290.27 Đối với khách hàng kiểm toán là tổ chức niêm yết, thì khái niệm khách hàng kiểm toán được nêu trong Chương này được bao gồm cả các bên liên quan của khách hàng đó (trừ khi có quy định khác). Đối với tất cả các khách hàng kiểm toán khác, *thì khái niệm khách hàng kiểm toán* được nêu trong Chương này bao gồm các bên có liên quan mà khách hàng kiểm toán nắm quyền kiểm soát trực tiếp hay gián tiếp. Khi nhóm thực hiện hợp đồng dịch vụ có căn cứ để tin rằng mối quan hệ hoặc tình huống liên quan đến các bên liên quan khác của khách hàng có ảnh hưởng đến tính độc lập của doanh nghiệp kiểm toán với khách hàng kiểm toán, nhóm thực hiện hợp đồng dịch vụ phải xem xét cả các bên liên quan này khi xác định và đánh giá các nguy cơ đe dọa tính độc lập cũng như áp dụng các biện pháp bảo vệ thích hợp.
 
@@ -849,7 +849,7 @@ Việc trao đổi thường xuyên này cũng có thể đặc biệt hữu d�
 
 Khi thảo luận với Ban quản trị của khách hàng theo quy định của Chuẩn mực này, tùy thuộc vào bản chất và mức độ quan trọng của tình huống và vấn đề cần thảo luận, doanh nghiệp kiểm toán phải xác định (các) cá nhân phù hợp trong Ban quản trị của khách hàng để thảo luận. Nếu doanh nghiệp kiểm toán trao đổi với một bộ phận của Ban quản trị của khách hàng, ví dụ như Ủy ban Kiểm toán hoặc một cá nhân, doanh nghiệp kiểm toán phải đánh giá sự cần thiết của việc trao đổi vấn đề với toàn bộ Ban quản trị của khách hàng để Ban quản trị của khách hàng được cung cấp thông tin đầy đủ.
 
-## **Tài liệu, hồ sơ**
+##**Tài liệu, hồ sơ**
 
 290.29 Các tài liệu, hồ sơ cung cấp bằng chứng làm cơ sở đưa ra kết luận của kiểm toán viên hành* *nghề* *liên* *quan đến việc tuân thủ các yêu cầu về tính độc lập. Việc thiếu tài liệu, hồ sơ không phải là yếu tố quyết định liệu doanh nghiệp kiểm toán đã cân nhắc một vấn đề cụ thể hay chưa hoặc liệu doanh nghiệp kiểm toán có độc lập hay không.
 
@@ -859,7 +859,7 @@ Kiểm toán viên hành nghề phải ghi chép kết luận về việc tuân 
 
 (b) Khi có các nguy cơ cần phải được phân tích một cách tỉ mỉ và kỹ càng để xác định liệu có cần các biện pháp bảo vệ hay không và kiểm toán viên hành nghề kết luận rằng không cần các biện pháp bảo vệ do các nguy cơ đã ở mức có thể chấp nhận được, kiểm toán viên hành nghề phải ghi chép lại bản chất của các nguy cơ và cơ sở để đưa ra kết luận.
 
-## **Thời gian thực hiện hợp đồng dịch vụ **
+## **Thời gian thực hiện hợp đồng dịch vụ**
 
 290.30 Kiểm toán viên hành nghề cần phải độc lập với khách hàng kiểm toán trong suốt thời gian thực hiện hợp đồng dịch vụ và kỳ kế toán được lập báo cáo tài chính.* *
 
@@ -981,7 +981,7 @@ Doanh nghiệp kiểm toán phải trao đổi với Ban quản trị của khá
 
 290.101 Các đoạn từ 290.102 - 290.125 Chuẩn mực này đưa ra các ví dụ tham khảo về tính trọng yếu của lợi ích tài chính, khoản vay hay bảo lãnh, hoặc tầm quan trọng của mối quan hệ kinh doanh. Để xác định lợi ích nào là trọng yếu đối với các cá nhân, có thể xem xét giá trị lợi ích tổng thể của cá nhân và những thành viên có quan hệ gia đình trực tiếp với cá nhân đó.
 
-## **Lợi ích tài chính**
+##**Lợi ích tài chính**
 
 290.102 Việc nắm giữ lợi ích tài chính ở khách hàng kiểm toán có thể làm phát sinh nguy cơ do tư lợi. Sự hiện hữu và mức độ nghiêm trọng của các nguy cơ phụ thuộc vào:
 
@@ -1111,7 +1111,7 @@ c) Nếu cá nhân không phải là thành viên nhóm kiểm toán, hoặc th�
 
 290.122 Nếu một doanh nghiệp kiểm toán hoặc thành viên nhóm kiểm toán hoặc thành viên có quan hệ gia đình trực tiếp với thành viên nhóm kiểm toán có tài khoản tiền gửi hoặc tài khoản môi giới với khách hàng kiểm toán là một ngân hàng, công ty môi giới chứng khoán hay một tổ chức tương tự thì không làm phát sinh nguy cơ đe dọa tính độc lập nếu tài khoản tiền gửi hay tài khoản môi giới đó được thực hiện theo các điều khoản thương mại thông thường.
 
-## **Các mối quan hệ kinh doanh**
+##**Các mối quan hệ kinh doanh**
 
 290.123 Mối quan hệ kinh doanh mật thiết giữa doanh nghiệp kiểm toán, thành viên nhóm kiểm toán hoặc thành viên có quan hệ gia đình trực tiếp của họ với khách hàng kiểm toán hoặc Ban Giám đốc của khách hàng phát sinh từ mối quan hệ thương mại hoặc lợi ích tài chính chung sẽ có thể làm phát sinh nguy cơ do tư lợi hoặc nguy cơ bị đe dọa. Ví dụ về các mối quan hệ bao gồm:
 
@@ -1141,7 +1141,7 @@ Nếu thành viên có quan hệ gia đình trực tiếp của thành viên nh�
 
 (2) Rút thành viên đó ra khỏi nhóm kiểm toán.
 
-## **Các mối quan hệ cá nhân và mối quan hệ gia đình**
+##**Các mối quan hệ cá nhân và mối quan hệ gia đình**
 
 290.126 Quan hệ cá nhân và quan hệ gia đình giữa thành viên nhóm kiểm toán với Giám đốc, nhân sự cấp cao hoặc nhân viên khác (tùy theo vai trò của họ) của khách hàng kiểm toán, có thể làm phát sinh các nguy cơ do tư lợi, nguy cơ từ sự quen thuộc hoặc nguy cơ bị đe dọa. Sự tồn tại và mức độ nghiêm trọng của các nguy cơ này phụ thuộc vào các yếu tố, bao gồm: trách nhiệm của cá nhân đó trong nhóm kiểm toán, vai trò của thành viên gia đình hoặc cá nhân khác đối với khách hàng và mức độ gần gũi của mối quan hệ.
 
@@ -1217,7 +1217,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (2) Cử kiểm toán viên chuyên nghiệp khác soát xét lại các công việc kiểm toán đã thực hiện.
 
-## **Làm việc cho khách hàng kiểm toán**
+##**Làm việc cho khách hàng kiểm toán**
 
 290.132 Nguy cơ từ sự quen thuộc hoặc nguy cơ bị đe dọa có thể phát sinh nếu Giám đốc, nhân sự cấp cao của khách hàng kiểm toán hoặc nhân viên nắm giữ vị trí có ảnh hưởng đáng kể đối với việc ghi sổ kế toán và lập báo cáo tài chính mà doanh nghiệp kiểm toán sẽ đưa ra ý kiến kiểm toán đã từng là thành viên nhóm kiểm toán hoặc của Ban Giám đốc doanh nghiệp kiểm toán.
 
@@ -1323,9 +1323,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 290.146 Nếu thành viên Ban Giám đốc hoặc nhân viên chuyên nghiệp của doanh nghiệp kiểm toán giữ vai trò là Thư ký Công ty của khách hàng kiểm toán thì nguy cơ tự kiểm tra và nguy cơ về sự bào chữa sẽ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm các nguy cơ đó xuống mức có thể chấp nhận được. Mặc dù đã được quy định tại đoạn 290.144 Chuẩn mực này nhưng khi việc nắm giữ vị trí Thư ký Công ty là phù hợp với pháp luật và chuẩn mực chuyên môn, và với điều kiện là Ban Giám đốc tự đưa ra tất cả các quyết định, thì nhiệm vụ và hoạt động của Thư ký Công ty của khách hàng kiểm toán chỉ giới hạn ở các công việc có tính chất hành chính và theo thủ tục như chuẩn bị các biên bản họp, lưu giữ tài liệu, báo cáo của khách hàng kiểm toán. Trong trường hợp đó, doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của nguy cơ và phải áp dụng các biện pháp bảo vệ cần thiết để làm giảm nguy cơ đó xuống mức có thể chấp nhận được.
 
-290.147 Nếu nhân viên của doanh nghiệp kiểm toán chỉ hỗ trợ thực hiện công việc có tính chất hành chính và theo thủ tục của khách hàng kiểm toán hoặc tư vấn các vấn đề liên quan đến hành chính của khách hàng kiểm toán thì thường không làm ảnh hưởng đến tính độc lập, với điều kiện là Ban Giám đốc của khách hàng kiểm toán tự đưa ra tất cả các quyết định có liên quan.
-
-**Cung cấp dịch vụ kiểm toán cho khách hàng kiểm toán trong nhiều năm *(bao gồm việc luân chuyển kiểm toán viên hành nghề ký báo cáo và thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán) ***
+290.147 Nếu nhân viên của doanh nghiệp kiểm toán chỉ hỗ trợ thực hiện công việc có tính chất hành chính và theo thủ tục của khách hàng kiểm toán hoặc tư vấn các vấn đề liên quan đến hành chính của khách hàng kiểm toán thì thường không làm ảnh hưởng đến tính độc lập, với điều kiện là Ban Giám đốc của khách hàng kiểm toán tự đưa ra tất cả các quyết định có liên quan.**Cung cấp dịch vụ kiểm toán cho khách hàng kiểm toán trong nhiều năm *(bao gồm việc luân chuyển kiểm toán viên hành nghề ký báo cáo và thành viên Ban Giám đốc phụ trách tổng thể cuộc kiểm toán) ***
 
 ## *Quy định chung*
 
@@ -1885,7 +1883,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 290.227 Việc chấp nhận quà tặng hoặc ưu đãi từ một khách hàng kiểm toán có thể làm phát sinh nguy cơ do tư lợi và nguy cơ từ sự quen thuộc. Nếu một doanh nghiệp kiểm toán hoặc thành viên nhóm kiểm toán chấp nhận quà tặng hoặc ưu đãi, trừ khi giá trị không đáng kể, các nguy cơ phát sinh sẽ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được. Do đó, doanh nghiệp kiểm toán hoặc thành viên nhóm kiểm toán không được chấp nhận quà tặng hoặc ưu đãi đó.
 
-### **Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
+###**Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
 
 290.228 Khi xảy ra hoặc có khả năng xảy ra kiện tụng, tranh chấp giữa doanh nghiệp kiểm toán hoặc một thành viên nhóm kiểm toán với khách hàng kiểm toán sẽ làm phát sinh nguy cơ do tư lợi và nguy cơ bị đe dọa. Mối quan hệ giữa Ban Giám đốc của khách hàng và các thành viên nhóm kiểm toán phải dựa trên nguyên tắc hoàn toàn vô tư và công khai về tất cả các mặt hoạt động kinh doanh của khách hàng. Khi doanh nghiệp kiểm toán và Ban Giám đốc của khách hàng rơi vào tình thế đối đầu do xảy ra kiện tụng, tranh chấp hoặc có nguy cơ xảy ra kiện tụng, tranh chấp, ảnh hưởng đến việc Ban Giám đốc sẵn sàng công khai đầy đủ các thông tin cần thiết thì sẽ làm phát sinh nguy cơ do tư lợi và nguy cơ bị đe dọa. Mức độ nghiêm trọng của các nguy cơ phụ thuộc vào các yếu tố như:
 
@@ -1901,9 +1899,9 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 Nếu các biện pháp bảo vệ không làm giảm các nguy cơ đó xuống mức có thể chấp nhận được, biện pháp thích hợp duy nhất là rút khỏi hoặc từ chối cuộc kiểm toán.
 
-### **Báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo" **
+###**Báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo" **
 
-## ***Quy định chung***
+##***Quy định chung***
 
 290.500 Các yêu cầu về tính độc lập trong Chương 290 được áp dụng cho tất cả các cuộc kiểm toán. Tuy nhiên, trong một số tình huống liên quan đến cuộc kiểm toán dẫn đến báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo", và đáp ứng các điều kiện quy định từ đoạn 290.501 - 290.502 Chương này, các yêu cầu về tính độc lập trong Chương này có thể được sửa đổi theo quy định từ đoạn 290.505 - 290.514 Chương này. Các quy định này chỉ áp dụng cho cuộc kiểm toán báo cáo tài chính cho mục đích đặc biệt: (i) Nhằm mục đích đưa ra kết luận dạng khẳng định hoặc phủ định rằng báo cáo tài chính đã được lập, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, kể cả trường hợp khuôn khổ về trình bày hợp lý, rằng báo cáo tài chính đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, phù hợp với khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng; và (ii) Khi báo cáo kiểm toán có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo". Việc sửa đổi là không được phép trong trường hợp cuộc kiểm toán báo cáo tài chính được thực hiện theo yêu cầu của pháp luật và các quy định có liên quan.
 
@@ -1955,7 +1953,7 @@ Nhóm kiểm toán phải đánh giá mức độ nghiêm trọng của bất k�
 
 ### **CHƯƠNG 291 - Tính độc lập – Áp dụng cho các hợp đồng dịch vụ đảm bảo**
 
-### **Cấu trúc Chương**
+###**Cấu trúc Chương**
 
 291.1 Chương này quy định các yêu cầu về tính độc lập đối với dịch vụ đảm bảo mà không phải là dịch vụ kiểm toán hoặc dịch vụ soát xét *(sau đây gọi là “dịch vụ đảm bảo”*). Yêu cầu về tính độc lập khi thực hiện dịch vụ kiểm toán hoặc dịch vụ soát xét được quy định tại Chương 290 Chuẩn mực này. Nếu khách hàng sử dụng dịch vụ đảm bảo cũng đồng thời là khách hàng sử dụng dịch vụ kiểm toán hoặc dịch vụ soát xét, các quy định trong Chương 290 cũng sẽ được áp dụng cho doanh nghiệp kiểm toán, công ty mạng lưới và các thành viên trong nhóm kiểm toán hoặc soát xét. Trong một số dịch vụ đảm bảo mà báo cáo dịch vụ đảm bảo có đoạn “Hạn chế việc cung cấp và sử dụng báo cáo” và thỏa mãn một số điều kiện cụ thể, các yêu cầu về tính độc lập trong Chương này có thể được sửa đổi như quy định từ đoạn 291.21 - 291.27 dưới đây.
 
@@ -2019,7 +2017,7 @@ Kiểm toán viên hành nghề phải sử dụng xét đoán chuyên môn khi 
 
 291.20 Trong hợp đồng dịch vụ đảm bảo trực tiếp, thành viên nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán phải độc lập với khách hàng sử dụng dịch vụ đảm bảo (bên chịu trách nhiệm đối với đối tượng dịch vụ đảm bảo). Doanh nghiệp kiểm toán phải đánh giá bất kỳ nguy cơ nào mà họ có cơ sở để tin rằng nguy cơ đó phát sinh do lợi ích và mối quan hệ của công ty mạng lưới.
 
-### **Báo cáo có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo"**
+###**Báo cáo có đoạn "Hạn chế việc cung cấp và sử dụng báo cáo"**
 
 291.21 Trong một số tình huống khi báo cáo đảm bảo có đoạn *"Hạn chế việc cung cấp và sử dụng báo cáo", *và đáp ứng các điều kiện quy định trong đoạn này và đoạn 291.22 dưới đây, các yêu cầu về tính độc lập trong Chương này có thể được sửa đổi. Việc sửa đổi yêu cầu quy định tại Chương 291 chỉ được phép nếu người sử dụng báo cáo dịch vụ đảm bảo: (i) Biết được mục đích, thông tin về đối tượng dịch vụ đảm bảo và những hạn chế của báo cáo, và (ii) Hoàn toàn đồng ý áp dụng sửa đổi các yêu cầu về tính độc lập. Người sử dụng báo cáo có thể thu thập được các hiểu biết về mục đích, thông tin của đối tượng dịch vụ đảm bảo và hạn chế của báo cáo bằng việc tham gia trực tiếp hoặc gián tiếp (qua người đại diện được ủy quyền), vào việc xác định nội dung và phạm vi của dịch vụ đảm bảo. Sự tham gia đó sẽ làm tăng khả năng trao đổi các vấn đề về tính độc lập giữa doanh nghiệp kiểm toán và người sử dụng báo cáo, bao gồm các trường hợp có liên quan đến việc đánh giá các nguy cơ đe dọa tính độc lập và các biện pháp bảo vệ cần thiết được áp dụng để loại trừ hoặc làm giảm nguy cơ đó xuống mức có thể chấp nhận được, và để nhận được sự đồng ý của người sử dụng về việc áp dụng các sửa đổi đối với yêu cầu về tính độc lập.
 
@@ -2051,7 +2049,7 @@ Nhóm thực hiện dịch vụ đảm bảo phải đánh giá, trên cơ sở 
 
 Nếu doanh nghiệp kiểm toán xác định rằng nguy cơ đe dọa tính độc lập phát sinh từ những lợi ích hoặc mối quan hệ với bên chịu trách nhiệm cụ thể là không đáng kể, doanh nghiệp kiểm toán có thể không cần áp dụng tất cả các quy định trong Chương này đối với bên chịu trách nhiệm đó.
 
-### **Tài liệu, hồ sơ**
+###**Tài liệu, hồ sơ**
 
 291.29 Các tài liệu, hồ sơ cung cấp bằng chứng làm cơ sở đưa ra kết luận của kiểm toán viên hành nghề liên quan đến việc tuân thủ các yêu cầu về tính độc lập. Việc thiếu tài liệu, hồ sơ không phải là yếu tố quyết định liệu doanh nghiệp kiểm toán đã cân nhắc một vấn đề cụ thể hay chưa hoặc liệu doanh nghiệp kiểm toán có độc lập hay không.
 
@@ -2061,7 +2059,7 @@ a) Khi biện pháp bảo vệ là cần thiết để làm giảm các nguy cơ
 
 b) Khi các nguy cơ cần phải được phân tích một cách tỉ mỉ và kỹ càng để xác định liệu có cần các biện pháp bảo vệ hay không và kiểm toán viên hành nghề kết luận rằng không cần các biện pháp bảo vệ do các nguy cơ đã ở mức có thể chấp nhận được, kiểm toán viên hành nghề phải ghi chép lại bản chất của các nguy cơ và cơ sở để đưa ra kết luận.
 
-### **Thời gian thực hiện hợp đồng dịch vụ**
+###**Thời gian thực hiện hợp đồng dịch vụ**
 
 291.30 Kiểm toán viên hành nghề cần phải độc lập với khách hàng sử dụng dịch vụ đảm bảo trong suốt thời gian thực hiện hợp đồng dịch vụ và giai đoạn của thông tin về đối tượng dịch vụ đảm bảo. Thời gian thực hiện hợp đồng dịch vụ được tính từ khi nhóm thực hiện dịch vụ đảm bảo bắt đầu thực hiện công việc cho đến khi báo cáo dịch vụ đảm bảo được phát hành. Nếu dịch vụ được cung cấp cho nhiều kỳ báo cáo, thời gian thực hiện hợp đồng dịch vụ sẽ kết thúc vào ngày một trong hai bên thông báo kết thúc hợp đồng hoặc ngày phát hành báo cáo cuối cùng, tùy theo ngày nào muộn hơn.
 
@@ -2087,7 +2085,7 @@ Tuy nhiên, nếu dịch vụ phi đảm bảo chưa được hoàn thành và v
 
 Trong suốt thời gian thực hiện dịch vụ phi đảm bảo, các biện pháp bảo vệ phải được áp dụng khi cần thiết. Ngoài ra, vấn đề này cũng phải được thảo luận với Ban quản trị của khách hàng sử dụng dịch vụ đảm bảo.
 
-### **Vi phạm quy định của Chương 291 Chuẩn mực này**
+###**Vi phạm quy định của Chương 291 Chuẩn mực này**
 
 291.33 Khi doanh nghiệp kiểm toán kết luận rằng các quy định của Chương này đã bị vi phạm, doanh nghiệp kiểm toán phải chấm dứt, tạm ngừng hoặc loại bỏ lợi ích hoặc mối quan hệ là nguyên nhân dẫn đến vi phạm các quy định và phải đánh giá mức độ nghiêm trọng của vi phạm, ảnh hưởng của vi phạm đến tính khách quan của doanh nghiệp kiểm toán và khả năng phát hành báo cáo dịch vụ đảm bảo. Doanh nghiệp kiểm toán phải xác định liệu có biện pháp nào để có thể xử lý thỏa đáng hậu quả của vi phạm hay không. Doanh nghiệp kiểm toán phải sử dụng xét đoán chuyên môn và xem xét liệu một bên thứ ba phù hợp và có đầy đủ thông tin, sau khi xem xét mức độ nghiêm trọng của vi phạm, biện pháp xử lý được thực hiện và tất cả các sự kiện và tình huống có sẵn cho kiểm toán viên hành nghề tại thời điểm đó, có thể kết luận rằng tính khách quan của doanh nghiệp kiểm toán sẽ bị ảnh hưởng và do đó doanh nghiệp kiểm toán không thể phát hành báo cáo dịch vụ đảm bảo hay không.
 
@@ -2175,7 +2173,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (b) Nếu thành viên nhóm thực hiện dịch vụ đảm bảo hoặc thành viên có quan hệ gia đình trực tiếp của họ nhận được lợi ích, thì phải chuyển nhượng ngay toàn bộ lợi ích tài chính trực tiếp này hoặc chuyển nhượng một phần lợi ích tài chính gián tiếp sao cho phần còn lại là không trọng yếu.
 
-### **Các khoản cho vay và bảo lãnh**
+###**Các khoản cho vay và bảo lãnh**
 
 291.112 Một khoản cho vay, hoặc bảo lãnh vay cho thành viên nhóm thực hiện dịch vụ đảm bảo, cho thành viên có quan hệ gia đình trực tiếp của họ hoặc cho doanh nghiệp kiểm toán từ khách hàng sử dụng dịch vụ đảm bảo là một ngân hàng hay tổ chức tương tự có thể làm phát sinh nguy cơ đe dọa tính độc lập. Nếu khoản cho vay hoặc bảo lãnh vay không được thực hiện theo các thủ tục, điều khoản và điều kiện cho vay thông thường thì có thể làm phát sinh nguy cơ do tư lợi nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được. Do vậy, bất kỳ thành viên nhóm thực hiện dịch vụ đảm bảo, thành viên có quan hệ gia đình trực tiếp của họ hoặc doanh nghiệp kiểm toán không được phép nhận khoản vay hay bảo lãnh vay này.
 
@@ -2189,7 +2187,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.117 Nếu doanh nghiệp kiểm toán, thành viên nhóm thực hiện dịch vụ đảm bảo, hoặc thành viên có quan hệ gia đình trực tiếp của họ có tài khoản tiền gửi hoặc tài khoản môi giới tại khách hàng sử dụng dịch vụ đảm bảo là ngân hàng, công ty môi giới chứng khoán hay tổ chức tương tự, thì sẽ không làm phát sinh nguy cơ đe dọa tính độc lập nếu tài khoản tiền gửi hoặc tài khoản môi giới đó được thực hiện theo các điều khoản thương mại thông thường.
 
-### **Các mối quan hệ kinh doanh**
+###**Các mối quan hệ kinh doanh**
 
 291.118 Mối quan hệ kinh doanh mật thiết giữa doanh nghiệp kiểm toán, thành viên nhóm thực hiện dịch vụ đảm bảo hoặc thành viên có quan hệ gia đình trực tiếp của họ với khách hàng sử dụng dịch vụ đảm bảo hoặc Ban Giám đốc của khách hàng phát sinh từ mối quan hệ thương mại hoặc lợi ích tài chính chung và có thể làm phát sinh nguy cơ do tư lợi hoặc nguy cơ bị đe dọa. Ví dụ về các mối quan hệ gồm:
 
@@ -2211,7 +2209,7 @@ Nếu có mối quan hệ kinh doanh giữa thành viên có quan hệ gia đìn
 
 (2) Rút thành viên đó ra khỏi nhóm thực hiện dịch vụ đảm bảo.
 
-### **Các mối quan hệ cá nhân và mối quan hệ gia đình**
+###**Các mối quan hệ cá nhân và mối quan hệ gia đình**
 
 291.120 Quan hệ cá nhân và quan hệ gia đình giữa thành viên nhóm thực hiện dịch vụ đảm bảo với Giám đốc, nhân sự cấp cao hoặc nhân viên khác (tùy theo vai trò của họ) của khách hàng sử dụng dịch vụ đảm bảo có thể làm phát sinh nguy cơ do tư lợi, nguy cơ từ sự quen thuộc hoặc nguy cơ bị đe dọa. Sự tồn tại và mức độ nghiêm trọng của các nguy cơ này phụ thuộc vào các yếu tố, bao gồm trách nhiệm của cá nhân đó trong nhóm thực hiện dịch vụ đảm bảo, vai trò của thành viên gia đình hoặc cá nhân khác đối với khách hàng và mức độ gần gũi của mối quan hệ.
 
@@ -2321,7 +2319,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (2) Xem xét lại các xét đoán quan trọng của cá nhân đó khi còn là thành viên nhóm thực hiện dịch vụ đảm bảo.
 
-### **Các dịch vụ gần đây cung cấp cho khách hàng sử dụng dịch vụ đảm bảo **
+### **Các dịch vụ gần đây cung cấp cho khách hàng sử dụng dịch vụ đảm bảo**
 
 291.130 Các nguy cơ do tư lợi, nguy cơ tự kiểm tra hay nguy cơ từ sự quen thuộc có thể phát sinh nếu thành viên nhóm thực hiện dịch vụ đảm bảo gần đây đã từng là Giám đốc, nhân sự cấp cao hoặc nhân viên của khách hàng sử dụng dịch vụ đảm bảo. Điều này có thể xảy ra trong trường hợp thành viên nhóm thực hiện dịch vụ đảm bảo đánh giá thông tin về đối tượng dịch vụ đảm bảo do chính thành viên đó *chịu trách nhiệm khi còn làm việc tại khách hàng sử dụng dịch vụ đảm bảo.*
 
@@ -2371,7 +2369,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 (3) Định kỳ thực hiện kiểm soát chất lượng nội bộ hoặc độc lập từ bên ngoài đối với các hợp đồng dịch vụ đảm bảo này.
 
-### **Cung cấp dịch vụ phi đảm bảo cho khách hàng sử dụng dịch vụ đảm bảo**
+###**Cung cấp dịch vụ phi đảm bảo cho khách hàng sử dụng dịch vụ đảm bảo**
 
 291.138 Doanh nghiệp kiểm toán thường cung cấp cho khách hàng sử dụng dịch vụ đảm bảo các dịch vụ phi đảm bảo phù hợp với chuyên môn và kinh nghiệm của họ. Tuy nhiên, việc cung cấp dịch vụ phi đảm bảo có thể làm phát sinh các nguy cơ đe dọa tính độc lập của doanh nghiệp kiểm toán, hay các thành viên trong nhóm thực hiện dịch vụ đảm bảo. Các nguy cơ đe dọa tính độc lập thường thấy là nguy cơ tự kiểm tra, nguy cơ do tư lợi và nguy cơ về sự bào chữa.
 
@@ -2379,7 +2377,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.140 Trước khi chấp nhận hợp đồng dịch vụ phi đảm bảo cho khách hàng sử dụng dịch vụ đảm bảo, doanh nghiệp kiểm toán phải cân nhắc liệu việc chấp nhận đó có làm phát sinh nguy cơ đe dọa tính độc lập của doanh nghiệp kiểm toán hay không. Khi đánh giá mức độ nghiêm trọng của các nguy cơ phát sinh từ việc cung cấp một dịch vụ phi đảm bảo, doanh nghiệp kiểm toán phải xem xét nguy cơ phát sinh từ việc cung cấp dịch vụ phi đảm bảo khác có liên quan. Nếu phát sinh nguy cơ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được thì doanh nghiệp kiểm toán không được cung cấp dịch vụ phi đảm bảo đó.
 
-### ***Trách nhiệm quản lý ***
+###***Trách nhiệm quản lý ***
 
 291.141 Việc quản lý một doanh nghiệp bao gồm nhiều hoạt động để đảm bảo lợi ích cao nhất cho *các cổ đông và* các bên có lợi ích liên quan của đơn vị. Không thể xác định được cụ thể từng hoạt động liên quan đến trách nhiệm quản lý. Tuy nhiên, trách nhiệm quản lý thường liên quan đến việc định hướng và lãnh đạo hoạt động của doanh nghiệp, kể cả việc đưa ra các quyết định quan trọng liên quan đến việc mua bán doanh nghiệp, triển khai và kiểm soát các nguồn lực về nhân sự, tài chính, hữu hình và vô hình.
 
@@ -2409,7 +2407,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.148 Khi doanh nghiệp kiểm toán thực hiện dịch vụ định giá và kết quả định giá này là một phần trong thông tin về đối tượng dịch vụ đảm bảo, doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của nguy cơ tự kiểm tra có thể phát sinh và áp dụng các biện pháp bảo vệ cần thiết để loại trừ hoặc làm giảm nguy cơ này xuống mức có thể chấp nhận được.
 
-### **Phí dịch vụ**
+###**Phí dịch vụ**
 
 *Phí dịch vụ lớn *
 
@@ -2463,7 +2461,7 @@ Doanh nghiệp kiểm toán phải đánh giá mức độ nghiêm trọng của
 
 291.156 Việc chấp nhận quà tặng hoặc ưu đãi từ một khách hàng sử dụng dịch vụ đảm bảo có thể làm phát sinh nguy cơ do tư lợi và nguy cơ từ sự quen thuộc. Nếu một doanh nghiệp kiểm toán hoặc thành viên nhóm thực hiện dịch vụ đảm bảo chấp nhận quà tặng hoặc ưu đãi, trừ khi giá trị không đáng kể, các nguy cơ phát sinh sẽ nghiêm trọng đến mức không có biện pháp bảo vệ nào có thể làm giảm nguy cơ đó xuống mức có thể chấp nhận được. Do đó, doanh nghiệp kiểm toán hoặc thành viên nhóm thực hiện dịch vụ đảm bảo không được chấp nhận quà tặng hoặc ưu đãi đó.
 
-### **Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
+###**Tranh chấp hoặc nguy cơ xảy ra tranh chấp pháp lý**
 
 291.157 Khi xảy ra hoặc có khả năng xảy ra kiện tụng, tranh chấp giữa doanh nghiệp kiểm toán hoặc một thành viên nhóm thực hiện dịch vụ đảm bảo với khách hàng sử dụng dịch vụ đảm bảo, nguy cơ do tư lợi và nguy cơ bị đe dọa sẽ phát sinh. Mối quan hệ giữa Ban Giám đốc của khách hàng và các thành viên nhóm thực hiện dịch vụ đảm bảo phải dựa trên nguyên tắc hoàn toàn vô tư công khai về tất cả các mặt hoạt động kinh doanh của khách hàng. Khi doanh nghiệp kiểm toán và Ban Giám đốc của khách hàng rơi vào tình thế đối đầu do xảy ra kiện tụng, tranh chấp hoặc có nguy cơ xảy ra kiện tụng, tranh chấp, ảnh hưởng đến việc Ban Giám đốc sẵn sàng công khai đầy đủ các *thông tin cần thiết* thì nguy cơ do tư lợi và nguy cơ bị đe dọa sẽ phát sinh. Mức độ nghiêm trọng của các nguy cơ này phụ thuộc vào các yếu tố như:
 
@@ -2481,7 +2479,7 @@ Nếu các biện pháp bảo vệ không làm giảm các nguy cơ đó xuống
 
 ### **HƯỚNG DẪN ĐOẠN 291.102 CHUẨN MỰC NÀY**
 
-### **Áp dụng Chương 291 đối với dịch vụ đảm bảo không phải là dịch vụ kiểm toán báo cáo tài chính**
+###**Áp dụng Chương 291 đối với dịch vụ đảm bảo không phải là dịch vụ kiểm toán báo cáo tài chính**
 
 Phần này đưa ra hướng dẫn về việc áp dụng các yêu cầu về tính độc lập quy định tại Chương 291 đối với dịch vụ đảm bảo không phải là dịch vụ kiểm toán báo cáo tài chính.
 
@@ -2523,30 +2521,28 @@ Doanh nghiệp kiểm toán thực hiện dịch vụ đảm bảo đối với 
 
 *Đơn vị tính: 1000 thùng*
 
-| ** ** | ***Trữ lượng dầu thực tế *** | ** | ***Trữ lượng dầu thực tế *** |
+| ** ** |***Trữ lượng dầu thực tế *** |** | ***Trữ lượng dầu thực tế*** |
 | --- | --- | --- | --- |
 | Công ty 1 | 5.200 | Công ty 6 | 39.126 |
 | Công ty 2 | 725 | Công ty 7 | 345 |
 | Công ty 3 | 3.260 | Công ty 8 | 175 |
 | Công ty 4 | 15.000 | Công ty 9 | 24.135 |
 | Công ty 5 | 6.700 | Công ty 10 | 9.635 |
-| **Tổng** | **104.301** |  |  |
+| **Tổng** |**104.301** |  |  |**Hợp đồng dịch vụ đảm bảo có thể được cơ cấu theo các cách khác nhau:**
 
-**Hợp đồng dịch vụ đảm bảo có thể được cơ cấu theo các cách khác nhau:**
-
-### ***Hợp đồng dịch vụ đảm bảo chứng thực***
+###***Hợp đồng dịch vụ đảm bảo chứng thực***
 
 A1 Mỗi công ty đo trữ lượng của mình và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng; hoặc
 
 A2 Một tổ chức độc lập đo trữ lượng của các công ty này và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng.
 
-### ***Hợp đồng dịch vụ đảm bảo trực tiếp***
+###***Hợp đồng dịch vụ đảm bảo trực tiếp***
 
 D1 Mỗi công ty đo trữ lượng của mình và cung cấp cho doanh nghiệp kiểm toán giải trình bằng văn bản rằng công ty đã đo trữ lượng dựa trên các tiêu chí đã được thiết lập để đo lường trữ lượng thực tế. Giải trình này không được công bố cho đối tượng sử dụng hoặc;
 
 D2 Doanh nghiệp kiểm toán trực tiếp đo trữ lượng của một vài công ty.
 
-### **Áp dụng phương pháp tiếp cận*A1 Mỗi công ty đo trữ lượng của mình và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
+###**Áp dụng phương pháp tiếp cận*A1 Mỗi công ty đo trữ lượng của mình và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
 
 Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). Khi xác định liệu có cần áp dụng các quy định về tính độc lập với tất cả các công ty hay không, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không. Doanh nghiệp kiểm toán sẽ xem xét các yếu tố như:
 
@@ -2556,13 +2552,9 @@ Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). K
 
 Ví dụ, công ty 8 chiếm 0,17% tổng trữ lượng, vì vậy lợi ích và mối quan hệ kinh doanh với công ty 8 sẽ làm phát sinh ít nguy cơ hơn so với mối quan hệ tương tự đối với công ty 6, công ty chiếm tới gần 37,5% tổng trữ lượng.
 
-Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).
+Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).***A2 Một tổ chức độc lập đo trữ lượng của các công ty và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
 
-***A2 Một tổ chức độc lập đo trữ lượng của các công ty và cung cấp báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng***
-
-Doanh nghiệp kiểm toán phải độc lập với tổ chức đo trữ lượng và cung cấp các báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng (xem quy định tại đoạn 291.19 Chuẩn mực này). Tổ chức này không chịu trách nhiệm về đối tượng dịch vụ đảm bảo và vì thế, doanh nghiệp kiểm toán phải đánh giá bất kỳ nguy cơ nào mà doanh nghiệp kiểm toán có cơ sở để tin rằng nguy đó có thể phát sinh từ các lợi ích/ mối quan hệ với bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo (đoạn 291.19 Chuẩn mực này). Có nhiều bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo ở trong hợp đồng này (10 công ty). Như đã đề cập ở ví dụ A1 bên trên, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không.
-
-***D1 Mỗi công ty đo trữ lượng của mình và cung cấp cho doanh nghiệp kiểm toán giải trình bằng văn bản rằng công ty đã đo trữ lượng dựa trên các tiêu chí đã được thiết lập để đo lường trữ lượng thực tế. Giải trình này không được công bố cho đối tượng sử dụng***
+Doanh nghiệp kiểm toán phải độc lập với tổ chức đo trữ lượng và cung cấp các báo cáo cho doanh nghiệp kiểm toán và cho đối tượng sử dụng (xem quy định tại đoạn 291.19 Chuẩn mực này). Tổ chức này không chịu trách nhiệm về đối tượng dịch vụ đảm bảo và vì thế, doanh nghiệp kiểm toán phải đánh giá bất kỳ nguy cơ nào mà doanh nghiệp kiểm toán có cơ sở để tin rằng nguy đó có thể phát sinh từ các lợi ích/ mối quan hệ với bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo (đoạn 291.19 Chuẩn mực này). Có nhiều bên chịu trách nhiệm về đối tượng dịch vụ đảm bảo ở trong hợp đồng này (10 công ty). Như đã đề cập ở ví dụ A1 bên trên, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không.***D1 Mỗi công ty đo trữ lượng của mình và cung cấp cho doanh nghiệp kiểm toán giải trình bằng văn bản rằng công ty đã đo trữ lượng dựa trên các tiêu chí đã được thiết lập để đo lường trữ lượng thực tế. Giải trình này không được công bố cho đối tượng sử dụng***
 
 Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). Khi xác định liệu có cần áp dụng các quy định về tính độc lập với tất cả các công ty hay không, doanh nghiệp kiểm toán có thể xem xét liệu lợi ích hoặc mối quan hệ với từng công ty cụ thể có thể làm phát sinh nguy cơ đe dọa tính độc lập vượt quá mức có thể chấp nhận được hay không. Doanh nghiệp sẽ xem xét các yếu tố như:
 
@@ -2572,15 +2564,13 @@ Có nhiều bên chịu trách nhiệm trong hợp đồng này (10 công ty). K
 
 Ví dụ, công ty 8 chiếm 0,17% tổng trữ lượng, vì vậy lợi ích và mối quan hệ kinh doanh với công ty 8 sẽ tạo ra ít nguy cơ hơn so với mối quan hệ tương tự đối với công ty 6, công ty chiếm tới gần 37,5% tổng trữ lượng.
 
-Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).
-
-***D2 Doanh nghiệp kiểm toán trực tiếp đo trữ lượng của một vài công ty***
+Sau khi xác định được các công ty cần áp dụng các yêu cầu về tính độc lập, nhóm thực hiện dịch vụ đảm bảo và doanh nghiệp kiểm toán được yêu cầu phải độc lập với các bên chịu trách nhiệm đó và các bên này sẽ được coi là khách hàng sử dụng dịch vụ đảm bảo (đoạn 291.28 Chuẩn mực này).***D2 Doanh nghiệp kiểm toán trực tiếp đo trữ lượng của một vài công ty***
 
 Áp dụng giống như ví dụ D1 nói trên.
 
-### **PHẦN C**
+###**PHẦN C**
 
-### **ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN CHUYÊN NGHIỆP TRONG DOANH NGHIỆP**
+###**ÁP DỤNG CHO KẾ TOÁN VIÊN, KIỂM TOÁN VIÊN CHUYÊN NGHIỆP TRONG DOANH NGHIỆP**
 
 ## CHƯƠNG 300 - Giới thiệu
 
@@ -2846,7 +2836,7 @@ Bản chất của hoạt động chuyên môn cũng như các lợi ích và m�
 
 350.8 Trường hợp bị sức ép phải đưa ra các đề nghị ưu đãi không phù hợp với chuẩn mực đạo đức nghề nghiệp từ chính nội bộ doanh nghiệp nơi mình làm việc, kế toán viên, kiểm toán viên chuyên nghiệp phải tuân theo các quy định và hướng dẫn liên quan đến việc giải quyết xung đột về đạo đức nghề nghiệp quy định trong Phần A Chuẩn mực này.
 
-### **GIẢI THÍCH THUẬT NGỮ**
+###**GIẢI THÍCH THUẬT NGỮ**
 
 Trong *Chuẩn mực đạo đức nghề nghiệp kế toán, kiểm toán, *các thuật ngữ dưới đây được hiểu như sau:
 

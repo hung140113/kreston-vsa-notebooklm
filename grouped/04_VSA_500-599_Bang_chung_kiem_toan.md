@@ -36,7 +36,7 @@ Chuẩn mực kiểm toán số 500: Bằng chứng kiểm toán
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn các yếu tố cấu thành bằng chứng kiểm toán trong một cuộc kiểm toán báo cáo tài chính, quy định và hướng dẫn trách nhiệm của kiểm toán viên và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”) trong việc thiết kế và thực hiện các thủ tục kiểm toán nhằm thu thập đầy đủ bằng chứng kiểm toán thích hợp để đưa ra các kết luận hợp lý làm cơ sở cho ý kiến kiểm toán.
 
@@ -50,7 +50,7 @@ Chuẩn mực kiểm toán số 500: Bằng chứng kiểm toán
 
 04. Mục tiêu của kiểm toán viên và doanh nghiệp kiểm toán là thiết kế và thực hiện các thủ tục kiểm toán để giúp kiểm toán viên thu thập đầy đủ bằng chứng kiểm toán thích hợp để đưa ra các kết luận hợp lý làm cơ sở cho ý kiến kiểm toán.
 
-## **Giải thích thuật ngữ**
+##**Giải thích thuật ngữ**
 
 05. Trong các chuẩn mực kiểm toán Việt Nam, các thuật ngữ dưới đây được hiểu như sau:
 
@@ -66,9 +66,9 @@ Chuẩn mực kiểm toán số 500: Bằng chứng kiểm toán
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-#### **Bằng chứng kiểm toán đầy đủ và thích hợp **
+####**Bằng chứng kiểm toán đầy đủ và thích hợp **
 
 *06. Kiểm toán viên phải thiết kế và thực hiện các thủ tục kiểm toán phù hợp với từng hoàn cảnh nhằm thu thập đầy đủ bằng chứng kiểm toán thích hợp (xem hướng dẫn tại đoạn A1 - A25 Chuẩn mực này).*
 
@@ -94,7 +94,7 @@ Chuẩn mực kiểm toán số 500: Bằng chứng kiểm toán
 
 10. Khi thiết kế các thử nghiệm kiểm soát và kiểm tra chi tiết, kiểm toán viên phải xác định phương pháp hiệu quả để lựa chọn các phần tử kiểm tra nhằm đạt được mục đích của thủ tục kiểm toán (xem hướng dẫn tại đoạn A52 - A56 Chuẩn mực này).
 
-#### **Tính không nhất quán, hoặc những hoài nghi về độ tin cậy của bằng chứng kiểm toán**
+####**Tính không nhất quán, hoặc những hoài nghi về độ tin cậy của bằng chứng kiểm toán**
 
 11. Kiểm toán viên phải xác định các điều chỉnh hoặc bổ sung cần thiết đối với các thủ tục kiểm toán để giải quyết các vấn đề sau và phải xem xét ảnh hưởng (nếu có) của vấn đề sau đây đến các khía cạnh khác của cuộc kiểm toán (xem hướng dẫn tại đoạn A57 Chuẩn mực này):
 
@@ -106,7 +106,7 @@ Chuẩn mực kiểm toán số 500: Bằng chứng kiểm toán
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200 .*
 
-#### **Bằng chứng kiểm toán đầy đủ và thích hợp **(hướng dẫn đoạn 06 Chuẩn mực này)
+#### **Bằng chứng kiểm toán đầy đủ và thích hợp**(hướng dẫn đoạn 06 Chuẩn mực này)
 
 A1. Bằng chứng kiểm toán rất cần thiết để giúp kiểm toán viên đưa ra ý kiến và lập báo cáo kiểm toán. Bản chất của bằng chứng kiểm toán là mang tính tích lũy và được thu thập chủ yếu từ việc thực hiện các thủ tục kiểm toán trong suốt cuộc kiểm toán. Bằng chứng kiểm toán cũng có thể bao gồm các *tài liệu, *thông tin có được từ các nguồn khác, như từ các cuộc kiểm toán trước (trừ khi kiểm toán viên cho rằng các sự kiện phát sinh từ khi kết thúc cuộc kiểm toán trước có thể làm *tài liệu, *thông tin đó không còn phù hợp với cuộc kiểm toán hiện tại, theo quy định tại đoạn 09 Chuẩn mực kiểm toán Việt Nam số 315) hoặc từ thủ tục kiểm soát chất lượng của doanh nghiệp kiểm toán trong việc xem xét chấp nhận khách hàng. Các ghi chép về kế toán (chứng từ, sổ kế toán…) của đơn vị được kiểm toán là một nguồn bằng chứng kiểm toán chủ yếu và quan trọng, ngoài các nguồn khác từ bên trong và bên ngoài đơn vị. Các *tài liệu, *thông tin được sử dụng làm bằng chứng kiểm toán có thể được lập bởi một chuyên gia do đơn vị được kiểm toán tuyển dụng hoặc thuê. Bằng chứng kiểm toán còn bao gồm *tài liệu, *thông tin hỗ trợ, chứng minh cho cơ sở dẫn liệu của Ban Giám đốc và cả những *tài liệu, *thông tin trái chiều với cơ sở dẫn liệu đó. Ngoài ra, trong một số trường hợp, kiểm toán viên có thể sử dụng sự thiếu *tài liệu, *thông tin như một bằng chứng kiểm toán (ví dụ khi Ban Giám đốc từ chối giải trình các* *vấn đề mà kiểm toán viên yêu cầu).
 
@@ -328,7 +328,7 @@ A50. Việc thu thập bằng chứng kiểm toán về tính chính xác và đ
 
 A51. Trong một số trường hợp, kiểm toán viên có thể dự định sử dụng *tài liệu, *thông tin do đơn vị được kiểm toán cung cấp cho các mục đích kiểm toán khác. Ví dụ, kiểm toán viên có thể dự định sử dụng các tiêu chuẩn đánh giá về hiệu quả hoạt động của đơn vị để thực hiện thủ tục phân tích, hoặc sử dụng *tài liệu, *thông tin do đơn vị tạo ra để giám sát các hoạt động, như báo cáo của kiểm toán viên nội bộ. Trong trường hợp đó, tính thích hợp của bằng chứng kiểm toán được thu thập chịu ảnh hưởng của việc liệu *tài liệu, *thông tin có đủ chính xác hoặc đủ chi tiết cho mục đích kiểm toán hay không. Ví dụ, các tiêu chuẩn đánh giá về hiệu quả hoạt động do Ban Giám đốc đơn vị được kiểm toán sử dụng có thể không đủ chính xác để phát hiện ra các sai sót trọng yếu.
 
-**Lựa chọn phần tử kiểm tra để thu thập bằng chứng kiểm toán **(hướng dẫn đoạn 10 Chuẩn mực này)
+**Lựa chọn phần tử kiểm tra để thu thập bằng chứng kiểm toán**(hướng dẫn đoạn 10 Chuẩn mực này)
 
 A52. Một thử nghiệm hiệu quả sẽ cung cấp bằng chứng kiểm toán thích hợp ở mức độ, mà nếu được sử dụng cùng với các bằng chứng kiểm toán khác thu thập được, sẽ đầy đủ cho mục đích kiểm toán. Khi lựa chọn phần tử để kiểm tra, theo quy định tại đoạn 07 Chuẩn mực này, kiểm toán viên phải xác định tính phù hợp và độ tin cậy của *tài liệu, *thông tin được sử dụng làm bằng chứng kiểm toán; ngoài ra tính hiệu quả cũng là một lưu ý quan trọng khi lựa chọn phần tử để kiểm tra. Các phương pháp mà kiểm toán viên sử dụng để lựa chọn phần tử kiểm tra gồm:
 
@@ -370,8 +370,6 @@ A56. Việc lấy mẫu kiểm toán được thiết kế để giúp đưa ra 
 
 A57. Việc thu thập bằng chứng kiểm toán từ các nguồn khác nhau hoặc có nội dung khác nhau có thể cho thấy một bằng chứng kiểm toán cụ thể không đáng tin cậy, ví dụ khi bằng chứng kiểm toán được thu thập từ nguồn này lại không nhất quán với bằng chứng kiểm toán được thu thập từ nguồn khác. Trường hợp này có thể xảy ra khi các câu trả lời phỏng vấn của Ban Giám đốc, kiểm toán nội bộ và những người khác không nhất quán, hoặc khi câu trả lời phỏng vấn của Ban quản trị được đưa ra để chứng thực cho các câu trả lời phỏng vấn của Ban Giám đốc lại không nhất quán với câu trả lời của Ban Giám đốc. Đoạn 11 Chuẩn mực kiểm toán Việt Nam số 230 đưa ra yêu cầu cụ thể về tài liệu,* *hồ sơ kiểm toán nếu kiểm toán viên phát hiện thông tin không nhất quán với kết luận cuối cùng của kiểm toán viên về một vấn đề quan trọng./.
 
-*
-
 
 
 ---
@@ -396,7 +394,7 @@ Chuẩn mực kiểm toán số 501: Bằng chứng kiểm toán đối với c�
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* trong việc xem xét, thu thập đầy đủ bằng chứng kiểm toán thích hợp đối với các khoản mục và sự kiện đặc biệt, phù hợp với Chuẩn mực kiểm toán Việt Nam số 330, số 500 và các chuẩn mực kiểm toán Việt Nam khác có liên quan, bao gồm hàng tồn kho, các vụ kiện tụng và tranh chấp liên quan đến đơn vị được kiểm toán và các thông tin bộ phận trong một cuộc kiểm toán báo cáo tài chính.
 
@@ -416,9 +414,9 @@ Chuẩn mực kiểm toán số 501: Bằng chứng kiểm toán đối với c�
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu **
+###**Yêu cầu **
 
-### **Hàng tồn kho**
+###**Hàng tồn kho**
 
 04. Trường hợp hàng tồn kho được xác định là trọng yếu đối với báo cáo tài chính thì kiểm toán viên phải thu thập đầy đủ bằng chứng kiểm toán thích hợp về sự hiện hữu và tình trạng của hàng tồn kho bằng cách:
 
@@ -446,7 +444,7 @@ Chuẩn mực kiểm toán số 501: Bằng chứng kiểm toán đối với c�
 
 (b) Tiến hành kiểm tra hoặc thực hiện các thủ tục kiểm toán thích hợp khác tuỳ theo từng trường hợp (xem hướng dẫn tại đoạn A16 Chuẩn mực này).
 
-### **Các vụ kiện tụng và tranh chấp**
+###**Các vụ kiện tụng và tranh chấp**
 
 09. Kiểm toán viên phải thiết kế và thực hiện các thủ tục kiểm toán để xác định các vụ kiện tụng và tranh chấp liên quan đến đơn vị có thể làm phát sinh rủi ro có sai sót trọng yếu, bao gồm (xem hướng dẫn tại đoạn A17 - A19 Chuẩn mực này):
 
@@ -480,7 +478,7 @@ Chuẩn mực kiểm toán số 501: Bằng chứng kiểm toán đối với c�
 
 (b) Thực hiện các thủ tục phân tích hoặc các thủ tục kiểm toán thích hợp khác tùy theo từng trường hợp.
 
-## **III/ HƯỚNG DẪN ÁP DỤNG**
+##**III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
@@ -620,9 +618,7 @@ A24. Trong một số trường hợp nhất định, kiểm toán viên cũng c
 
 Thông thường, các cuộc trao đổi phải có sự đồng ý của Ban Giám đốc đơn vị được kiểm toán và cần có đại diện Ban Giám đốc đơn vị tham dự.
 
-A25. Theo quy định tại đoạn 41 Chuẩn mực kiểm toán Việt Nam số 700, ngày lập báo cáo kiểm toán không được trước ngày mà kiểm toán viên thu thập được đầy đủ bằng chứng kiểm toán thích hợp để làm cơ sở đưa ra ý kiến kiểm toán về báo cáo tài chính. Kiểm toán viên có thể thu thập bằng chứng kiểm toán về tình trạng của các vụ kiện tụng và tranh chấp cho đến ngày lập báo cáo kiểm toán bằng cách phỏng vấn Ban Giám đốc đơn vị được kiểm toán, chuyên gia tư vấn pháp luật trong đơn vị chịu trách nhiệm giải quyết các vấn đề có liên quan. Trong một số trường hợp, kiểm toán viên có thể cần phải được cập nhật thông tin từ chuyên gia tư vấn pháp luật ngoài đơn vị.
-
-**Thông tin bộ phận **(hướng dẫn đoạn 13 Chuẩn mực này)
+A25. Theo quy định tại đoạn 41 Chuẩn mực kiểm toán Việt Nam số 700, ngày lập báo cáo kiểm toán không được trước ngày mà kiểm toán viên thu thập được đầy đủ bằng chứng kiểm toán thích hợp để làm cơ sở đưa ra ý kiến kiểm toán về báo cáo tài chính. Kiểm toán viên có thể thu thập bằng chứng kiểm toán về tình trạng của các vụ kiện tụng và tranh chấp cho đến ngày lập báo cáo kiểm toán bằng cách phỏng vấn Ban Giám đốc đơn vị được kiểm toán, chuyên gia tư vấn pháp luật trong đơn vị chịu trách nhiệm giải quyết các vấn đề có liên quan. Trong một số trường hợp, kiểm toán viên có thể cần phải được cập nhật thông tin từ chuyên gia tư vấn pháp luật ngoài đơn vị.**Thông tin bộ phận **(hướng dẫn đoạn 13 Chuẩn mực này)
 
 A26. Tùy thuộc vào khuôn khổ lập và trình bày báo cáo tài chính được áp dụng, các đơn vị có thể phải hoặc được phép công bố thông tin bộ phận trong báo cáo tài chính. Trách nhiệm của kiểm toán viên là đưa ra ý kiến về báo cáo tài chính xét trên phương diện tổng thể, trong đó có việc trình bày và thuyết minh thông tin bộ phận. Do đó, kiểm toán viên không bắt buộc phải thực hiện các thủ tục kiểm toán cần thiết để đưa ra ý kiến về thông tin bộ phận được trình bày riêng biệt.
 
@@ -637,8 +633,6 @@ A27. Tùy từng trường hợp, khi tìm hiểu về các phương pháp mà B
 (3) Việc phân bổ tài sản và chi phí giữa các bộ phận;
 
 (4) Tính nhất quán với các kỳ trước, và tính đầy đủ của thuyết minh về những điểm không nhất quán./.
-
-*
 
 
 
@@ -712,9 +706,9 @@ Do đó, tuỳ thuộc vào hoàn cảnh cụ thể của cuộc kiểm toán, b
 
 (e) Ngoại lệ: Là phản hồi cho thấy sự khác nhau giữa thông tin cần xác nhận, hoặc thông tin trong sổ kế toán của đơn vị và thông tin do bên xác nhận cung cấp.
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
 ### Thủ tục xác nhận từ bên ngoài
 
@@ -888,9 +882,7 @@ A22. Một số ngoại lệ không cho thấy sai sót. Ví dụ, kiểm toán 
 
 **Xác nhận dạng phủ định** (hướng dẫn đoạn 15 Chuẩn mực này)
 
-A23. Việc không nhận được phản hồi cho thư xác nhận dạng phủ định không phải là bằng chứng rõ ràng rằng bên xác nhận đã nhận được thư xác nhận hoặc sự chính xác của thông tin trong thư xác nhận đã được xác minh. Do đó, việc bên xác nhận không phúc đáp lại thư xác nhận dạng phủ định cung cấp bằng chứng kiểm toán có sức thuyết phục thấp hơn nhiều so với việc nhận được phản hồi cho thư xác nhận dạng khẳng định. Các bên xác nhận cũng có thể sẵn lòng phúc đáp hơn để bày tỏ sự không đồng ý với nội dung của thư xác nhận khi thông tin trong thư xác nhận không có lợi cho họ, và ngược lại. Ví dụ, chủ tài khoản tiền gửi ngân hàng có thể sẵn lòng phúc đáp hơn nếu họ cho rằng số dư trong tài khoản của họ bị ghi thấp hơn trong thư xác nhận, nhưng có thể không muốn phúc đáp nếu số dư của họ được ghi cao hơn trong thư xác nhận. Vì vậy, việc gửi thư xác nhận dạng phủ định cho chủ tài khoản tiền gửi ngân hàng sẽ là thủ tục hữu hiệu khi xem xét liệu số dư tài khoản có thể bị ghi thấp hơn hay không nhưng có thể không hữu hiệu nếu kiểm toán viên muốn tìm bằng chứng liên quan cho việc số dư bị ghi tăng.
-
-**Đánh giá bằng chứng thu thập được **(hướng dẫn đoạn 16 Chuẩn mực này)
+A23. Việc không nhận được phản hồi cho thư xác nhận dạng phủ định không phải là bằng chứng rõ ràng rằng bên xác nhận đã nhận được thư xác nhận hoặc sự chính xác của thông tin trong thư xác nhận đã được xác minh. Do đó, việc bên xác nhận không phúc đáp lại thư xác nhận dạng phủ định cung cấp bằng chứng kiểm toán có sức thuyết phục thấp hơn nhiều so với việc nhận được phản hồi cho thư xác nhận dạng khẳng định. Các bên xác nhận cũng có thể sẵn lòng phúc đáp hơn để bày tỏ sự không đồng ý với nội dung của thư xác nhận khi thông tin trong thư xác nhận không có lợi cho họ, và ngược lại. Ví dụ, chủ tài khoản tiền gửi ngân hàng có thể sẵn lòng phúc đáp hơn nếu họ cho rằng số dư trong tài khoản của họ bị ghi thấp hơn trong thư xác nhận, nhưng có thể không muốn phúc đáp nếu số dư của họ được ghi cao hơn trong thư xác nhận. Vì vậy, việc gửi thư xác nhận dạng phủ định cho chủ tài khoản tiền gửi ngân hàng sẽ là thủ tục hữu hiệu khi xem xét liệu số dư tài khoản có thể bị ghi thấp hơn hay không nhưng có thể không hữu hiệu nếu kiểm toán viên muốn tìm bằng chứng liên quan cho việc số dư bị ghi tăng.**Đánh giá bằng chứng thu thập được **(hướng dẫn đoạn 16 Chuẩn mực này)
 
 A24. Khi đánh giá kết quả của từng thư xác nhận từ bên ngoài, kiểm toán viên có thể phân loại các kết quả như sau:
 
@@ -903,8 +895,6 @@ A24. Khi đánh giá kết quả của từng thư xác nhận từ bên ngoài,
 (d) Phản hồi cho thấy có ngoại lệ.
 
 A25. Theo quy định tại đoạn 26 - 27 Chuẩn mực kiểm toán Việt Nam số 330, khi xem xét các thủ tục kiểm toán khác mà kiểm toán viên có thể đã thực hiện, đánh giá của kiểm toán viên có thể giúp kiểm toán viên kết luận liệu đã thu thập được đầy đủ bằng chứng kiểm toán thích hợp chưa hay cần thu thập thêm các bằng chứng kiểm toán khác./.
-
-*
 
 
 
@@ -930,7 +920,7 @@ Chuẩn mực kiểm toán số 510: Kiểm toán năm đầu tiên - Số dư �
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán* (*sau đây gọi là “kiểm toán viên”*) liên quan đến số dư đầu kỳ trong cuộc kiểm toán năm đầu tiên. Ngoài các số liệu trong báo cáo tài chính, số dư đầu kỳ cũng bao gồm những vấn đề cần phải thuyết minh đã tồn tại vào thời điểm đầu kỳ, như các khoản tài sản, nợ tiềm tàng và các cam kết. Khi báo cáo tài chính có thông tin so sánh, các quy định và hướng dẫn của Chuẩn mực kiểm toán Việt Nam số 710 cũng được áp dụng. Chuẩn mực kiểm toán Việt Nam số 300 quy định và hướng dẫn bổ sung về các hoạt động trước khi bắt đầu cuộc kiểm toán năm đầu tiên.
 
@@ -960,11 +950,11 @@ Chuẩn mực kiểm toán số 510: Kiểm toán năm đầu tiên - Số dư �
 
 (c) Kiểm toán viên tiền nhiệm: Là kiểm toán viên của doanh nghiệp kiểm toán khác đã thực hiện kiểm toán báo cáo tài chính của đơn vị được kiểm toán trong kỳ trước đó và đã được thay thế bằng kiểm toán viên hiện tại.
 
-## **II/ NỘI DUNG CHUẨN MỰC **
+##**II/ NỘI DUNG CHUẨN MỰC **
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Các thủ tục kiểm toán**
+###**Các thủ tục kiểm toán**
 
 *Số dư đầu kỳ*
 
@@ -1016,7 +1006,7 @@ Chuẩn mực kiểm toán số 510: Kiểm toán năm đầu tiên - Số dư �
 
 ## **III/ HƯỚNG DẪN ÁP DỤNG*Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.***
 
-### **Các thủ tục kiểm toán**
+###**Các thủ tục kiểm toán**
 
 *Lưu ý khi kiểm toán các đơn vị trong lĩnh vực công *(hướng dẫn đoạn 06 Chuẩn mực này)
 
@@ -1070,99 +1060,65 @@ A9. Trong một số trường hợp, vấn đề dẫn đến ý kiến kiểm 
 
 (Hướng dẫn đoạn A8 Chuẩn mực này)
 
-### **VÍ DỤ VỀ BÁO CÁO KIỂM TOÁN ĐƯA RA Ý KIẾN KHÔNG PHẢI LÀ Ý KIẾN CHẤP NHẬN TOÀN PHẦNVí dụ 1:Ví dụ minh họa cho đoạn A8(a) Chuẩn mực này, áp dụng cho trường hợp sau:(1) Kiểm toán viên không chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu kỳ và không thể thu thập đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ; (2) Ảnh hưởng của việc không thu thập được đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ được coi là trọng yếu nhưng không lan tỏa đối với kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ của đơn vị được kiểm toán;(3) Tình hình tài chính cuối kỳ được phản ánh trung thực và hợp lý;(4) Trong một số trường hợp, pháp luật và các quy định không cho phép kiểm toán viên đưa ra ý kiến không phải là ý kiến chấp nhận toàn phần về kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ và ý kiến chấp nhận toàn phần về tình hình tài chính.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
+###**VÍ DỤ VỀ BÁO CÁO KIỂM TOÁN ĐƯA RA Ý KIẾN KHÔNG PHẢI LÀ Ý KIẾN CHẤP NHẬN TOÀN PHẦNVí dụ 1:Ví dụ minh họa cho đoạn A8(a) Chuẩn mực này, áp dụng cho trường hợp sau:(1) Kiểm toán viên không chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu kỳ và không thể thu thập đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ; (2) Ảnh hưởng của việc không thu thập được đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ được coi là trọng yếu nhưng không lan tỏa đối với kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ của đơn vị được kiểm toán;(3) Tình hình tài chính cuối kỳ được phản ánh trung thực và hợp lý;(4) Trong một số trường hợp, pháp luật và các quy định không cho phép kiểm toán viên đưa ra ý kiến không phải là ý kiến chấp nhận toàn phần về kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ và ý kiến chấp nhận toàn phần về tình hình tài chính.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
-
-**Báo cáo kiểm toán về báo cáo tài chính**
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]**Báo cáo kiểm toán về báo cáo tài chính**
 
 Chúng tôi đã kiểm toán báo cáo tài chính kèm theo của Công ty ABC, *được lập ngày……., từ trang...đến trang....,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính.
 
 ***Trách nhiệm của Ban Giám đốc***
 
-Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính của Công ty theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-***Trách nhiệm của Kiểm toán viên ***
+Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính của Công ty theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.***Trách nhiệm của Kiểm toán viên ***
 
 Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính dựa trên kết quả của cuộc kiểm toán. Chúng tôi đã tiến hành kiểm toán theo các chuẩn mực kiểm toán Việt Nam. Các chuẩn mực này yêu cầu chúng tôi tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp, lập kế hoạch và thực hiện việc kiểm toán để đạt được sự đảm bảo hợp lý về việc liệu báo cáo tài chính của Công ty có còn sai sót trọng yếu hay không.
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về hiệu quả của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán ngoại trừ của chúng tôi.
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán ngoại trừ của chúng tôi.***Cơ sở của ý kiến kiểm toán ngoại trừ ***
 
-***Cơ sở của ý kiến kiểm toán ngoại trừ ***
+Chúng tôi được bổ nhiệm kiểm toán báo cáo tài chính năm 20x1 của Công ty ABC vào ngày 30/09/20x1 và do đó chúng tôi đã không được chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu năm. Các thủ tục kiểm toán thay thế cũng không cung cấp cho chúng tôi đầy đủ bằng chứng kiểm toán thích hợp đối với số lượng hàng tồn kho tại ngày 31/12/20x0. Do số dư hàng tồn kho đầu năm có ảnh hưởng đến kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ trong năm của Công ty, chúng tôi không thể xác định liệu có cần điều chỉnh đối với lợi nhuận cho năm tài chính được báo cáo trong Báo cáo kết quả hoạt động kinh doanh và lưu chuyển tiền thuần từ hoạt động kinh doanh trong Báo cáo lưu chuyển tiền tệ hay không.***Ý kiến kiểm toán ngoại trừ***
 
-Chúng tôi được bổ nhiệm kiểm toán báo cáo tài chính năm 20x1 của Công ty ABC vào ngày 30/09/20x1 và do đó chúng tôi đã không được chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu năm. Các thủ tục kiểm toán thay thế cũng không cung cấp cho chúng tôi đầy đủ bằng chứng kiểm toán thích hợp đối với số lượng hàng tồn kho tại ngày 31/12/20x0. Do số dư hàng tồn kho đầu năm có ảnh hưởng đến kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ trong năm của Công ty, chúng tôi không thể xác định liệu có cần điều chỉnh đối với lợi nhuận cho năm tài chính được báo cáo trong Báo cáo kết quả hoạt động kinh doanh và lưu chuyển tiền thuần từ hoạt động kinh doanh trong Báo cáo lưu chuyển tiền tệ hay không.
+Theo ý kiến của chúng tôi, ngoại trừ các ảnh hưởng có thể có của vấn đề nêu trong đoạn “Cơ sở của ý kiến kiểm toán ngoại trừ”, báo cáo tài chính đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty ABC tại ngày 31/12/20x1, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.***Vấn đề khác***
 
-***Ý kiến kiểm toán ngoại trừ***
-
-Theo ý kiến của chúng tôi, ngoại trừ các ảnh hưởng có thể có của vấn đề nêu trong đoạn “Cơ sở của ý kiến kiểm toán ngoại trừ”, báo cáo tài chính đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty ABC tại ngày 31/12/20x1, cũng như kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.
-
-***Vấn đề khác***
-
-Báo cáo tài chính của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x0 đã được doanh nghiệp kiểm toán khác kiểm toán và đưa ra ý kiến chấp nhận toàn phần về báo cáo tài chính đó tại ngày 15/03/20x1.
-
-**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
+Báo cáo tài chính của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x0 đã được doanh nghiệp kiểm toán khác kiểm toán và đưa ra ý kiến chấp nhận toàn phần về báo cáo tài chính đó tại ngày 15/03/20x1.**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
 
 [Hình thức và nội dung của mục này của báo cáo kiểm toán sẽ thay đổi tùy thuộc vào các trách nhiệm báo cáo khác của kiểm toán viên.]
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |  |
+|**Công ty kiểm toán XYZ** |  |  |
 | --- | --- | --- |
-| Tổng Giám đốc *(Họ và tên, chữ ký, đóng dấu)*Số Giấy CN ĐKHN kiểm toán:…(Họ và tên, chữ ký)  | Kiểm toán viên * (Họ và tên, chữ ký)*Số Giấy CN ĐKHN kiểm toán:…** |  |
+| Tổng Giám đốc *(Họ và tên, chữ ký, đóng dấu)*Số Giấy CN ĐKHN kiểm toán:…(Họ và tên, chữ ký)  | Kiểm toán viên * (Họ và tên, chữ ký)*Số Giấy CN ĐKHN kiểm toán:…** |  |**Ví dụ 2:Ví dụ minh họa cho đoạn A8(b) Chuẩn mực này, áp dụng cho trường hợp sau:(1) Kiểm toán viên không chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu kỳ và không thể thu thập đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ;(2) Ảnh hưởng của việc không thu thập được đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ được coi là trọng yếu nhưng không lan tỏa đối với kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ của đơn vị được kiểm toán;(3) Tình hình tài chính cuối kỳ được phản ánh trung thực và hợp lý;(4) Ý kiến kiểm toán ngoại trừ về kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ và ý kiến chấp nhận toàn phần về tình hình tài chính được coi là thích hợp trong hoàn cảnh cụ thể.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
 
-**Ví dụ 2:Ví dụ minh họa cho đoạn A8(b) Chuẩn mực này, áp dụng cho trường hợp sau:(1) Kiểm toán viên không chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu kỳ và không thể thu thập đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ;(2) Ảnh hưởng của việc không thu thập được đầy đủ bằng chứng kiểm toán thích hợp liên quan đến số dư hàng tồn kho đầu kỳ được coi là trọng yếu nhưng không lan tỏa đối với kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ của đơn vị được kiểm toán;(3) Tình hình tài chính cuối kỳ được phản ánh trung thực và hợp lý;(4) Ý kiến kiểm toán ngoại trừ về kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ và ý kiến chấp nhận toàn phần về tình hình tài chính được coi là thích hợp trong hoàn cảnh cụ thể.Công ty kiểm toán XYZĐịa chỉ, điện thoại, fax...**
-
-Số: ... /20x2
-
-**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]
-
-**Báo cáo kiểm toán về báo cáo tài chính**
+Số: ... /20x2**BÁO CÁO KIỂM TOÁN ĐỘC LẬP*Kính gửi:*** [Người nhận báo cáo kiểm toán]**Báo cáo kiểm toán về báo cáo tài chính**
 
 Chúng tôi đã kiểm toán báo cáo tài chính kèm theo của Công ty ABC*, được lập ngày…, từ trang...đến trang...,* bao gồm Bảng cân đối kế toán tại ngày 31/12/20x1, Báo cáo kết quả hoạt động kinh doanh, Báo cáo thay đổi vốn chủ sở hữu (nếu có), Báo cáo lưu chuyển tiền tệ cho năm tài chính kết thúc cùng ngày, và Bản thuyết minh báo cáo tài chính.
 
 ***Trách nhiệm của Ban Giám đốc***
 
-Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính của Công ty theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.
-
-***Trách nhiệm của Kiểm toán viên ***
+Ban Giám đốc Công ty chịu trách nhiệm về việc lập và trình bày trung thực và hợp lý báo cáo tài chính của Công ty theo các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính và chịu trách nhiệm về kiểm soát nội bộ mà Ban Giám đốc xác định là cần thiết để đảm bảo cho việc lập và trình bày báo cáo tài chính không có sai sót trọng yếu do gian lận hoặc nhầm lẫn.***Trách nhiệm của Kiểm toán viên ***
 
 Trách nhiệm của chúng tôi là đưa ra ý kiến về báo cáo tài chính dựa trên kết quả của cuộc kiểm toán. Chúng tôi đã tiến hành kiểm toán theo các chuẩn mực kiểm toán Việt Nam. Các chuẩn mực này yêu cầu chúng tôi tuân thủ chuẩn mực và các quy định về đạo đức nghề nghiệp, lập kế hoạch và thực hiện việc kiểm toán để đạt được sự đảm bảo hợp lý về việc liệu báo cáo tài chính của Công ty có còn sai sót trọng yếu hay không.
 
 Công việc kiểm toán bao gồm thực hiện các thủ tục nhằm thu thập các bằng chứng kiểm toán về các số liệu và thuyết minh trên báo cáo tài chính. Các thủ tục kiểm toán được lựa chọn dựa trên xét đoán của kiểm toán viên, bao gồm đánh giá rủi ro có sai sót trọng yếu trong báo cáo tài chính do gian lận hoặc nhầm lẫn. Khi thực hiện đánh giá các rủi ro này, kiểm toán viên xem xét kiểm soát nội bộ của Công ty liên quan đến việc lập và trình bày báo cáo tài chính trung thực, hợp lý nhằm thiết kế các thủ tục kiểm toán phù hợp với tình hình thực tế, tuy nhiên không nhằm mục đích đưa ra ý kiến về hiệu quả của kiểm soát nội bộ của Công ty. Công việc kiểm toán cũng bao gồm đánh giá tính thích hợp của các chính sách kế toán được áp dụng và tính hợp lý của các ước tính kế toán của Ban Giám đốc cũng như đánh giá việc trình bày tổng thể báo cáo tài chính.
 
-Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán chấp nhận toàn phần về tình hình tài chính và ý kiến kiểm toán ngoại trừ về kết quả hoạt động kinh doanh và lưu chuyển tiền tệ của chúng tôi.
+Chúng tôi tin tưởng rằng các bằng chứng kiểm toán mà chúng tôi đã thu thập được là đầy đủ và thích hợp làm cơ sở cho ý kiến kiểm toán chấp nhận toàn phần về tình hình tài chính và ý kiến kiểm toán ngoại trừ về kết quả hoạt động kinh doanh và lưu chuyển tiền tệ của chúng tôi.***Cơ sở của **ý kiến kiểm toán ngoại trừ**về kết quả hoạt động kinh doanh và lưu chuyển tiền tệ***
 
-***Cơ sở của **ý kiến kiểm toán ngoại trừ **về kết quả hoạt động kinh doanh và lưu chuyển tiền tệ***
+Chúng tôi được bổ nhiệm kiểm toán báo cáo tài chính năm 20x1 của Công ty ABC vào ngày 30/09/20x1 và do đó chúng tôi đã không được chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu năm. Các thủ tục kiểm toán thay thế cũng không cung cấp cho chúng tôi đầy đủ bằng chứng kiểm toán thích hợp đối với số lượng hàng tồn kho tại ngày 31/12/20x0. Do số dư hàng tồn kho đầu năm có ảnh hưởng đến kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ trong năm của Công ty, chúng tôi không thể xác định liệu có cần điều chỉnh đối với lợi nhuận cho năm tài chính được báo cáo trong Báo cáo kết quả hoạt động kinh doanh và lưu chuyển tiền thuần từ hoạt động kinh doanh trong Báo cáo lưu chuyển tiền tệ hay không.***Ý kiến **kiểm toán ngoại trừ**về kết quả hoạt động kinh doanh và lưu chuyển tiền tệ***
 
-Chúng tôi được bổ nhiệm kiểm toán báo cáo tài chính năm 20x1 của Công ty ABC vào ngày 30/09/20x1 và do đó chúng tôi đã không được chứng kiến việc kiểm kê thực tế hàng tồn kho tại thời điểm đầu năm. Các thủ tục kiểm toán thay thế cũng không cung cấp cho chúng tôi đầy đủ bằng chứng kiểm toán thích hợp đối với số lượng hàng tồn kho tại ngày 31/12/20x0. Do số dư hàng tồn kho đầu năm có ảnh hưởng đến kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ trong năm của Công ty, chúng tôi không thể xác định liệu có cần điều chỉnh đối với lợi nhuận cho năm tài chính được báo cáo trong Báo cáo kết quả hoạt động kinh doanh và lưu chuyển tiền thuần từ hoạt động kinh doanh trong Báo cáo lưu chuyển tiền tệ hay không.
+Theo ý kiến của chúng tôi, ngoại trừ các ảnh hưởng có thể có của vấn đề nêu trong đoạn “Cơ sở của ý kiến kiểm toán ngoại trừ”, Báo cáo kết quả hoạt động kinh doanh và Báo cáo lưu chuyển tiền tệ đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.***Ý kiến chấp nhận toàn phần về tình hình tài chính***
 
-***Ý kiến **kiểm toán ngoại trừ **về kết quả hoạt động kinh doanh và lưu chuyển tiền tệ***
+Theo ý kiến của chúng tôi, Bảng cân đối kế toán đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty ABC tại ngày 31/12/20x1, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.***Vấn đề khác***
 
-Theo ý kiến của chúng tôi, ngoại trừ các ảnh hưởng có thể có của vấn đề nêu trong đoạn “Cơ sở của ý kiến kiểm toán ngoại trừ”, Báo cáo kết quả hoạt động kinh doanh và Báo cáo lưu chuyển tiền tệ đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu kết quả hoạt động kinh doanh và tình hình lưu chuyển tiền tệ cho năm tài chính kết thúc ngày 31/12/20x1 của Công ty ABC, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.
-
-***Ý kiến chấp nhận toàn phần về tình hình tài chính***
-
-Theo ý kiến của chúng tôi, Bảng cân đối kế toán đã phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu tình hình tài chính của Công ty ABC tại ngày 31/12/20x1, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính.
-
-***Vấn đề khác***
-
-Báo cáo tài chính của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x0 đã được một doanh nghiệp kiểm toán khác kiểm toán và đưa ra ý kiến chấp nhận toàn phần về báo cáo tài chính đó tại ngày 15/03/20x1.
-
-**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
+Báo cáo tài chính của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x0 đã được một doanh nghiệp kiểm toán khác kiểm toán và đưa ra ý kiến chấp nhận toàn phần về báo cáo tài chính đó tại ngày 15/03/20x1.**Báo cáo về các yêu cầu khác của pháp luật và các quy định **
 
 [Hình thức và nội dung của mục này của báo cáo kiểm toán sẽ thay đổi tùy thuộc vào các trách nhiệm báo cáo khác của kiểm toán viên.]
 
 [(Hà Nội), ngày...tháng...năm...]
 
-| **Công ty kiểm toán XYZ** |  |
+|**Công ty kiểm toán XYZ** |  |
 | --- | --- |
 | Tổng Giám đốc *(Họ và tên, chữ ký, đóng dấu)*Số Giấy CN ĐKHN kiểm toán:…(Họ và tên, chữ ký)  | Kiểm toán viên * (Họ và tên, chữ ký)*Số Giấy CN ĐKHN kiểm toán:… |
-
-*
 
 
 
@@ -1188,7 +1144,7 @@ Chuẩn mực kiểm toán số 520: Thủ tục phân tích
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* trong việc sử dụng thủ tục phân tích như các thử nghiệm cơ bản (“thủ tục phân tích cơ bản”). Chuẩn mực này cũng quy định và hướng dẫn trách nhiệm của kiểm toán viên trong việc thực hiện các thủ tục phân tích vào giai đoạn gần kết thúc cuộc kiểm toán để giúp kiểm toán viên hình thành kết luận tổng thể về báo cáo tài chính. Đoạn 06(b) Chuẩn mực kiểm toán Việt Nam số 315 quy định kiểm toán viên sử dụng thủ tục phân tích để đánh giá rủi ro. Đoạn 06 và 18 Chuẩn mực kiểm toán Việt Nam số 330 quy định và hướng dẫn nội dung, lịch trình và phạm vi các thủ tục kiểm toán để xử lý các rủi ro đã đánh giá; các thủ tục kiểm toán này có thể bao gồm các thủ tục phân tích cơ bản.
 
@@ -1210,9 +1166,9 @@ Giải thích thuật ngữ
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-## **Yêu cầu**
+##**Yêu cầu**
 
-## **Thủ tục phân tích cơ bản**
+##**Thủ tục phân tích cơ bản**
 
 05. Khi thiết kế và thực hiện các thủ tục phân tích cơ bản một cách độc lập hoặc kết hợp với kiểm tra chi tiết như là các thử nghiệm cơ bản theo đoạn 18 Chuẩn mực kiểm toán Việt Nam số 330, kiểm toán viên phải (xem hướng dẫn tại đoạn A4 - A5 Chuẩn mực này):
 
@@ -1224,11 +1180,11 @@ Giải thích thuật ngữ
 
 (d) Xác định giá trị của bất kỳ chênh lệch nào có thể chấp nhận được giữa số liệu đơn vị đã ghi nhận và giá trị dự tính mà không cần điều tra thêm như quy định tại đoạn 07 (xem hướng dẫn tại đoạn A16 Chuẩn mực này).
 
-## **Các thủ tục phân tích hỗ trợ khi hình thành kết luận tổng thể **
+##**Các thủ tục phân tích hỗ trợ khi hình thành kết luận tổng thể **
 
 06. Kiểm toán viên phải thiết kế và thực hiện các thủ tục phân tích vào giai đoạn gần kết thúc cuộc kiểm toán để giúp hình thành kết luận tổng thể về việc liệu báo cáo tài chính có nhất quán với hiểu biết của kiểm toán viên về đơn vị được kiểm toán hay không (xem hướng dẫn tại đoạn A17 - A19 Chuẩn mực này).
 
-## **Điều tra kết quả của các thủ tục phân tích **
+##**Điều tra kết quả của các thủ tục phân tích **
 
 07. Nếu việc thực hiện các thủ tục phân tích theo quy định của Chuẩn mực này giúp kiểm toán viên phát hiện được các biến động hoặc các mối quan hệ không nhất quán với các thông tin liên quan khác hoặc có chênh lệch đáng kể so với các giá trị dự tính, kiểm toán viên phải điều tra những khác biệt này bằng cách:
 
@@ -1258,7 +1214,7 @@ A2. Các thủ tục phân tích cũng bao gồm việc xem xét các mối quan
 
 A3. Kiểm toán viên có thể sử dụng nhiều phương pháp khác nhau để thực hiện các thủ tục phân tích, từ việc so sánh đơn giản đến các phân tích phức tạp đòi hỏi phải sử dụng các kỹ thuật thống kê tiên tiến. Các thủ tục phân tích có thể được áp dụng cho báo cáo tài chính hợp nhất, các bộ phận cấu thành hoặc các yếu tố riêng lẻ của thông tin.
 
-## **Thủ tục phân tích cơ bản **(hướng dẫn đoạn 05 Chuẩn mực này)
+## **Thủ tục phân tích cơ bản**(hướng dẫn đoạn 05 Chuẩn mực này)
 
 A4. Các thử nghiệm cơ bản mà kiểm toán viên thực hiện ở cấp độ cơ sở dẫn liệu có thể là kiểm tra chi tiết, thủ tục phân tích cơ bản, hoặc kết hợp cả hai. Việc quyết định thực hiện thủ tục kiểm toán nào, kể cả quyết định có sử dụng thủ tục phân tích cơ bản hay không, tùy thuộc vào xét đoán của kiểm toán viên về hiệu quả và hiệu suất của các thủ tục kiểm toán có thể áp dụng để giảm rủi ro kiểm toán ở cấp độ cơ sở dẫn liệu xuống một mức thấp có thể chấp nhận được.
 
@@ -1310,7 +1266,7 @@ A15. Khi đánh giá về việc liệu dự tính được đưa ra có đủ c
 
 A16. Việc kiểm toán viên xác định giá trị chênh lệch có thể chấp nhận được so với dự tính mà không cần điều tra thêm bị ảnh hưởng bởi mức trọng yếu (đoạn A13 Chuẩn mực kiểm toán Việt Nam số 320) và tính nhất quán với mức độ đảm bảo mong muốn, trong đó có tính đến khả năng một sai sót, khi xét riêng lẻ hoặc kết hợp với các sai sót khác, có thể làm cho báo cáo tài chính chứa đựng sai sót trọng yếu. Đoạn 07(b) Chuẩn mực kiểm toán Việt Nam số 330 quy định mức độ rủi ro được kiểm toán viên đánh giá càng cao thì càng phải thu thập bằng chứng kiểm toán thuyết phục hơn. Theo đó, khi mức độ rủi ro được đánh giá tăng lên, giá trị chênh lệch có thể coi là chấp nhận được mà không cần điều tra thêm sẽ giảm xuống nhằm thu được bằng chứng có mức độ thuyết phục mong muốn (xem thêm đoạn A19 Chuẩn mực kiểm toán Việt Nam số 330).
 
-## **Các thủ tục phân tích hỗ trợ khi hình thành kết luận tổng thể **(hướng dẫn đoạn 06 Chuẩn mực này)
+## **Các thủ tục phân tích hỗ trợ khi hình thành kết luận tổng thể**(hướng dẫn đoạn 06 Chuẩn mực này)
 
 A17. Kiểm toán viên sử dụng các kết luận rút ra từ kết quả của các thủ tục phân tích đã thiết kế và thực hiện theo quy định tại đoạn 06 Chuẩn mực này để chứng thực cho các kết luận đã hình thành trong quá trình kiểm toán các bộ phận hoặc yếu tố riêng lẻ của báo cáo tài chính. Việc này giúp kiểm toán viên rút ra các kết luận hợp lý làm cơ sở hình thành ý kiến kiểm toán.
 
@@ -1318,13 +1274,11 @@ A18. Kết quả của các thủ tục phân tích đó có thể giúp kiểm 
 
 A19. Các thủ tục phân tích được thực hiện theo quy định tại đoạn 06 Chuẩn mực này có thể tương tự với các thủ tục phân tích được sử dụng để đánh giá rủi ro.
 
-## **Điều tra kết quả của các thủ tục phân tích **(hướng dẫn đoạn 07 Chuẩn mực này)
+## **Điều tra kết quả của các thủ tục phân tích**(hướng dẫn đoạn 07 Chuẩn mực này)
 
 A20. Kiểm toán viên có thể thu thập bằng chứng kiểm toán liên quan đến các câu trả lời phỏng vấn của Ban Giám đốc bằng cách đánh giá các câu trả lời đó, trong đó vận dụng hiểu biết của kiểm toán viên về đơn vị được kiểm toán và môi trường của đơn vị, và kết hợp với các bằng chứng kiểm toán khác đã thu thập được trong quá trình kiểm toán.
 
 A21. Kiểm toán viên có thể cần thực hiện các thủ tục kiểm toán khác trong trường hợp Ban Giám đốc không thể giải thích được, hoặc giải thích đó khi kết hợp với những bằng chứng kiểm toán khác liên quan đến câu trả lời phỏng vấn của Ban Giám đốc, được coi là không thỏa đáng./.
-
-*
 
 
 
@@ -1350,7 +1304,7 @@ Chuẩn mực kiểm toán số 530: Lấy mẫu kiểm toán
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Chuẩn mực kiểm toán này áp dụng khi kiểm toán viên quyết định dùng phương pháp lấy mẫu kiểm toán khi thực hiện các thủ tục kiểm toán. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán *(*sau đây gọi là“kiểm toán viên”*) trong việc lấy mẫu theo phương pháp thống kê và phi thống kê khi thiết kế và lựa chọn mẫu kiểm toán, thực hiện thử nghiệm kiểm soát và kiểm tra chi tiết, và đánh giá các kết quả thu được từ kiểm tra mẫu.
 
@@ -1364,7 +1318,7 @@ Chuẩn mực kiểm toán số 530: Lấy mẫu kiểm toán
 
 04. Mục tiêu của kiểm toán viên khi sử dụng phương pháp lấy mẫu kiểm toán là cung cấp cơ sở hợp lý để kiểm toán viên đưa ra kết luận về tổng thể được lấy mẫu.
 
-### **Giải thích thuật ngữ**
+###**Giải thích thuật ngữ**
 
 05. Trong các chuẩn mực kiểm toán Việt Nam, các thuật ngữ dưới đây được hiểu như sau:
 
@@ -1398,9 +1352,9 @@ Một phương pháp lấy mẫu không có đặc điểm (i) và (ii) nêu tr�
 
 (j) Tỷ lệ sai lệch có thể bỏ qua: Là một tỷ lệ sai lệch được kiểm toán viên đặt ra đối với các thủ tục kiểm soát nội bộ mà dựa vào đó kiểm toán viên mong muốn đạt được mức độ đảm bảo hợp lý rằng tỷ lệ sai lệch thực tế của tổng thể không vượt quá tỷ lệ sai lệch đặt ra.
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
 Thiết kế mẫu, cỡ mẫu và lựa chọn phần tử kiểm tra
 
@@ -1436,11 +1390,11 @@ Dự tính sai sót
 
 (b) Liệu việc lấy mẫu kiểm toán có cung cấp đủ cơ sở hợp lý cho các kết luận về tổng thể đã được kiểm tra hay không (xem hướng dẫn tại đoạn A23 Chuẩn mực này).
 
-## **III/ HƯỚNG DẪN ÁP DỤNG
+##**III/ HƯỚNG DẪN ÁP DỤNG
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200. *
 
-### **Các thuật ngữ **
+### **Các thuật ngữ**
 
 *Rủi ro ngoài lấy mẫu *(hướng dẫn đoạn 05(d) Chuẩn mực này)
 
@@ -1480,29 +1434,21 @@ A11. Cỡ mẫu có thể được xác định thông qua các tính toán th�
 
 A12. Theo phương pháp lấy mẫu thống kê, các phần tử được lựa chọn vào mẫu một cách ngẫu nhiên để mỗi đơn vị lấy mẫu có một xác suất được lựa chọn xác định. Theo phương pháp lấy mẫu phi thống kê, kiểm toán viên sử dụng xét đoán chuyên môn để lựa chọn các phần tử của mẫu. Do mục tiêu của việc lấy mẫu là nhằm cung cấp cơ sở hợp lý cho kiểm toán viên đưa ra kết luận về tổng thể được lấy mẫu nên kiểm toán viên cần lựa chọn một mẫu đại diện bao gồm các phần tử mang đặc điểm tiêu biểu của tổng thể, để tránh sự thiên lệch.
 
-A13. Các phương pháp chủ yếu để chọn mẫu là lựa chọn ngẫu nhiên, lựa chọn theo hệ thống và lựa chọn bất kỳ. Các phương pháp này sẽ được đề cập chi tiết hơn ở Phụ lục 04 của Chuẩn mực này.
-
-**Thực hiện các thủ tục kiểm toán **(hướng dẫn đoạn 10 - 11 Chuẩn mực này)
+A13. Các phương pháp chủ yếu để chọn mẫu là lựa chọn ngẫu nhiên, lựa chọn theo hệ thống và lựa chọn bất kỳ. Các phương pháp này sẽ được đề cập chi tiết hơn ở Phụ lục 04 của Chuẩn mực này.**Thực hiện các thủ tục kiểm toán **(hướng dẫn đoạn 10 - 11 Chuẩn mực này)
 
 A14. Ví dụ về trường hợp cần thực hiện thủ tục kiểm toán đối với phần tử thay thế là khi kiểm toán viên chọn phải một séc không có hiệu lực khi kiểm tra bằng chứng về thủ tục xét duyệt thanh toán. Nếu kiểm toán viên nhận thấy séc không có hiệu lực này là hợp lý thì trường hợp này không được xem là sai lệch và kiểm toán viên cần chọn một séc khác để kiểm tra.
 
 A15. Ví dụ về trường hợp kiểm toán viên không thể áp dụng thủ tục kiểm toán được thiết kế cho một phần tử được lựa chọn là khi các hồ sơ, tài liệu liên quan đến phần tử đó bị mất.
 
-A16. Ví dụ về một thủ tục thay thế thích hợp như trong trường hợp không nhận được hồi âm thư xác nhận các khoản phải thu, kiểm toán viên có thể kiểm tra khoản tiền thu được sau ngày khoá sổ kế toán lập báo cáo tài chính cùng với bằng chứng về nguồn gốc và mục đích thanh toán của các khoản tiền đó.
+A16. Ví dụ về một thủ tục thay thế thích hợp như trong trường hợp không nhận được hồi âm thư xác nhận các khoản phải thu, kiểm toán viên có thể kiểm tra khoản tiền thu được sau ngày khoá sổ kế toán lập báo cáo tài chính cùng với bằng chứng về nguồn gốc và mục đích thanh toán của các khoản tiền đó.**Bản chất và nguyên nhân của sai lệch và sai sót **(hướng dẫn đoạn 12 Chuẩn mực này)
 
-**Bản chất và nguyên nhân của sai lệch và sai sót **(hướng dẫn đoạn 12 Chuẩn mực này)
-
-A17. Khi phân tích các sai lệch và sai sót đã được phát hiện, kiểm toán viên có thể nhận thấy nhiều sai lệch và sai sót có đặc điểm chung, ví dụ cùng loại giao dịch, cùng địa điểm, cùng chủng loại sản phẩm hoặc cùng một thời kỳ. Trong trường hợp đó, kiểm toán viên có thể xác định tất cả các phần tử trong tổng thể có cùng đặc điểm và mở rộng thủ tục kiểm toán đối với các phần tử đó. Ngoài ra, các sai lệch hay sai sót như vậy có thể là do cố ý và có thể là dấu hiệu của khả năng xảy ra gian lận.
-
-**Dự tính sai sót **(hướng dẫn đoạn 14 Chuẩn mực này)
+A17. Khi phân tích các sai lệch và sai sót đã được phát hiện, kiểm toán viên có thể nhận thấy nhiều sai lệch và sai sót có đặc điểm chung, ví dụ cùng loại giao dịch, cùng địa điểm, cùng chủng loại sản phẩm hoặc cùng một thời kỳ. Trong trường hợp đó, kiểm toán viên có thể xác định tất cả các phần tử trong tổng thể có cùng đặc điểm và mở rộng thủ tục kiểm toán đối với các phần tử đó. Ngoài ra, các sai lệch hay sai sót như vậy có thể là do cố ý và có thể là dấu hiệu của khả năng xảy ra gian lận.**Dự tính sai sót **(hướng dẫn đoạn 14 Chuẩn mực này)
 
 A18. Kiểm toán viên cần dự tính sai sót cho tổng thể để có được đánh giá đầy đủ về phạm vi sai sót. Tuy nhiên, dự tính này có thể chưa đủ để xác định giá trị phải điều chỉnh.
 
 A19. Khi một sai sót được xác định là cá biệt, sai sót đó có thể được loại trừ khi dự tính sai sót trong tổng thể. Tuy nhiên, ảnh hưởng của các sai sót cá biệt nếu không được điều chỉnh vẫn cần được xem xét thêm cùng với dự tính các sai sót không cá biệt.
 
-A20. Đối với thử nghiệm kiểm soát, kiểm toán viên không cần phải dự tính rõ ràng về các sai lệch vì tỷ lệ sai lệch của mẫu cũng là tỷ lệ sai lệch suy rộng cho tổng thể. Đoạn 17 Chuẩn mực kiểm toán Việt Nam số 330 đưa ra quy định cho kiểm toán viên khi phát hiện ra các sai lệch trong các kiểm soát mà kiểm toán viên cho rằng đáng tin cậy.
-
-**Đánh giá kết quả lấy mẫu kiểm toán **(hướng dẫn đoạn 15 Chuẩn mực này)
+A20. Đối với thử nghiệm kiểm soát, kiểm toán viên không cần phải dự tính rõ ràng về các sai lệch vì tỷ lệ sai lệch của mẫu cũng là tỷ lệ sai lệch suy rộng cho tổng thể. Đoạn 17 Chuẩn mực kiểm toán Việt Nam số 330 đưa ra quy định cho kiểm toán viên khi phát hiện ra các sai lệch trong các kiểm soát mà kiểm toán viên cho rằng đáng tin cậy.**Đánh giá kết quả lấy mẫu kiểm toán **(hướng dẫn đoạn 15 Chuẩn mực này)
 
 A21. Đối với thử nghiệm kiểm soát, tỷ lệ sai lệch của mẫu cao hơn so với dự tính có thể làm tăng rủi ro có sai sót trọng yếu đã được đánh giá, trừ khi kiểm toán viên thu thập được các bằng chứng kiểm toán khác hỗ trợ cho đánh giá ban đầu. Đối với kiểm tra chi tiết, nếu mức sai sót trong một mẫu cao hơn so với dự tính, kiểm toán viên có thể kết luận rằng một nhóm giao dịch hoặc số dư tài khoản có sai sót trọng yếu, nếu không có các bằng chứng kiểm toán khác chứng minh rằng không tồn tại sai sót trọng yếu nào.
 
@@ -1514,15 +1460,15 @@ A23. Nếu kiểm toán viên kết luận rằng việc lấy mẫu kiểm toá
 
 (2) Điều chỉnh nội dung, lịch trình, phạm vi các thủ tục kiểm toán tiếp theo để có thể đạt được mức độ đảm bảo cần thiết. Ví dụ, trong trường hợp thử nghiệm kiểm soát, kiểm toán viên có thể mở rộng cỡ mẫu, thực hiện một thử nghiệm kiểm soát thay thế hoặc sửa đổi các thử nghiệm cơ bản liên quan.
 
-## **Phụ lục 01**
+##**Phụ lục 01**
 
 (Hướng dẫn đoạn A8 Chuẩn mực này)
 
-### **PHÂN NHÓM HOẶC LỰA CHỌN THIÊN VỀ CÁC PHẦN TỬ CÓ GIÁ TRỊ LỚN **
+###**PHÂN NHÓM HOẶC LỰA CHỌN THIÊN VỀ CÁC PHẦN TỬ CÓ GIÁ TRỊ LỚN **
 
 Khi xem xét các tính chất của tổng thể được lấy mẫu, kiểm toán viên có thể quyết định sử dụng phương pháp phân nhóm hoặc lựa chọn thiên về các phần tử có giá trị lớn. Phụ lục này hướng dẫn kiểm toán viên khi sử dụng kỹ thuật phân nhóm và kỹ thuật lựa chọn thiên về các phần tử có giá trị lớn.
 
-### **Phân nhóm **
+###**Phân nhóm **
 
 1. Hiệu quả của cuộc kiểm toán có thể tăng lên nếu kiểm toán viên phân nhóm một tổng thể bằng cách chia tổng thể thành các nhóm riêng biệt có cùng tính chất. Mục tiêu của việc phân nhóm là làm giảm tính biến động của các phần tử trong mỗi nhóm và do đó cho phép giảm cỡ mẫu mà không làm tăng rủi ro lấy mẫu.
 
@@ -1532,7 +1478,7 @@ Khi xem xét các tính chất của tổng thể được lấy mẫu, kiểm t
 
 4. Nếu một nhóm giao dịch hoặc số dư tài khoản được chia thành các nhóm, sai sót sẽ được dự tính riêng cho từng nhóm. Khi xem xét ảnh hưởng có thể có của các sai sót đối với toàn bộ nhóm giao dịch hoặc số dư tài khoản, kiểm toán viên cần tổng hợp lại các sai sót dự tính cho mỗi nhóm.
 
-### **Lựa chọn thiên về các phần tử có giá trị lớn**
+###**Lựa chọn thiên về các phần tử có giá trị lớn**
 
 5. Khi tiến hành kiểm tra chi tiết, việc xác định đơn vị lấy mẫu là các đơn vị tiền tệ riêng lẻ cấu thành tổng thể sẽ đem lại hiệu quả cao hơn. Sau khi đã lựa chọn các đơn vị tiền tệ cụ thể từ tổng thể, kiểm toán viên có thể kiểm tra các phần tử có chứa các đơn vị tiền tệ đó (ví dụ đối với tổng thể là số dư các khoản phải thu, kiểm toán viên có thể kiểm tra các số dư riêng lẻ trong tổng thể đó). Một lợi ích của phương pháp xác định đơn vị lấy mẫu này là kiểm toán viên sẽ tập trung vào các phần tử có giá trị lớn vì những phần tử này có cơ hội được lựa chọn cao hơn, và có thể thu nhỏ cỡ mẫu. Phương pháp này có thể được sử dụng kết hợp với phương pháp chọn mẫu theo hệ thống (xem Phụ lục 04) và có hiệu quả nhất khi sử dụng phương pháp lựa chọn ngẫu nhiên để chọn các phần tử.
 
@@ -1540,42 +1486,40 @@ Khi xem xét các tính chất của tổng thể được lấy mẫu, kiểm t
 
 (Hướng dẫn đoạn A11 Chuẩn mực này)
 
-### **VÍ DỤ VỀ CÁC YẾU TỐ ẢNH HƯỞNG TỚI CỠ MẪU TRONG THỬ NGHIỆM KIỂM SOÁT**
+###**VÍ DỤ VỀ CÁC YẾU TỐ ẢNH HƯỞNG TỚI CỠ MẪU TRONG THỬ NGHIỆM KIỂM SOÁT**
 
 Kiểm toán viên có thể xem xét các yếu tố dưới đây khi xác định cỡ mẫu trong thử nghiệm kiểm soát. Các yếu tố này cần được xem xét đồng thời với nhau và giả định rằng kiểm toán viên không thay đổi nội dung hoặc lịch trình thực hiện các thử nghiệm kiểm soát hoặc thay đổi phương pháp tiến hành các thử nghiệm cơ bản khi xử lý các rủi ro đã được đánh giá.
 
 | YẾU TỐ** | ẢNH HƯỞNG ĐẾN CỠ MẪU** | DIỄN GIẢI/GIẢI THÍCH |
 | --- | --- | --- |
-| 1. Mức độ xem xét của kiểm toán viên đối với các kiểm soát liên quan khi đánh giá rủi ro tăng lên** | Tăng ** | Mức độ đảm bảo mà kiểm toán viên dự định đạt được từ tính hữu hiệu của các kiểm soát càng cao thì rủi ro có sai sót trọng yếu mà kiểm toán viên đánh giá càng thấp và do đó cỡ mẫu cần thiết càng lớn. Khi đánh giá về rủi ro có sai sót trọng yếu ở cấp độ cơ sở dẫn liệu, nếu kiểm toán viên kỳ vọng về tính hữu hiệu của các kiểm soát, kiểm toán viên cần thực hiện thử nghiệm kiểm soát. Mức độ tin tưởng của kiểm toán viên đối với tính hữu hiệu của các kiểm soát càng cao thì phạm vi thử nghiệm kiểm soát càng lớn (và do đó, cỡ mẫu sẽ tăng lên). |
+| 1. Mức độ xem xét của kiểm toán viên đối với các kiểm soát liên quan khi đánh giá rủi ro tăng lên** | Tăng** | Mức độ đảm bảo mà kiểm toán viên dự định đạt được từ tính hữu hiệu của các kiểm soát càng cao thì rủi ro có sai sót trọng yếu mà kiểm toán viên đánh giá càng thấp và do đó cỡ mẫu cần thiết càng lớn. Khi đánh giá về rủi ro có sai sót trọng yếu ở cấp độ cơ sở dẫn liệu, nếu kiểm toán viên kỳ vọng về tính hữu hiệu của các kiểm soát, kiểm toán viên cần thực hiện thử nghiệm kiểm soát. Mức độ tin tưởng của kiểm toán viên đối với tính hữu hiệu của các kiểm soát càng cao thì phạm vi thử nghiệm kiểm soát càng lớn (và do đó, cỡ mẫu sẽ tăng lên). |
 | 2. Tỷ lệ sai lệch có thể bỏ qua tăng lên ** | Giảm** | Tỷ lệ sai lệch có thể bỏ qua càng thấp thì cỡ mẫu cần thiết càng lớn. |
 | 3. Tỷ lệ sai lệch dự kiến của tổng thể được kiểm tra tăng lên  | Tăng** | Tỷ lệ sai lệch dự kiến càng cao thì cỡ mẫu cần thiết càng lớn để kiểm toán viên có thể đưa ra ước tính hợp lý về tỷ lệ sai lệch thực tế. Các yếu tố ảnh hưởng tới việc kiểm toán viên xác định tỷ lệ sai lệch dự kiến của tổng thể bao gồm: hiểu biết của kiểm toán viên về đơn vị được kiểm toán (đặc biệt là các thủ tục đánh giá rủi ro được thực hiện để tìm hiểu về kiểm soát nội bộ), những thay đổi về nhân sự hoặc thay đổi trong kiểm soát nội bộ, kết quả của các thủ tục kiểm toán đã áp dụng trong các kỳ trước và kết quả của các thủ tục kiểm toán khác. Nếu tỷ lệ sai lệch kiểm soát dự kiến là cao thì thường khó có khả năng làm giảm được rủi ro có sai sót trọng yếu đã được đánh giá.** |
-| 4. Mức độ đảm bảo mà kiểm toán viên mong muốn về việc tỷ lệ sai lệch thực tế của tổng thể không vượt quá tỷ lệ sai lệch có thể bỏ qua tăng lên | Tăng** | Mức độ đảm bảo mà kiểm toán viên mong muốn về việc kết quả mẫu phản ánh chân thực tỷ lệ sai lệch thực tế của tổng thể càng lớn thì cỡ mẫu cần thiết càng lớn. ** |
-| 5. Số lượng đơn vị lấy mẫu trong tổng thể tăng | Ảnh hưởng không đáng kể ** | Đối với các tổng thể lớn, số lượng phần tử thực tế trong tổng thể hầu như không có ảnh hưởng đến cỡ mẫu. Tuy nhiên, đối với các tổng thể nhỏ, lấy mẫu kiểm toán có thể không hiệu quả bằng các phương pháp thay thế khác để thu thập đầy đủ bằng chứng kiểm toán thích hợp. ** |
+| 4. Mức độ đảm bảo mà kiểm toán viên mong muốn về việc tỷ lệ sai lệch thực tế của tổng thể không vượt quá tỷ lệ sai lệch có thể bỏ qua tăng lên | Tăng** | Mức độ đảm bảo mà kiểm toán viên mong muốn về việc kết quả mẫu phản ánh chân thực tỷ lệ sai lệch thực tế của tổng thể càng lớn thì cỡ mẫu cần thiết càng lớn.** |
+| 5. Số lượng đơn vị lấy mẫu trong tổng thể tăng | Ảnh hưởng không đáng kể ** | Đối với các tổng thể lớn, số lượng phần tử thực tế trong tổng thể hầu như không có ảnh hưởng đến cỡ mẫu. Tuy nhiên, đối với các tổng thể nhỏ, lấy mẫu kiểm toán có thể không hiệu quả bằng các phương pháp thay thế khác để thu thập đầy đủ bằng chứng kiểm toán thích hợp.** |
 
 ## Phụ lục 03
 
 **(Hướng dẫn đoạn A11 Chuẩn mực này)**
 
-### **VÍ DỤ VỀ CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN CỠ MẪU TRONG KIỂM TRA **
+###**VÍ DỤ VỀ CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN CỠ MẪU TRONG KIỂM TRA **
 
-### **CHI TIẾT**
+###**CHI TIẾT**
 
 Kiểm toán viên có thể xem xét các yếu tố dưới đây khi xác định cỡ mẫu trong kiểm tra chi tiết. Các yếu tố này cần được xem xét đồng thời với nhau và giả định rằng kiểm toán viên không thay đổi phương pháp tiến hành các thử nghiệm kiểm soát hay thay đổi nội dung hoặc lịch trình thực hiện các thử nghiệm cơ bản khi xử lý các rủi ro được đánh giá.
 
 | YẾU TỐ** | ẢNH HƯỞNG ĐẾN CỠ MẪU** | DIỄN GIẢI/GIẢI THÍCH** |
 | --- | --- | --- |
-| 1. Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu tăng lên** | Tăng** | Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu càng cao thì cỡ mẫu cần thiết càng lớn. Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu chịu ảnh hưởng của rủi ro tiềm tàng và rủi ro kiểm soát. Ví dụ, nếu không thực hiện thử nghiệm kiểm soát, kiểm toán viên không thể giảm việc đánh giá rủi ro đối với tính hữu hiệu của các kiểm soát nội bộ liên quan đến cơ sở dẫn liệu cụ thể. Do đó, để giảm rủi ro kiểm toán xuống một mức thấp có thể chấp nhận được, kiểm toán viên cần một mức rủi ro phát hiện thấp và sẽ dựa nhiều hơn vào các thử nghiệm cơ bản. Kiểm toán viên càng thu thập được nhiều bằng chứng kiểm toán từ kiểm tra chi tiết (nghĩa là rủi ro phát hiện càng thấp) thì cỡ mẫu cần thiết càng lớn. ** |
+| 1. Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu tăng lên** | Tăng** | Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu càng cao thì cỡ mẫu cần thiết càng lớn. Đánh giá của kiểm toán viên về rủi ro có sai sót trọng yếu chịu ảnh hưởng của rủi ro tiềm tàng và rủi ro kiểm soát. Ví dụ, nếu không thực hiện thử nghiệm kiểm soát, kiểm toán viên không thể giảm việc đánh giá rủi ro đối với tính hữu hiệu của các kiểm soát nội bộ liên quan đến cơ sở dẫn liệu cụ thể. Do đó, để giảm rủi ro kiểm toán xuống một mức thấp có thể chấp nhận được, kiểm toán viên cần một mức rủi ro phát hiện thấp và sẽ dựa nhiều hơn vào các thử nghiệm cơ bản. Kiểm toán viên càng thu thập được nhiều bằng chứng kiểm toán từ kiểm tra chi tiết (nghĩa là rủi ro phát hiện càng thấp) thì cỡ mẫu cần thiết càng lớn.** |
 | 2. Việc sử dụng các thử nghiệm cơ bản khác cho cùng một cơ sở dẫn liệu tăng lên | Giảm | Kiểm toán viên càng dựa nhiều hơn vào các thử nghiệm cơ bản khác (kiểm tra chi tiết hoặc các thủ tục phân tích cơ bản) để giảm rủi ro phát hiện liên quan đến một tổng thể cụ thể xuống một mức thấp có thể chấp nhận được thì mức độ đảm bảo mà kiểm toán viên đặt ra đối với việc lấy mẫu càng thấp và do đó cỡ mẫu có thể càng nhỏ. ** |
-| 3. Sai sót có thể bỏ qua tăng lên | Giảm | Sai sót có thể bỏ qua càng thấp thì cỡ mẫu cần thiết càng lớn. ** |
+| 3. Sai sót có thể bỏ qua tăng lên | Giảm | Sai sót có thể bỏ qua càng thấp thì cỡ mẫu cần thiết càng lớn.** |
 | 4. Số liệu sai sót mà kiểm toán viên dự kiến sẽ phát hiện trong tổng thể tăng lên | Tăng | Số liệu sai sót mà kiểm toán viên dự kiến sẽ phát hiện trong tổng thể càng lớn thì cỡ mẫu cần thiết càng lớn để có thể đưa ra một ước tính hợp lý về số liệu sai sót thực tế của tổng thể. Các yếu tố liên quan đến việc xem xét của kiểm toán viên về số liệu sai sót dự kiến bao gồm: mức độ chủ quan trong việc xác định các giá trị, kết quả của các thủ tục đánh giá rủi ro, kết quả của thử nghiệm kiểm soát, kết quả của các thủ tục kiểm toán đã áp dụng trong các kỳ trước, và kết quả của các thử nghiệm cơ bản khác.** |
-| 5. Phân nhóm tổng thể khi thích hợp | Giảm | Việc phân nhóm tổng thể có thể hữu ích khi có khác biệt lớn về giá trị các phần tử trong tổng thể. Khi một tổng thể có thể được phân nhóm thích hợp thì tổng cỡ mẫu của các nhóm sẽ thường nhỏ hơn cỡ mẫu cần thiết để đạt được một mức độ rủi ro lấy mẫu nhất định, nếu so với trường hợp lấy mẫu từ toàn bộ tổng thể. ** |
+| 5. Phân nhóm tổng thể khi thích hợp | Giảm | Việc phân nhóm tổng thể có thể hữu ích khi có khác biệt lớn về giá trị các phần tử trong tổng thể. Khi một tổng thể có thể được phân nhóm thích hợp thì tổng cỡ mẫu của các nhóm sẽ thường nhỏ hơn cỡ mẫu cần thiết để đạt được một mức độ rủi ro lấy mẫu nhất định, nếu so với trường hợp lấy mẫu từ toàn bộ tổng thể.** |
 | 6. Số lượng đơn vị lấy mẫu trong tổng thể | Ảnh hưởng không đáng kể | Đối với các tổng thể lớn, số lượng phần tử thực tế của tổng thể không có ảnh hưởng đáng kể đến cỡ mẫu. Vì thế, đối với các tổng thể nhỏ, lấy mẫu kiểm toán thường không hiệu quả bằng các phương pháp thay thế khác để thu thập đầy đủ bằng chứng kiểm toán thích hợp. (Tuy nhiên, khi lấy mẫu theo đơn vị tiền tệ, nếu giá trị của tổng thể tăng thì cỡ mẫu sẽ tăng, trừ khi việc này được bù trừ bằng một sự tăng lên tương ứng của mức trọng yếu đối với tổng thể báo cáo tài chính (và, nếu phù hợp, mức hoặc các mức trọng yếu đối với các nhóm giao dịch, số dư tài khoản hoặc thông tin thuyết minh cụ thể)). ** |
 
-## Phụ lục 04
+## Phụ lục 04**(Hướng dẫn đoạn A13 Chuẩn mực này)**
 
-**(Hướng dẫn đoạn A13 Chuẩn mực này)**
-
-### **CÁC PHƯƠNG PHÁP CHỌN MẪU**
+###**CÁC PHƯƠNG PHÁP CHỌN MẪU**
 
 Có nhiều phương pháp chọn mẫu. Dưới đây là các phương pháp cơ bản:
 
@@ -1588,8 +1532,6 @@ Có nhiều phương pháp chọn mẫu. Dưới đây là các phương pháp c
 (d) Lựa chọn bất kỳ, trong đó kiểm toán viên chọn mẫu không theo một trật tự nào nhưng phải tránh bất kỳ sự thiên lệch hoặc định kiến chủ quan nào (ví dụ tránh các phần tử khó tìm hay luôn chọn hoặc tránh các phần tử nằm ở dòng đầu tiên hoặc dòng cuối của trang) và do đó đảm bảo rằng tất cả các phần tử trong tổng thể đều có cơ hội được lựa chọn. Lựa chọn bất kỳ không phải là phương pháp thích hợp khi lấy mẫu thống kê.
 
 (e) Lựa chọn mẫu theo khối là việc lựa chọn một hay nhiều khối phần tử liên tiếp nhau trong một tổng thể. Lựa chọn mẫu theo khối ít khi được sử dụng trong lấy mẫu kiểm toán vì hầu hết các tổng thể đều được kết cấu sao cho các phần tử trong một chuỗi có thể có chung tính chất với nhau nhưng lại khác với các phần tử khác trong tổng thể. Mặc dù trong một số trường hợp, kiểm tra một khối các phần tử cũng là một thủ tục kiểm toán thích hợp, nhưng phương pháp này thường không được sử dụng để lựa chọn các phần tử của mẫu khi kiểm toán viên dự tính đưa ra kết luận về toàn bộ tổng thể dựa trên mẫu./.
-
-*
 
 
 
@@ -1613,7 +1555,7 @@ Chuẩn mực kiểm toán số 540: Kiểm toán các ước tính kế toán (
 
 (Ban hành kèm theo Thông tư số 214/2012/TT-BTC ngày 06 tháng 12 năm 2012 của Bộ Tài chính)
 
-## **I/ QUY ĐỊNH CHUNG **
+## **I/ QUY ĐỊNH CHUNG**
 
 ### **Phạm vi áp dụng**
 
@@ -1655,11 +1597,11 @@ Chuẩn mực kiểm toán số 540: Kiểm toán các ước tính kế toán (
 
 (f) Kết quả của ước tính kế toán: Là giá trị tiền tệ thực tế có được từ việc thực hiện các giao dịch, sự kiện hoặc điều kiện được lập ước tính kế toán.
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Thủ tục đánh giá rủi ro và các hoạt động liên quan**
+###**Thủ tục đánh giá rủi ro và các hoạt động liên quan**
 
 08. Theo quy định tại đoạn 05 - 06 và 11 - 12 Chuẩn mực kiểm toán Việt Nam số 315, khi thực hiện các thủ tục đánh giá rủi ro và các hoạt động liên quan nhằm tìm hiểu về đơn vị được kiểm toán và môi trường của đơn vị, trong đó có kiểm soát nội bộ của đơn vị, kiểm toán viên phải tìm hiểu các vấn đề sau để có cơ sở xác định và đánh giá rủi ro có sai sót trọng yếu đối với các ước tính kế toán (xem hướng dẫn tại đoạn A12 Chuẩn mực này):
 
@@ -1683,13 +1625,13 @@ Chuẩn mực kiểm toán số 540: Kiểm toán các ước tính kế toán (
 
 09. Kiểm toán viên phải soát xét kết quả thực tế của các ước tính kế toán trong báo cáo tài chính kỳ trước hoặc nếu phù hợp, soát xét việc thực hiện lại các ước tính đó cho mục đích lập và trình bày báo cáo tài chính kỳ hiện tại. Nội dung và phạm vi soát xét của kiểm toán viên có tính đến nội dung của các ước tính kế toán và việc liệu thông tin thu thập được từ việc soát xét có phù hợp để xác định và đánh giá rủi ro có sai sót trọng yếu trong các ước tính kế toán được ghi nhận và thuyết minh trong báo cáo tài chính kỳ hiện tại hay không. Tuy nhiên, mục đích của việc soát xét không phải do nghi vấn về các xét đoán đã được đưa ra trong các kỳ trước dựa vào thông tin có tại thời điểm đó (xem hướng dẫn tại đoạn A39 - A44 Chuẩn mực này).
 
-### **Xác định và đánh giá rủi ro có sai sót trọng yếu**
+###**Xác định và đánh giá rủi ro có sai sót trọng yếu**
 
 10. Để xác định và đánh giá rủi ro có sai sót trọng yếu theo quy định tại đoạn 25 Chuẩn mực kiểm toán Việt Nam số 315, kiểm toán viên phải đánh giá mức độ không chắc chắn trong ước tính kế toán (xem hướng dẫn tại đoạn A45 - A46 Chuẩn mực này).
 
 11. Kiểm toán viên phải dựa vào xét đoán của mình để xác định xem có ước tính kế toán nào được đánh giá là có mức độ không chắc chắn cao làm phát sinh rủi ro đáng kể hay không (xem hướng dẫn tại đoạn A47 - A51 Chuẩn mực này).
 
-### **Biện pháp xử lý đối với rủi ro có sai sót trọng yếu đã đánh giá**
+###**Biện pháp xử lý đối với rủi ro có sai sót trọng yếu đã đánh giá**
 
 12. Căn cứ vào rủi ro có sai sót trọng yếu đã đánh giá, kiểm toán viên phải xác định (xem hướng dẫn tại đoạn A52 Chuẩn mực này):
 
@@ -1717,7 +1659,7 @@ Chuẩn mực kiểm toán số 540: Kiểm toán các ước tính kế toán (
 
 14. Để xác định các quy định tại đoạn 12 hoặc để xử lý rủi ro có sai sót trọng yếu đã đánh giá theo quy định tại đoạn 13 của Chuẩn mực này, kiểm toán viên phải xem xét liệu có cần phải có kiến thức hoặc kỹ năng chuyên sâu liên quan đến một hay nhiều khía cạnh của các ước tính kế toán để thu thập đầy đủ bằng chứng kiểm toán thích hợp hay không (xem hướng dẫn tại đoạn A96 - A101 Chuẩn mực này).
 
-### **Thử nghiệm cơ bản tiếp theo để xử lý rủi ro đáng kể**
+###**Thử nghiệm cơ bản tiếp theo để xử lý rủi ro đáng kể**
 
 *Sự không chắc chắn trong ước tính *
 
@@ -1743,21 +1685,21 @@ Chuẩn mực kiểm toán số 540: Kiểm toán các ước tính kế toán (
 
 18. Dựa vào các bằng chứng kiểm toán, kiểm toán viên phải đánh giá các ước tính kế toán trong báo cáo tài chính là hợp lý hay là bị sai sót theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng (xem hướng dẫn tại đoạn A116 - A119 Chuẩn mực này).
 
-### **Các thuyết minh liên quan đến ước tính kế toán**
+###**Các thuyết minh liên quan đến ước tính kế toán**
 
 19. Kiểm toán viên phải thu thập đầy đủ bằng chứng kiểm toán thích hợp về việc liệu các thuyết minh trong báo cáo tài chính liên quan đến các ước tính kế toán có tuân theo các quy định của khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng hay không (xem hướng dẫn tại đoạn A120 - A121 Chuẩn mực này).
 
 20. Đối với các ước tính kế toán làm phát sinh rủi ro đáng kể, kiểm toán viên cũng phải đánh giá tính đầy đủ của thuyết minh về sự không chắc chắn của ước tính trong báo cáo tài chính theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng (xem hướng dẫn tại đoạn A122 - A123 Chuẩn mực này).
 
-### **Các dấu hiệu về sự thiên lệch của Ban Giám đốc**
+###**Các dấu hiệu về sự thiên lệch của Ban Giám đốc**
 
 21. Kiểm toán viên phải xem xét các xét đoán và quyết định của Ban Giám đốc khi lập ước tính kế toán nhằm xác định liệu có dấu hiệu về sự thiên lệch của Ban Giám đốc hay không. Khi kết luận về tính hợp lý của từng ước tính kế toán, bản thân các dấu hiệu về sự thiên lệch của Ban Giám đốc không phải là sai sót (xem hướng dẫn tại đoạn A124 - A125 Chuẩn mực này).
 
-### **Giải trình bằng văn bản**
+###**Giải trình bằng văn bản**
 
 22. Kiểm toán viên phải thu thập giải trình bằng văn bản của Ban Giám đốc và Ban quản trị (trong phạm vi phù hợp) về việc liệu họ có tin tưởng rằng các giả định quan trọng được sử dụng khi lập ước tính kế toán là hợp lý hay không (xem hướng dẫn tại đoạn A126 - A127 Chuẩn mực này).
 
-### **Tài liệu, hồ sơ kiểm toán**
+###**Tài liệu, hồ sơ kiểm toán**
 
 23. Theo quy định tại đoạn 08 - 11 và hướng dẫn tại đoạn A6 Chuẩn mực kiểm toán Việt Nam số 230, kiểm toán viên phải lưu tài liệu, hồ sơ kiểm toán về:
 
@@ -1765,11 +1707,11 @@ Chuẩn mực kiểm toán số 540: Kiểm toán các ước tính kế toán (
 
 (b) Các dấu hiệu về sự thiên lệch của Ban Giám đốc (nếu có) (xem hướng dẫn tại đoạn A128 Chuẩn mực này).
 
-## **III/ HƯỚNG DẪN ÁP DỤNG**
+##**III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
-**Bản chất của các ước tính kế toán **(hướng dẫn đoạn 02 Chuẩn mực này)
+**Bản chất của các ước tính kế toán**(hướng dẫn đoạn 02 Chuẩn mực này)
 
 A1. Do tính chất không chắc chắn vốn có của các hoạt động kinh doanh, một số khoản mục trong báo cáo tài chính chỉ có thể được ước tính. Hơn nữa, các tính chất đặc thù của một tài sản, một khoản nợ phải trả hoặc một thành phần của vốn chủ sở hữu, hoặc cơ sở hay phương pháp đo lường được quy định trong khuôn khổ về lập và trình bày báo cáo tài chính có thể dẫn đến yêu cầu phải ước tính một khoản mục trong báo cáo tài chính. Khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng có thể quy định cụ thể về các phương pháp đo lường và các thuyết minh cần thiết trong báo cáo tài chính. Phụ lục của Chuẩn mực này hướng dẫn việc đo lường và thuyết minh giá trị hợp lý theo các khuôn khổ về lập và trình bày báo cáo tài chính khác nhau.
 
@@ -1837,7 +1779,7 @@ A10. Sự thiên lệch của Ban Giám đốc có thể khó phát hiện ở c
 
 A11. Các đơn vị trong lĩnh vực công có thể nắm giữ một khối lượng lớn tài sản chuyên dụng mà không có nguồn thông tin sẵn có và đáng tin cậy về các tài sản đó cho mục đích đo lường theo giá trị hợp lý hoặc làm cơ sở cho việc xác định giá trị hiện tại hoặc kết hợp cả hai. Thông thường, các tài sản chuyên dụng đó không tạo ra dòng tiền và không có thị trường giao dịch. Vì vậy, việc đo lường theo giá trị hợp lý thường yêu cầu phải ước tính và có thể phức tạp, và trong một số ít trường hợp có thể không ước tính được.
 
-**Thủ tục đánh giá rủi ro và các hoạt động liên quan **(hướng dẫn đoạn 08 Chuẩn mực này)
+**Thủ tục đánh giá rủi ro và các hoạt động liên quan**(hướng dẫn đoạn 08 Chuẩn mực này)
 
 A12. Các thủ tục đánh giá rủi ro và các hoạt động liên quan theo quy định tại đoạn 08 Chuẩn mực này giúp kiểm toán viên tìm hiểu về nội dung và loại ước tính kế toán mà đơn vị có thể có. Kiểm toán viên phải xem xét liệu hiểu biết thu thập được có đầy đủ để xác định và đánh giá rủi ro có sai sót trọng yếu liên quan đến ước tính kế toán và để lập kế hoạch về nội dung, lịch trình và phạm vi các thủ tục kiểm toán tiếp theo hay không.
 
@@ -2069,7 +2011,7 @@ A50. Theo quy định tại đoạn 29 Chuẩn mực kiểm toán Việt Nam s�
 
 A51. Trong một số trường hợp, sự không chắc chắn trong ước tính kế toán có thể dẫn đến nghi ngờ đáng kể về khả năng hoạt động liên tục của đơn vị được kiểm toán. Chuẩn mực kiểm toán Việt Nam số 570 quy định và hướng dẫn đối với những trường hợp đó.
 
-**Biện pháp xử lý đối với rủi ro có sai sót trọng yếu đã đánh giá **(hướng dẫn đoạn 12 Chuẩn mực này)
+**Biện pháp xử lý đối với rủi ro có sai sót trọng yếu đã đánh giá**(hướng dẫn đoạn 12 Chuẩn mực này)
 
 A52. Đoạn 05 - 06 Chuẩn mực kiểm toán Việt Nam số 330 quy định kiểm toán viên phải thiết kế và thực hiện các thủ tục kiểm toán với nội dung, lịch trình và phạm vi dựa vào kết quả đánh giá rủi ro có sai sót trọng yếu liên quan đến các ước tính kế toán ở cả cấp độ báo cáo tài chính và cấp độ cơ sở dẫn liệu. Đoạn A53 - A115 Chuẩn mực này hướng dẫn các biện pháp xử lý cụ thể ở cấp độ cơ sở dẫn liệu.
 
@@ -2339,7 +2281,7 @@ A100. Trong một số trường hợp, kiểm toán viên có thể thấy cầ
 
 A101. Tùy thuộc vào hiểu biết và kinh nghiệm của kiểm toán viên trong việc làm việc với chuyên gia của doanh nghiệp kiểm toán hay với những cá nhân có kiến thức hoặc kỹ năng chuyên sâu, kiểm toán viên có thể cân nhắc có nên thảo luận các vấn đề như quy định của khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng với các cá nhân liên quan để xem liệu công việc của họ có phù hợp với mục tiêu kiểm toán hay không.
 
-**Thử nghiệm cơ bản tiếp theo để xử lý rủi ro đáng kể **(hướng dẫn đoạn 15 Chuẩn mực này)
+**Thử nghiệm cơ bản tiếp theo để xử lý rủi ro đáng kể**(hướng dẫn đoạn 15 Chuẩn mực này)
 
 A102. Khi kiểm toán các ước tính kế toán làm phát sinh rủi ro đáng kể, các thử nghiệm cơ bản tiếp theo của kiểm toán viên được tập trung vào việc đánh giá các nội dung sau:
 
@@ -2399,7 +2341,7 @@ Cơ sở đo lường của các ước tính kế toán (hướng dẫn đoạn
 
 A115. Với các ước tính kế toán về giá trị hợp lý, một số khuôn khổ về lập và trình bày báo cáo tài chính quy định rằng việc có thể đo lường giá trị hợp lý một cách tin cậy là điều kiện tiên quyết đối với việc yêu cầu hoặc cho phép ghi nhận và thuyết minh theo giá trị hợp lý. Trong một số trường hợp, điều kiện này có thể được bỏ qua, ví dụ khi không có phương pháp hay cơ sở phù hợp để đo lường giá trị hợp lý. Trong những trường hợp như vậy, để xem xét việc sử dụng giá trị hợp lý theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, kiểm toán viên phải tập trung vào đánh giá xem cơ sở của việc Ban Giám đốc quyết định bỏ qua điều kiện tiên quyết đó có phù hợp hay không.
 
-**Đánh giá tính hợp lý của các ước tính kế toán và xác định sai sót **(hướng dẫn đoạn 18 Chuẩn mực này)
+**Đánh giá tính hợp lý của các ước tính kế toán và xác định sai sót**(hướng dẫn đoạn 18 Chuẩn mực này)
 
 A116. Dựa trên các bằng chứng kiểm toán thu thập được, kiểm toán viên có thể kết luận rằng bằng chứng về giá trị của một ước tính kế toán có sự khác biệt so với giá trị ước tính của Ban Giám đốc đơn vị. Khi có bằng chứng kiểm toán chứng minh cho một giá trị ước tính, số chênh lệch giữa giá trị ước tính của kiểm toán viên và giá trị ước tính của Ban Giám đốc đơn vị được kiểm toán sẽ cấu thành một sai sót. Khi kiểm toán viên kết luận rằng việc sử dụng khoảng giá trị ước tính của kiểm toán viên đã cung cấp đầy đủ bằng chứng kiểm toán thích hợp, giá trị ước tính của Ban Giám đốc nằm ngoài khoảng giá trị ước tính của kiểm toán viên sẽ bị coi là không có bằng chứng bổ trợ. Trong trường hợp đó, sai sót sẽ lớn hơn hoặc bằng số chênh lệch giữa giá trị ước tính của Ban Giám đốc và giá trị gần nhất trong khoảng giá trị ước tính của kiểm toán viên.
 
@@ -2453,7 +2395,7 @@ A122. Liên quan đến các ước tính kế toán làm phát sinh rủi ro đ
 
 A123. Trong một số trường hợp, kiểm toán viên có thể thấy cần khuyến khích Ban Giám đốc đơn vị thuyết minh trong báo cáo tài chính về các tình huống liên quan đến sự không chắc chắn trong ước tính. Chuẩn mực kiểm toán Việt Nam số 705 quy định và hướng dẫn về các ảnh hưởng đến ý kiến kiểm toán khi kiểm toán viên cho rằng thuyết minh của Ban Giám đốc trong báo cáo tài chính về sự không chắc chắn trong ước tính là chưa đầy đủ hoặc sai lệch.
 
-### **Các dấu hiệu về sự thiên lệch của Ban Giám đốc **(hướng dẫn đoạn 21 Chuẩn mực này)
+### **Các dấu hiệu về sự thiên lệch của Ban Giám đốc**(hướng dẫn đoạn 21 Chuẩn mực này)
 
 A124. Trong quá trình kiểm toán, kiểm toán viên có thể nhận thấy những nhận định và quyết định của Ban Giám đốc có dấu hiệu thiên lệch. Những dấu hiệu này có thể khiến kiểm toán viên phải xem xét xem rủi ro kiểm toán đã được đánh giá đúng hay chưa và các biện pháp để giảm thiểu rủi ro kiểm toán có còn phù hợp hay không. Kiểm toán viên có thể phải cân nhắc đến việc thay đổi hoặc bổ sung các thủ tục kiểm toán trong giai đoạn còn lại của cuộc kiểm toán. Hơn thế nữa, những dấu hiệu này còn ảnh hưởng đến đánh giá của kiểm toán viên về việc tổng thể báo cáo tài chính có còn chứa đựng sai sót trọng yếu hay không, như quy định và hướng dẫn tại Chuẩn mực kiểm toán Việt Nam số 700.
 
@@ -2467,7 +2409,7 @@ A125. Ví dụ về các dấu hiệu có thể có sự thiên lệch của Ban
 
 (4) Lựa chọn giá trị ước tính có thể cho thấy sự lạc quan hoặc bi quan.
 
-### **Giải trình bằng văn bản **(hướng dẫn đoạn 22 Chuẩn mực này)
+### **Giải trình bằng văn bản**(hướng dẫn đoạn 22 Chuẩn mực này)
 
 A126. Chuẩn mực kiểm toán Việt Nam số 580 quy định và hướng dẫn việc sử dụng các giải trình bằng văn bản. Tùy thuộc vào bản chất, mức trọng yếu và mức độ không chắc chắn trong ước tính, các giải trình bằng văn bản về ước tính kế toán được ghi nhận và thuyết minh trên báo cáo tài chính có thể bao gồm:
 
@@ -2485,7 +2427,7 @@ A127. Đối với các ước tính kế toán không được ghi nhận hoặ
 
 (2) Giải trình về tính hợp lý của các cơ sở mà Ban Giám đốc sử dụng khi quyết định bỏ qua giả định liên quan đến việc sử dụng giá trị hợp lý theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng, đối với những ước tính kế toán không được đo lường hay trình bày theo giá trị hợp lý (xem thêm đoạn A115 Chuẩn mực này).
 
-**Tài liệu, hồ sơ kiểm toán **(hướng dẫn đoạn 23 Chuẩn mực này)
+**Tài liệu, hồ sơ kiểm toán**(hướng dẫn đoạn 23 Chuẩn mực này)
 
 A128. Việc ghi chép và lưu lại tài liệu về những dấu hiệu có thể có sự thiên lệch của Ban Giám đốc đã phát hiện trong quá trình kiểm toán sẽ giúp kiểm toán viên kết luận liệu những đánh giá rủi ro và các biện pháp xử lý liên quan có còn phù hợp với hoàn cảnh không, và cũng giúp kiểm toán viên đánh giá liệu tổng thể báo cáo tài chính có còn chứa đựng sai sót trọng yếu hay không (xem đoạn A125 Chuẩn mực này về các ví dụ về những dấu hiệu có thể có sự thiên lệch của Ban Giám đốc).
 
@@ -2493,7 +2435,7 @@ A128. Việc ghi chép và lưu lại tài liệu về những dấu hiệu có 
 
 (Hướng dẫn đoạn A1 Chuẩn mực này)
 
-### **ĐO LƯỜNG VÀ THUYẾT MINH GIÁ TRỊ HỢP LÝ THEO CÁC KHUÔN KHỔ VỀ LẬP VÀ TRÌNH BÀY BÁO CÁO TÀI CHÍNH KHÁC NHAU **
+###**ĐO LƯỜNG VÀ THUYẾT MINH GIÁ TRỊ HỢP LÝ THEO CÁC KHUÔN KHỔ VỀ LẬP VÀ TRÌNH BÀY BÁO CÁO TÀI CHÍNH KHÁC NHAU **
 
 Mục đích của phụ lục này là để hiểu chung về việc đo lường và thuyết minh giá trị hợp lý theo các khuôn khổ về lập và trình bày báo cáo tài chính khác nhau.
 
@@ -2521,7 +2463,7 @@ Mục đích của phụ lục này là để hiểu chung về việc đo lư�
 
 7. Trong hầu hết các khuôn khổ về lập và trình bày báo cáo tài chính, cơ sở của việc xác định giá trị hợp lý là việc giả định rằng đơn vị đang hoạt động liên tục, không có ý định hoặc nhu cầu thanh lý, thu gọn quy mô hoạt động hoặc phải thực hiện giao dịch không có lợi. Vì vậy, trong trường hợp này, giá trị hợp lý sẽ không phải là khoản mà đơn vị sẽ được nhận hoặc sẽ phải trả trong những giao dịch bắt buộc, thanh lý không mong muốn, hoặc bán tài sản tịch biên. Mặt khác, những điều kiện kinh tế thông thường hoặc những điều kiện kinh tế cụ thể ảnh hưởng đến lĩnh vực hoạt động của đơn vị có thể gây ra sự đóng băng trên thị trường và đòi hỏi giá trị hợp lý phải được xác định dựa trên việc giảm giá, có thể là giảm giá nghiêm trọng. Tuy nhiên, một đơn vị cần phải xem xét các điều kiện kinh tế hoặc tình hình sản xuất khi xác định giá trị hợp lý của tài sản hoặc nợ phải trả nếu như khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho phép hoặc yêu cầu điều này và khuôn khổ đó có thể có hoặc không có hướng dẫn cụ thể cách thực hiện. Ví dụ, việc Ban Giám đốc có kế hoạch thanh lý nhanh một tài sản cho một mục đích kinh doanh cụ thể có thể liên quan đến việc xác định giá trị hợp lý của tài sản đó.
 
-### **Sự phổ biến của việc đo lường giá trị hợp lý**
+###**Sự phổ biến của việc đo lường giá trị hợp lý**
 
 8. Các phương pháp đo lường và thuyết minh dựa trên giá trị hợp lý đang dần trở nên phổ biến trong các khuôn khổ về lập và trình bày báo cáo tài chính. Giá trị hợp lý có thể xuất hiện và ảnh hưởng đến báo cáo tài chính theo một số cách khác nhau, bao gồm việc đo lường giá trị hợp lý của:
 
@@ -2536,8 +2478,6 @@ Mục đích của phụ lục này là để hiểu chung về việc đo lư�
 (e) Tổng hợp tài sản và nợ phải trả. Trong một số trường hợp, việc đo lường giá trị của một nhóm tài sản hoặc nợ phải trả dựa trên tổng giá trị hợp lý của các tài sản và nợ phải trả trong nhóm. Ví dụ, theo khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng cho một doanh nghiệp cụ thể, việc đo lường giá trị của một danh mục khoản vay phải dựa trên giá trị hợp lý của các nhóm khoản vay hình thành nên danh mục đó;
 
 (f) Thông tin được công bố trong thuyết minh báo cáo tài chính hoặc trình bày dưới dạng thông tin bổ sung, nhưng không được ghi nhận trên báo cáo tài chính./.
-
-*
 
 
 
@@ -2563,7 +2503,7 @@ Chuẩn mực kiểm toán số 550: Các bên liên quan
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* liên quan tới các mối quan hệ và giao dịch với các bên liên quan trong một cuộc kiểm toán báo cáo tài chính. Chuẩn mực này hướng dẫn cụ thể hơn các Chuẩn mực kiểm toán Việt Nam số 315, số 330 và số 240 liên quan đến rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan.
 
@@ -2643,11 +2583,11 @@ iii. Có chung nhà quản lý chủ chốt.
 
 Tuy nhiên, các đơn vị chịu sự quản lý chung của Nhà nước (như Ủy ban nhân dân các tỉnh, thành phố, khu vực hoặc quốc gia) không được coi là có liên quan, trừ khi các đơn vị đó tham gia vào các giao dịch quan trọng hoặc chia sẻ các nguồn lực ở một mức độ đáng kể với một đơn vị khác.
 
-## **II/ NỘI DUNG CHUẨN MỰC**
+##**II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Thủ tục đánh giá rủi ro và các hoạt động liên quan **
+###**Thủ tục đánh giá rủi ro và các hoạt động liên quan **
 
 11. Khi thực hiện thủ tục đánh giá rủi ro và các hoạt động liên quan trong quá trình kiểm toán theo quy định tại đoạn 05 Chuẩn mực kiểm toán Việt Nam số 315 và đoạn 16 Chuẩn mực kiểm toán Việt Nam số 240, kiểm toán viên phải thực hiện các thủ tục kiểm toán và các hoạt động liên quan được nêu trong các đoạn 12 - 17 Chuẩn mực này để thu thập thông tin có liên quan tới việc xác định rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan (xem hướng dẫn tại đoạn A8 Chuẩn mực này).
 
@@ -2693,7 +2633,7 @@ Tuy nhiên, các đơn vị chịu sự quản lý chung của Nhà nước (nh�
 
 17. Kiểm toán viên phải trao đổi thông tin thu thập được về các bên liên quan của đơn vị được kiểm toán với các thành viên khác của nhóm kiểm toán (xem hướng dẫn tại đoạn A28 Chuẩn mực này).
 
-### **Xác định và đánh giá rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan **
+### **Xác định và đánh giá rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan**
 
 18. Để xác định và đánh giá rủi ro có sai sót trọng yếu theo quy định tại đoạn 25 Chuẩn mực kiểm toán Việt Nam số 315, kiểm toán viên phải xác định và đánh giá rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan và xác định xem có rủi ro nào trong số đó là rủi ro đáng kể hay không. Để xác định được điều này, kiểm toán viên phải coi các giao dịch quan trọng với các bên liên quan đã được xác định ngoài hoạt động kinh doanh thông thường của đơn vị là các giao dịch làm phát sinh rủi ro đáng kể.
 
@@ -2753,7 +2693,7 @@ Tuy nhiên, các đơn vị chịu sự quản lý chung của Nhà nước (nh�
 
 (ii) Làm cho báo cáo tài chính bị sai lệch (theo khuôn khổ về tuân thủ).
 
-### **Giải trình bằng văn bản **
+### **Giải trình bằng văn bản**
 
 26. Nếu khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng có quy định về các bên liên quan, kiểm toán viên phải thu thập giải trình bằng văn bản của Ban Giám đốc và Ban quản trị đơn vị được kiểm toán (trong phạm vi phù hợp), trong đó khẳng định (xem hướng dẫn tại đoạn A48 - A49 Chuẩn mực này):
 
@@ -2765,17 +2705,17 @@ Tuy nhiên, các đơn vị chịu sự quản lý chung của Nhà nước (nh�
 
 27. Trừ khi toàn bộ thành viên Ban quản trị đều là thành viên Ban Giám đốc đơn vị được kiểm toán (theo quy định tại đoạn 13 Chuẩn mực kiểm toán Việt Nam số 260), kiểm toán viên phải trao đổi với Ban quản trị đơn vị được kiểm toán những vấn đề quan trọng phát sinh trong quá trình kiểm toán về các bên liên quan của đơn vị (xem hướng dẫn tại đoạn A50 Chuẩn mực này).
 
-### **Tài liệu, hồ sơ kiểm toán**
+###**Tài liệu, hồ sơ kiểm toán**
 
 28. Theo quy định tại đoạn 08 - 11 và hướng dẫn tại đoạn A6 Chuẩn mực kiểm toán Việt Nam số 230, kiểm toán viên phải lưu trong tài liệu, hồ sơ kiểm toán tên của các bên liên quan đã được xác định và bản chất của các mối quan hệ với các bên liên quan.
 
-## **III/ HƯỚNG DẪN ÁP DỤNG **
+##**III/ HƯỚNG DẪN ÁP DỤNG **
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200. *
 
-### **Trách nhiệm của kiểm toán viên **
+### **Trách nhiệm của kiểm toán viên**
 
-*Các **khuôn khổ** về lập và trình bày báo cáo tài chính **thiết lập các quy định tối thiểu v**ề các bên liên quan *(hướng dẫn đoạn 04 Chuẩn mực này)**
+*Các **khuôn khổ** về lập và trình bày báo cáo tài chính**thiết lập các quy định tối thiểu v**ề các bên liên quan *(hướng dẫn đoạn 04 Chuẩn mực này)**
 
 A1. Một khuôn khổ về lập và trình bày báo cáo tài chính được áp dụng thiết lập các quy định tối thiểu về bên liên quan là một khuôn khổ định nghĩa về một bên liên quan nhưng hẹp hơn nhiều so với định nghĩa tại đoạn 10(b)(ii) của Chuẩn mực này, làm cho quy định phải thông báo các mối quan hệ và giao dịch với các bên liên quan theo khuôn khổ đó sẽ chỉ áp dụng đối với rất ít mối quan hệ và giao dịch với các bên liên quan.
 
@@ -2785,9 +2725,7 @@ A2. Khi áp dụng khuôn khổ về trình bày hợp lý (đoạn 13(a) Chuẩ
 
 *Khuôn khổ** về tuân thủ *(hướng dẫn đoạn 04(b) Chuẩn mực này)**
 
-A3. Khi áp dụng khuôn khổ về tuân thủ, việc các mối quan hệ và giao dịch với các bên liên quan có làm cho báo cáo tài chính bị gây hiểu sai hay không phụ thuộc vào hoàn cảnh cụ thể của cuộc kiểm toán. Ví dụ, kể cả khi đơn vị không thuyết minh các giao dịch với các bên liên quan trong báo cáo tài chính là theo quy định của khuôn khổ về tuân thủ, theo pháp luật và các quy định liên quan, thì báo cáo tài chính vẫn có thể bị gây hiểu sai nếu phần lớn doanh thu của đơn vị có nguồn gốc từ các giao dịch với các bên liên quan và thực tế đó không được trình bày trong báo cáo tài chính. Tuy nhiên, theo quy định tại đoạn A12 Chuẩn mực kiểm toán Việt Nam số 700, rất ít khi kiểm toán viên coi báo cáo tài chính được lập theo khuôn khổ về tuân thủ là gây hiểu sai nếu kiểm toán viên đã xác định rằng khuôn khổ về lập và trình bày báo cáo tài chính đó là có thể chấp nhận được như quy định tại đoạn 06(a) Chuẩn mực kiểm toán Việt Nam số 210.
-
-**Định nghĩa về các bên liên quan **(hướng dẫn đoạn 10(b) Chuẩn mực này)
+A3. Khi áp dụng khuôn khổ về tuân thủ, việc các mối quan hệ và giao dịch với các bên liên quan có làm cho báo cáo tài chính bị gây hiểu sai hay không phụ thuộc vào hoàn cảnh cụ thể của cuộc kiểm toán. Ví dụ, kể cả khi đơn vị không thuyết minh các giao dịch với các bên liên quan trong báo cáo tài chính là theo quy định của khuôn khổ về tuân thủ, theo pháp luật và các quy định liên quan, thì báo cáo tài chính vẫn có thể bị gây hiểu sai nếu phần lớn doanh thu của đơn vị có nguồn gốc từ các giao dịch với các bên liên quan và thực tế đó không được trình bày trong báo cáo tài chính. Tuy nhiên, theo quy định tại đoạn A12 Chuẩn mực kiểm toán Việt Nam số 700, rất ít khi kiểm toán viên coi báo cáo tài chính được lập theo khuôn khổ về tuân thủ là gây hiểu sai nếu kiểm toán viên đã xác định rằng khuôn khổ về lập và trình bày báo cáo tài chính đó là có thể chấp nhận được như quy định tại đoạn 06(a) Chuẩn mực kiểm toán Việt Nam số 210.**Định nghĩa về các bên liên quan **(hướng dẫn đoạn 10(b) Chuẩn mực này)
 
 A4. Nhiều khuôn khổ về lập và trình bày báo cáo cáo tài chính đã nêu ra các khái niệm về quyền kiểm soát và ảnh hưởng đáng kể. Mặc dù các khuôn khổ này có thể sử dụng các thuật ngữ khác nhau khi đề cập đến các khái niệm này nhưng nhìn chung, có thể định nghĩa như sau:
 
@@ -2815,9 +2753,9 @@ A6. Do có khả năng thực hiện quyền kiểm soát hoặc tầm ảnh hư
 
 A7. Trong một số trường hợp, đơn vị có mục đích đặc biệt (đoạn A26 - A27 Chuẩn mực kiểm toán Việt Nam số 315 hướng dẫn về đặc điểm của đơn vị có mục đích đặc biệt) có thể là bên liên quan của đơn vị được kiểm toán vì có thể chịu sự kiểm soát của đơn vị được kiểm toán trên thực tế, kể cả khi đơn vị được kiểm toán chỉ sở hữu một phần rất nhỏ hoặc không sở hữu phần vốn nào trong đơn vị có mục đích đặc biệt.
 
-### **Thủ tục đánh giá rủi ro và các hoạt động liên quan **
+### **Thủ tục đánh giá rủi ro và các hoạt động liên quan**
 
-*Rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với **các **bên liên quan *(hướng dẫn đoạn 11 Chuẩn mực này)
+*Rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với **các**bên liên quan *(hướng dẫn đoạn 11 Chuẩn mực này)
 
 Lưu ý khi kiểm toán các đơn vị trong lĩnh vực công
 
@@ -3039,7 +2977,7 @@ A30. Cùng với các yếu tố khác dẫn đến rủi ro, sự tồn tại c
 
 (3) Bằng chứng về sự tham gia quá mức, hoặc gây ảnh hưởng, của các bên liên quan vào việc lựa chọn chính sách kế toán hoặc quyết định các ước tính quan trọng có thể cho thấy khả năng báo cáo tài chính bị gian lận.
 
-**Biện pháp xử lý đối với rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan **(hướng dẫn đoạn 20 Chuẩn mực này)
+**Biện pháp xử lý đối với rủi ro có sai sót trọng yếu gắn với các mối quan hệ và giao dịch với các bên liên quan**(hướng dẫn đoạn 20 Chuẩn mực này)
 
 A31. Nội dung, lịch trình và phạm vi của các thủ tục kiểm toán tiếp theo mà kiểm toán viên có thể lựa chọn để xử lý rủi ro có sai sót trọng yếu đã đánh giá gắn với các mối quan hệ và giao dịch với các bên liên quan phụ thuộc vào bản chất của rủi ro đó và hoàn cảnh của đơn vị. Chuẩn mực kiểm toán Việt Nam số 330 cung cấp thêm hướng dẫn về việc xem xét nội dung, lịch trình và phạm vi của các thủ tục kiểm toán tiếp theo. Chuẩn mực kiểm toán Việt Nam số 240 quy định và hướng dẫn các biện pháp xử lý phù hợp đối với rủi ro sai sót có trọng yếu do gian lận đã đánh giá.
 
@@ -3155,7 +3093,7 @@ A47. Khi khuôn khổ về lập và trình bày báo cáo tài chính áp dụn
 
 (b) Các điều khoản, điều kiện, hoặc các yếu tố quan trọng khác của các giao dịch mà người sử dụng cần biết lại không được thuyết minh phù hợp.
 
-**Giải trình bằng văn bản **(hướng dẫn đoạn 26 Chuẩn mực này)
+**Giải trình bằng văn bản**(hướng dẫn đoạn 26 Chuẩn mực này)
 
 A48. Các trường hợp kiểm toán viên có thể cần thu thập giải trình bằng văn bản của Ban quản trị, bao gồm:
 
@@ -3167,7 +3105,7 @@ A48. Các trường hợp kiểm toán viên có thể cần thu thập giải t
 
 A49. Kiểm toán viên cũng có thể quyết định cần thu thập giải trình bằng văn bản đối với những khẳng định cụ thể của Ban Giám đốc đơn vị được kiểm toán, ví dụ giải trình về việc các giao dịch cụ thể với bên liên quan không bao gồm các “thỏa thuận phụ” không được thông báo.
 
-**Trao đổi với Ban quản trị **(hướng dẫn đoạn 27 Chuẩn mực này)
+**Trao đổi với Ban quản trị**(hướng dẫn đoạn 27 Chuẩn mực này)
 
 A50. Việc trao đổi với Ban quản trị đơn vị được kiểm toán về những vấn đề quan trọng phát sinh trong quá trình kiểm toán (đoạn A8 Chuẩn mực kiểm toán Việt Nam số 230 hướng dẫn thêm về nội dung các vấn đề quan trọng phát sinh trong quá trình kiểm toán) liên quan đến các bên liên quan của đơn vị giúp kiểm toán viên có cùng cách hiểu với Ban quản trị về bản chất các vấn đề này và hướng giải quyết. Ví dụ về các vấn đề quan trọng về bên liên quan mà kiểm toán viên có thể trao đổi với Ban quản trị đơn vị được kiểm toán, bao gồm:
 
@@ -3180,8 +3118,6 @@ A50. Việc trao đổi với Ban quản trị đơn vị được kiểm toán 
 (4) Hành vi không tuân thủ pháp luật và các quy định liên quan ngăn cấm hoặc hạn chế một số loại giao dịch cụ thể với các bên liên quan;
 
 (5) Các khó khăn trong việc xác định bên nắm quyền kiểm soát cao nhất đối với đơn vị được kiểm toán./.
-
-*
 
 
 
@@ -3207,11 +3143,11 @@ Chuẩn mực kiểm toán số 560: Các sự kiện phát sinh sau ngày kết
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”) *liên quan đến các sự kiện phát sinh sau ngày kết thúc kỳ kế toán trong quá trình kiểm toán báo cáo tài chính (xem hướng dẫn tại đoạn A1 Chuẩn mực này).
 
-### **Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán **
+### **Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán**
 
 02. Báo cáo tài chính có thể bị ảnh hưởng bởi một số sự kiện nhất định xảy ra sau ngày kết thúc kỳ kế toán. Khuôn khổ về lập và trình bày báo cáo tài chính có thể đặc biệt nhấn mạnh đến các sự kiện này (ví dụ, Chuẩn mực kế toán Việt Nam số 23 - “Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm” quy định và hướng dẫn cách xử lý trong báo cáo tài chính đối với những sự kiện ảnh hưởng tích cực hoặc tiêu cực, phát sinh kể từ ngày kết thúc kỳ kế toán (trong chuẩn mực kế toán gọi là “ngày kết thúc kỳ kế toán”) đến ngày báo cáo tài chính được phê duyệt để phát hành). Các khuôn khổ về lập và trình bày báo cáo tài chính thường xác định theo hai loại sự kiện sau:
 
@@ -3249,9 +3185,9 @@ Chuẩn mực kiểm toán số 560: Các sự kiện phát sinh sau ngày kết
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán đến ngày lập báo cáo kiểm toán **
+###**Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán đến ngày lập báo cáo kiểm toán **
 
 06. Kiểm toán viên phải thực hiện các thủ tục kiểm toán đã được thiết kế nhằm thu thập đầy đủ bằng chứng kiểm toán thích hợp về việc kiểm toán viên đã nhận biết toàn bộ các sự kiện phát sinh từ sau ngày kết thúc kỳ kế toán đến ngày lập báo cáo kiểm toán cần được điều chỉnh hoặc thuyết minh trong báo cáo tài chính. Tuy nhiên, kiểm toán viên không bắt buộc phải thực hiện các thủ tục kiểm toán bổ sung đối với các vấn đề mà những thủ tục kiểm toán áp dụng trước đó đã đưa ra kết luận thoả đáng (xem hướng dẫn tại đoạn A6 Chuẩn mực này).
 
@@ -3303,7 +3239,7 @@ Chuẩn mực kiểm toán số 560: Các sự kiện phát sinh sau ngày kết
 
 (b) Nếu đã phát hành báo cáo kiểm toán cho đơn vị, kiểm toán viên phải thông báo cho Ban Giám đốc và Ban quản trị đơn vị được kiểm toán, trừ khi toàn bộ thành viên Ban quản trị đều là thành viên Ban Giám đốc, để đơn vị không công bố báo cáo tài chính cho bên thứ ba trước khi thực hiện những sửa đổi cần thiết. Nếu báo cáo tài chính công bố sau đó vẫn chưa được sửa đổi, kiểm toán viên phải có những hành động thích hợp để cố gắng ngăn chặn việc sử dụng báo cáo kiểm toán chưa sửa đổi (xem hướng dẫn tại đoạn A15 - A16 Chuẩn mực này).
 
-### **Những sự việc mà kiểm toán viên biết được sau ngày công bố báo cáo tài chính**
+###**Những sự việc mà kiểm toán viên biết được sau ngày công bố báo cáo tài chính**
 
 14. Sau ngày công bố báo cáo tài chính, kiểm toán viên không bắt buộc phải thực hiện bất kỳ thủ tục kiểm toán nào đối với báo cáo tài chính đó. Tuy nhiên, nếu sau ngày công bố báo cáo tài chính, kiểm toán viên biết được sự việc mà nếu sự việc đó được biết đến tại ngày lập báo cáo kiểm toán thì có thể làm cho kiểm toán viên phải sửa đổi báo cáo kiểm toán, thì kiểm toán viên phải:
 
@@ -3331,11 +3267,11 @@ Chuẩn mực kiểm toán số 560: Các sự kiện phát sinh sau ngày kết
 
 17. Nếu Ban Giám đốc đơn vị được kiểm toán không thực hiện các thủ tục cần thiết để đảm bảo đã thông báo việc sửa đổi này cho tất cả các bên đã nhận báo cáo tài chính trước đó và Ban Giám đốc không sửa đổi báo cáo tài chính trong khi kiểm toán viên tin rằng báo cáo tài chính cần được sửa đổi, kiểm toán viên phải thông báo cho Ban Giám đốc và Ban quản trị đơn vị, trừ khi toàn bộ thành viên Ban quản trị đều là thành viên Ban Giám đốc (đoạn 13 Chuẩn mực kiểm toán Việt Nam số 260), về việc kiểm toán viên sẽ cố gắng ngăn chặn việc sử dụng báo cáo kiểm toán chưa sửa đổi. Nếu Ban Giám đốc hoặc Ban quản trị đơn vị vẫn không thực hiện các thủ tục cần thiết mặc dù đã được kiểm toán viên thông báo thì kiểm toán viên phải có những hành động thích hợp để cố gắng ngăn chặn việc sử dụng báo cáo kiểm toán chưa sửa đổi (xem hướng dẫn tại đoạn A18 Chuẩn mực này).
 
-## **III/ HƯỚNG DẪN ÁP DỤNG **
+##**III/ HƯỚNG DẪN ÁP DỤNG **
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
-### **Phạm vi áp dụng **(hướng dẫn đoạn 01 Chuẩn mực này)
+### **Phạm vi áp dụng**(hướng dẫn đoạn 01 Chuẩn mực này)
 
 A1. Nếu sau khi công bố báo cáo tài chính đã được kiểm toán, báo cáo tài chính đó được đưa vào một tài liệu khác, kiểm toán viên có thể có thêm trách nhiệm liên quan đến việc phải xem xét các sự kiện phát sinh sau ngày kết thúc kỳ kế toán, ví dụ, theo yêu cầu của pháp luật và các quy định liên quan đến việc chào bán chứng khoán ra công chúng tại các nước mà đơn vị đó thực hiện chào bán chứng khoán. Ví dụ, kiểm toán viên có thể phải thực hiện những thủ tục kiểm toán bổ sung cho đến thời điểm đơn vị được kiểm toán công bố tài liệu chào bán chứng khoán chính thức. Những thủ tục này có thể bao gồm các thủ tục quy định tại đoạn 06 và 07 Chuẩn mực này, được thực hiện cho đến ngày hoặc gần đến ngày công bố tài liệu chào bán chứng khoán chính thức và đọc tài liệu chào bán để đánh giá liệu các thông tin khác trong tài liệu đó có nhất quán với các thông tin tài chính mà kiểm toán viên đã kiểm toán hay không (xem đoạn 02 Chuẩn mực kiểm toán Việt Nam số 200).
 
@@ -3357,7 +3293,7 @@ Lưu ý khi kiểm toán các đơn vị trong lĩnh vực công
 
 A5. Đối với đơn vị trong lĩnh vực công, ngày công bố báo cáo tài chính có thể là ngày mà báo cáo tài chính được kiểm toán và báo cáo kiểm toán được nộp cho cơ quan quản lý hoặc công bố cho công chúng.
 
-### **Các sự kiện phát sinh từ sau ngày kết thúc kỳ kế toán đến ngày lập báo cáo kiểm toán** (hướng dẫn đoạn 06 - 09 Chuẩn mực này)
+###**Các sự kiện phát sinh từ sau ngày kết thúc kỳ kế toán đến ngày lập báo cáo kiểm toán** (hướng dẫn đoạn 06 - 09 Chuẩn mực này)
 
 A6. Dựa trên đánh giá rủi ro của kiểm toán viên, các thủ tục kiểm toán quy định tại đoạn 06 Chuẩn mực này có thể bao gồm các thủ tục cần thiết để thu thập đầy đủ bằng chứng kiểm toán thích hợp, như việc soát xét hoặc kiểm tra tài liệu, sổ kế toán hoặc các giao dịch phát sinh giữa ngày kết thúc kỳ kế toán và ngày lập báo cáo kiểm toán. Các thủ tục kiểm toán quy định tại đoạn 06 và 07 Chuẩn mực này được bổ sung cho những thủ tục mà kiểm toán viên có thể thực hiện vì mục đích khác, tuy nhiên những thủ tục này có thể cung cấp bằng chứng về sự kiện phát sinh sau ngày kết thúc kỳ kế toán (ví dụ, các thủ tục kiểm tra chia cắt niên độ hay các thủ tục liên quan tới các khoản phải thu đã thu được tiền sau ngày kết thúc kỳ kế toán được sử dụng để thu thập bằng chứng kiểm toán về số dư tài khoản tại ngày khóa sổ kế toán, cũng có thể cung cấp bằng chứng về sự kiện phát sinh sau ngày kết thúc kỳ kế toán).
 
@@ -3399,7 +3335,7 @@ Lưu ý khi kiểm toán các đơn vị trong lĩnh vực công
 
 A10. Trong lĩnh vực công, kiểm toán viên có thể xem xét các tài liệu chính thức về các biên bản có liên quan từ cơ quan quản lý và phỏng vấn về những vấn đề được nêu trong dự thảo biên bản nếu chưa có tài liệu chính thức.
 
-### **Những sự việc mà kiểm toán viên biết được sau ngày ký báo báo cáo kiểm toán nhưng trước ngày công bố báo cáo tài chính**
+###**Những sự việc mà kiểm toán viên biết được sau ngày ký báo báo cáo kiểm toán nhưng trước ngày công bố báo cáo tài chính**
 
 *Trách nhiệm của Ban Giám đốc đơn vị được kiểm toán đối với kiểm toán viên *(hướng dẫn đoạn 10 Chuẩn mực này)**
 
@@ -3423,7 +3359,7 @@ A15. Kiểm toán viên có thể cần phải thực hiện các nghĩa vụ ph
 
 A16. Mặc dù kiểm toán viên đã thông báo về việc không công bố báo cáo tài chính đó cho bên thứ 3 nhưng Ban Giám đốc đơn vị được kiểm toán vẫn công bố báo cáo tài chính đó thì kiểm toán viên phải căn cứ vào quyền và nghĩa vụ pháp lý của mình để có hành động ngăn chặn việc sử dụng báo cáo kiểm toán về báo cáo tài chính chưa sửa đổi. Theo đó, kiểm toán viên có thể cân nhắc việc tham khảo ý kiến chuyên gia tư vấn pháp luật.
 
-### **Những sự việc mà kiểm toán viên biết được sau ngày công bố báo cáo tài chính**
+###**Những sự việc mà kiểm toán viên biết được sau ngày công bố báo cáo tài chính**
 
 *Ban Giám đốc đơn vị được kiểm toán không sửa đổi báo cáo tài chính *(hướng dẫn đoạn 15 Chuẩn mực này)**
 
@@ -3434,8 +3370,6 @@ A17. Pháp luật và các quy định có thể cấm các đơn vị trong lĩ
 *Hành động thích hợp của kiểm toán viên nhằm ngăn chặn việc sử dụng báo cáo kiểm toán *(hướng dẫn đoạn 17 Chuẩn mực này)**
 
 A18. Mặc dù kiểm toán viên đã thông báo cho Ban Giám đốc đơn vị được kiểm toán về việc kiểm toán viên sẽ có biện pháp ngăn chặn việc sử dụng báo cáo kiểm toán nhưng nếu kiểm toán viên tin rằng Ban Giám đốc hoặc Ban quản trị đã không thực hiện được các thủ tục cần thiết nhằm ngăn chặn việc sử dụng báo cáo kiểm toán về báo cáo tài chính mà đơn vị đã công bố trước đây, thì kiểm toán viên phải căn cứ vào quyền và nghĩa vụ pháp lý của mình để có hành động thích hợp. Theo đó, kiểm toán viên có thể cân nhắc việc tham khảo ý kiến chuyên gia tư vấn pháp luật./.
-
-*
 
 
 
@@ -3461,7 +3395,7 @@ Chuẩn mực kiểm toán số 570: Hoạt động liên tục
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng **
+###**Phạm vi áp dụng **
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”)* trong việc xét đoán* *giả định hoạt động liên tục mà Ban Giám đốc đơn vị được kiểm toán đã sử dụng để lập và trình bày báo cáo tài chính được kiểm toán.
 
@@ -3469,7 +3403,7 @@ Chuẩn mực kiểm toán số 570: Hoạt động liên tục
 
 02. Theo giả định hoạt động liên tục, một đơn vị được xem là hoạt động liên tục trong tương lai có thể dự đoán được. Báo cáo tài chính cho mục đích chung được lập trên cơ sở hoạt động liên tục, trừ khi Ban Giám đốc có ý định hoặc do nguyên nhân khác buộc phải ngừng hoạt động hoặc giải thể đơn vị. Báo cáo tài chính cho mục đích đặc biệt có thể được lập theo khuôn khổ hoặc không theo khuôn khổ về lập và trình bày báo cáo tài chính có quy định về cơ sở hoạt động liên tục (ví dụ, cơ sở hoạt động liên tục có thể không phù hợp với báo cáo tài chính được lập cho mục đích thuế). Khi sử dụng giả định hoạt động liên tục để lập và trình bày báo cáo tài chính là phù hợp, tài sản và nợ phải trả được ghi nhận dựa trên cơ sở là đơn vị có thể thực hiện được giá trị tài sản và thanh toán được các khoản nợ phải trả của mình trong điều kiện kinh doanh bình thường (xem hướng dẫn tại đoạn A1 Chuẩn mực này).
 
-### **Trách nhiệm trong việc đánh giá khả năng hoạt động liên tục của đơn vị**
+###**Trách nhiệm trong việc đánh giá khả năng hoạt động liên tục của đơn vị**
 
 03. Khuôn khổ về lập và trình bày báo cáo tài chính có thể quy định rõ về việc Ban Giám đốc phải thực hiện đánh giá cụ thể về khả năng hoạt động liên tục của đơn vị và các chuẩn mực liên quan cần xem xét và các thông tin thuyết minh phải trình bày liên quan đến hoạt động liên tục. Ví dụ, đoạn 15 Chuẩn mực kế toán Việt Nam số 21 (năm 2003) yêu cầu Ban Giám đốc phải đánh giá khả năng hoạt động liên tục của đơn vị. Pháp luật và các quy định cũng có thể đưa ra các yêu cầu cụ thể về trách nhiệm của Ban Giám đốc trong việc đánh giá khả năng hoạt động liên tục của đơn vị và các thuyết minh báo cáo tài chính có liên quan.
 
@@ -3505,7 +3439,7 @@ Chuẩn mực kiểm toán số 570: Hoạt động liên tục
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
 ## Thủ tục đánh giá rủi ro và các hoạt động liên quan
 
@@ -3593,7 +3527,7 @@ Chuẩn mực kiểm toán số 570: Hoạt động liên tục
 
 24. Khi có sự chậm trễ đáng kể của Ban Giám đốc hoặc Ban quản trị đơn vị được kiểm toán đối với việc phê duyệt báo cáo tài chính sau ngày kết thúc kỳ kế toán, kiểm toán viên phải tìm hiểu lý do của sự chậm trễ đó. Nếu kiểm toán viên tin rằng sự chậm trễ có thể do tác động của các sự kiện hoặc điều kiện liên quan đến việc đánh giá khả năng hoạt động liên tục của đơn vị thì kiểm toán viên phải thực hiện các thủ tục kiểm toán bổ sung cần thiết như đã quy định tại đoạn 16 Chuẩn mực này, cũng như xem xét ảnh hưởng đến kết luận của kiểm toán viên về sự tồn tại của yếu tố không chắc chắn trọng yếu như quy định tại đoạn 17 Chuẩn mực này.
 
-## **III/ HƯỚNG DẪN ÁP DỤNG **
+## **III/ HƯỚNG DẪN ÁP DỤNG**
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
@@ -3789,8 +3723,6 @@ A26. Nếu Ban Giám đốc đơn vị buộc phải hoặc lựa chọn lập b
 
 A27. Trong một số trường hợp, kiểm toán viên có thể thấy cần phải yêu cầu Ban Giám đốc thực hiện đánh giá hoặc mở rộng đánh giá về khả năng hoạt động liên tục. Nếu Ban Giám đốc không sẵn sàng thực hiện yêu cầu này, kiểm toán viên có thể đưa ra ý kiến ngoại trừ hoặc từ chối đưa ra ý kiến trong báo cáo kiểm toán, vì trong trường hợp này kiểm toán viên có thể không thu thập được đầy đủ bằng chứng kiểm toán thích hợp liên quan đến việc sử dụng giả định hoạt động liên tục trong việc lập và trình bày báo cáo tài chính, ví dụ, kiểm toán viên không thu thập được đầy đủ bằng chứng liên quan đến kế hoạch mà Ban Giám đốc đã lập hoặc bằng chứng liên quan đến việc tồn tại các yếu tố giảm nhẹ khác./.
 
-*
-
 
 
 ---
@@ -3815,7 +3747,7 @@ Chuẩn mực kiểm toán số 580: Giải trình bằng văn bản
 
 ## **I/ QUY ĐỊNH CHUNG**
 
-### **Phạm vi áp dụng**
+###**Phạm vi áp dụng**
 
 01. Chuẩn mực kiểm toán này quy định và hướng dẫn trách nhiệm của kiểm toán viên *và doanh nghiệp kiểm toán (sau đây gọi là “kiểm toán viên”) *trong việc thu thập giải trình bằng văn bản của Ban Giám đốc và Ban quản trị đơn vị được kiểm toán (trong phạm vi phù hợp) trong một cuộc kiểm toán báo cáo tài chính.
 
@@ -3851,9 +3783,9 @@ Giải trình bằng văn bản: Là các giải thích của Ban Giám đốc �
 
 ## **II/ NỘI DUNG CHUẨN MỰC**
 
-### **Yêu cầu**
+###**Yêu cầu**
 
-### **Ban Giám đốc *và các cấp quản lý* được yêu cầu giải trình bằng văn bản **
+###**Ban Giám đốc *và các cấp quản lý* được yêu cầu giải trình bằng văn bản **
 
 09. Kiểm toán viên phải yêu cầu Ban Giám đốc *và các cấp quản lý* có trách nhiệm phù hợp của đơn vị được kiểm toán cung cấp các giải trình bằng văn bản về báo cáo tài chính và hiểu biết đối với các vấn đề có liên quan (xem hướng dẫn tại đoạn A2 - A6 Chuẩn mực này).
 
@@ -3879,11 +3811,11 @@ Giải trình bằng văn bản: Là các giải thích của Ban Giám đốc �
 
 13. Các chuẩn mực kiểm toán Việt Nam khác quy định các vấn đề cụ thể mà kiểm toán viên phải yêu cầu Ban Giám đốc đơn vị được kiểm toán giải trình bằng văn bản. Ngoài các yêu cầu đó, nếu kiểm toán viên xác định cần thu thập thêm giải trình bằng văn bản nhằm bổ sung cho các bằng chứng kiểm toán khác liên quan đến báo cáo tài chính hoặc các cơ sở dẫn liệu cụ thể của báo cáo tài chính thì kiểm toán viên phải yêu cầu Ban Giám đốc đơn vị cung cấp giải trình bằng văn bản về các vấn đề khác đó (xem hướng dẫn tại đoạn A10 - A13, A14, A22 Chuẩn mực này).
 
-### **Ngày ký văn bản giải trình và giai đoạn được giải trình**
+###**Ngày ký văn bản giải trình và giai đoạn được giải trình**
 
 14. Ngày ký văn bản giải trình phải là ngày gần nhất với ngày lập báo cáo kiểm toán về báo cáo tài chính mà có thể thực hiện được, nhưng không được sau ngày lập báo cáo kiểm toán. Văn bản giải trình phải bao gồm giải trình về tất cả các báo cáo tài chính và giai đoạn được kiểm toán đã đề cập trong báo cáo kiểm toán (xem hướng dẫn tại đoạn A15 - A18 Chuẩn mực này).
 
-### **Hình thức của các giải trình bằng văn bản**
+###**Hình thức của các giải trình bằng văn bản**
 
 15. Các giải trình bằng văn bản phải được trình bày ở dạng Thư giải trình gửi cho kiểm toán viên *và* *doanh nghiệp kiểm toán*. Nếu pháp luật và các quy định yêu cầu Ban Giám đốc đơn vị được kiểm toán lập báo cáo công khai về trách nhiệm của Ban Giám đốc và kiểm toán viên xác định rằng báo cáo đó cung cấp một số hoặc tất cả các nội dung cần giải trình theo quy định tại đoạn 10 hoặc 11 Chuẩn mực này thì các vấn đề liên quan đã trình bày trong báo cáo công khai đó không cần phải nêu lại trong Thư giải trình (xem hướng dẫn tại đoạn A19 - A21 Chuẩn mực này).
 
@@ -3919,7 +3851,7 @@ Giải trình bằng văn bản: Là các giải thích của Ban Giám đốc �
 
 *Khi thực hiện Chuẩn mực này cần tham khảo Chuẩn mực kiểm toán Việt Nam số 200.*
 
-**Sử dụng các giải trình bằng văn bản làm bằng chứng kiểm toán **(hướng dẫn đoạn 03 Chuẩn mực này)
+**Sử dụng các giải trình bằng văn bản làm bằng chứng kiểm toán**(hướng dẫn đoạn 03 Chuẩn mực này)
 
 A1. Các giải trình bằng văn bản là một nguồn bằng chứng kiểm toán quan trọng. Nếu Ban Giám đốc đơn vị được kiểm toán sửa đổi hoặc không cung cấp các giải trình bằng văn bản theo yêu cầu của kiểm toán viên thì kiểm toán viên có thể phải lưu ý khả năng tồn tại một hoặc nhiều vấn đề quan trọng. Hơn nữa, trong nhiều trường hợp, yêu cầu cung cấp giải trình bằng văn bản thay cho giải trình bằng lời có thể khiến Ban Giám đốc đơn vị được kiểm toán xem xét các vấn đề đó một cách nghiêm túc hơn và do đó sẽ nâng cao chất lượng của các giải trình.
 
@@ -4001,7 +3933,7 @@ A13. Ngoài ra, kiểm toán viên có thể cân nhắc sự cần thiết ph�
 
 A14. Đoạn 05 Chuẩn mực kiểm toán Việt Nam số 450 quy định kiểm toán viên phải tổng hợp tất cả các sai sót đã được phát hiện trong quá trình kiểm toán, trừ những sai sót không đáng kể. Kiểm toán viên có thể xác định một mức giá trị cụ thể mà các sai sót lớn hơn mức đó không thể được coi là sai sót không đáng kể. Tương tự như vậy, kiểm toán viên có thể cân nhắc việc trao đổi với Ban Giám đốc đơn vị được kiểm toán về một mức giá trị cụ thể *mà các giao dịch có giá trị lớn hơn mức đó* cần phải được giải trình bằng văn bản.
 
-**Ngày ký văn bản giải trình và giai đoạn được giải trình **(hướng dẫn đoạn 14 Chuẩn mực này)
+**Ngày ký văn bản giải trình và giai đoạn được giải trình**(hướng dẫn đoạn 14 Chuẩn mực này)
 
 A15. Vì các giải trình bằng văn bản là bằng chứng kiểm toán cần thiết nên kiểm toán viên không thể đưa ra ý kiến kiểm toán và ký lập báo cáo kiểm toán trước ngày Ban Giám đốc đơn vị được kiểm toán ký văn bản giải trình. Ngoài ra, do kiểm toán viên phải xem xét các sự kiện xảy ra cho đến ngày lập báo cáo kiểm toán mà các sự kiện đó có thể phải được điều chỉnh hoặc thuyết minh trong báo cáo tài chính nên ngày Ban Giám đốc đơn vị được kiểm toán ký văn bản giải trình phải gần sát nhất so với ngày lập báo cáo kiểm toán về báo cáo tài chính, nhưng không được sau ngày lập báo cáo kiểm toán.
 
@@ -4029,7 +3961,7 @@ A21. Phụ lục 02 của Chuẩn mực này cung cấp ví dụ minh họa về
 
 A22. Đoạn 16(c)(ii) Chuẩn mực kiểm toán Việt Nam số 260 quy định kiểm toán viên phải trao đổi với Ban quản trị đơn vị được kiểm toán về các giải trình bằng văn bản mà kiểm toán viên yêu cầu Ban Giám đốc thực hiện.
 
-### **Nghi ngờ về độ tin cậy của văn bản giải trình, văn bản giải trình không được cung cấp *hoặc nội dung giải trình không đầy đủ***
+###**Nghi ngờ về độ tin cậy của văn bản giải trình, văn bản giải trình không được cung cấp *hoặc nội dung giải trình không đầy đủ***
 
 *Nghi ngờ về độ tin cậy của văn bản giải trình *(hướng dẫn đoạn 16 - 17 Chuẩn mực này)**
 
@@ -4053,7 +3985,7 @@ A27. Văn bản giải trình bị sửa đổi so với yêu cầu của kiểm
 
 (Hướng dẫn đoạn 02 Chuẩn mực này)
 
-### **DANH MỤC CÁC CHUẨN MỰC KIỂM TOÁN VIỆT NAM KHÁC CÓ QUY ĐỊNH VÀ HƯỚNG DẪN VỀ GIẢI TRÌNH BẰNG VĂN BẢN**
+###**DANH MỤC CÁC CHUẨN MỰC KIỂM TOÁN VIỆT NAM KHÁC CÓ QUY ĐỊNH VÀ HƯỚNG DẪN VỀ GIẢI TRÌNH BẰNG VĂN BẢN**
 
 Phụ lục này cung cấp danh mục các đoạn trong các chuẩn mực kiểm toán Việt Nam khác có quy định và hướng dẫn về các vấn đề cụ thể cần giải trình bằng văn bản. Danh mục này không thay thế cho việc xem xét các quy định và hướng dẫn có liên quan trong các chuẩn mực kiểm toán Việt Nam khác.
 
@@ -4075,12 +4007,11 @@ Phụ lục này cung cấp danh mục các đoạn trong các chuẩn mực ki�
 
 (9) Đoạn 09 Chuẩn mực kiểm toán Việt Nam số 710.
 
-##
-**Phụ lục 02**
+##**Phụ lục 02**
 
 (Hướng dẫn đoạn A21 Chuẩn mực này)
 
-### **VÍ DỤ VỀ THƯ GIẢI TRÌNH**
+###**VÍ DỤ VỀ THƯ GIẢI TRÌNH**
 
 Ví dụ về Thư giải trình sau đây bao gồm các nội dung giải trình bằng văn bản được quy định và hướng dẫn tại Chuẩn mực này và các chuẩn mực kiểm toán Việt Nam khác. Thư giải trình này được lập với giả định rằng:
 
@@ -4092,9 +4023,7 @@ Ví dụ về Thư giải trình sau đây bao gồm các nội dung giải trì
 
 **Công ty ABCĐịa chỉ, điện thoại, fax...**
 
-Số: ... /20x2
-
-**THƯ GIẢI TRÌNH*Kính gửi:*** [Ông/Bà...............- Kiểm toán viên/ Công ty kiểm toán XYZ]
+Số: ... /20x2**THƯ GIẢI TRÌNH*Kính gửi:*** [Ông/Bà...............- Kiểm toán viên/ Công ty kiểm toán XYZ]
 
 Thư giải trình này được cung cấp liên quan đến cuộc kiểm toán của Công ty Ông/Bà về báo cáo tài chính của Công ty ABC cho năm tài chính kết thúc ngày 31/12/20x1 (*) nhằm mục đích đưa ra ý kiến về việc liệu báo cáo tài chính có phản ánh trung thực và hợp lý, trên các khía cạnh trọng yếu, phù hợp với các chuẩn mực kế toán, chế độ kế toán (doanh nghiệp) Việt Nam và các quy định pháp lý có liên quan đến việc lập và trình bày báo cáo tài chính hay không.
 
