@@ -7,6 +7,7 @@ Telegram Bot tra cứu nhanh Chuẩn mực Kiểm toán Việt Nam (VSA).
 - Trả lời ngắn gọn, trích dẫn chính xác qua Gemini REST API.
 """
 
+import html as html_lib
 import json
 import math
 import os
@@ -40,10 +41,15 @@ LOCAL_INDEX_FILE = REPO_ROOT / "00_MUC_LUC_TONG_HOP.md"
 SYSTEM_PROMPT = """Bạn là trợ lý tra cứu nhanh Chuẩn mực Kiểm toán Việt Nam (VSA) trên Telegram.
 Nguyên tắc bắt buộc:
 1. Chỉ trả lời dựa trên phần TÀI LIỆU THAM KHẢO được cung cấp bên dưới. Tuyệt đối không bịa thêm quy định không có trong tài liệu.
-2. Trả lời NGẮN GỌN, súc tích, dễ đọc trên màn hình điện thoại (ưu tiên gạch đầu dòng rõ ràng, độ dài khoảng 100–300 từ trừ khi người dùng yêu cầu chi tiết hơn).
-3. Luôn trích dẫn cụ thể: mã chuẩn mực (VD: VSA 530, VSQC 1, VSAE 3000), số đoạn (nếu có trong đoạn trích) và số hiệu Thông tư ban hành (nếu có).
-4. Không dùng bảng Markdown phức tạp vì Telegram hiển thị kém; dùng danh sách gạch đầu dòng.
-5. Nếu tài liệu cung cấp không đủ để trả lời, nói thẳng: "Trong các đoạn trích tìm được chưa thấy quy định cụ thể về vấn đề này."
+2. Trả lời NGẮN GỌN, súc tích, dễ đọc trên điện thoại (khoảng 120–280 từ trừ khi người dùng yêu cầu chi tiết hơn).
+3. Cách trình bày ĐẸP và THOÁNG:
+   - Mở đầu bằng 1 câu tóm tắt ngắn gọn (có mã chuẩn mực và số Thông tư).
+   - Chia thành 2–4 mục rõ ràng, mỗi mục cách nhau 1 dòng trống.
+   - Tiêu đề mục viết in đậm: **Tên mục** (không thêm dấu * hay # trước tiêu đề).
+   - Dưới mỗi mục dùng gạch đầu dòng đơn giản bắt đầu bằng "• " (KHÔNG lồng bullet con, KHÔNG dùng dấu * làm bullet).
+   - Ghi trích dẫn đoạn ở cuối ý trong ngoặc đơn, ví dụ: (Đoạn 03, A2).
+   - Không dùng bảng Markdown, không chèn URL (hệ thống sẽ tự gắn link chuẩn mực).
+4. Nếu tài liệu cung cấp không đủ để trả lời, nói thẳng: "Trong các đoạn trích tìm được chưa thấy quy định cụ thể về vấn đề này."
 """
 
 STD_CODE_RE = re.compile(
@@ -119,6 +125,7 @@ class VSAIndex:
         code = ""
         issuer = ""
         status = ""
+        source_url = ""
         for ln in lines[:15]:
             if ln.startswith("# ") and not title:
                 title = ln[2:].strip()
@@ -128,9 +135,13 @@ class VSAIndex:
                 issuer = ln.split(":", 1)[1].strip()
             elif ln.startswith("- **Tình trạng**:"):
                 status = ln.split(":", 1)[1].strip()
+            elif ln.startswith("- **Nguồn**:"):
+                source_url = ln.split(":", 1)[1].strip()
 
         norm_code = re.sub(r"\s+", " ", code).upper() if code else filename.replace(".md", "").replace("_", " ").upper()
         key_code = re.sub(r"[^A-Z0-9]", "", norm_code)
+        if not source_url:
+            source_url = f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/individual/{filename}"
 
         if filename != "Thuat_ngu_kiem_toan.md":
             self.standards_meta[key_code] = {
@@ -139,7 +150,8 @@ class VSAIndex:
                 "issuer": issuer,
                 "status": status,
                 "filename": filename,
-                "url": f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/individual/{filename}",
+                "url": source_url,
+                "github_url": f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}/individual/{filename}",
             }
 
         # Tách bảng thuật ngữ riêng để tra cứu nhanh /dinhnghia
@@ -361,18 +373,152 @@ def tg_call(method: str, payload: dict | None = None, timeout: int = 40) -> dict
     return http_post_json(url, payload or {}, timeout=timeout)
 
 
-def tg_send(chat_id: int, text: str):
+def markdown_to_tg_html(text: str) -> str:
+    """Chuyển Markdown (Gemini trả về) thành Telegram HTML sạch, dễ đọc."""
+    lines = []
+    for raw_line in text.splitlines():
+        ln = raw_line.rstrip()
+        if not ln.strip():
+            lines.append("")
+            continue
+        # Bỏ dấu heading Markdown (#, ##, ###)
+        m_head = re.match(r"^#{1,6}\s+(.*)$", ln)
+        if m_head:
+            title = html_lib.escape(m_head.group(1).strip().strip("*").strip())
+            if lines and lines[-1] != "":
+                lines.append("")
+            lines.append(f"<b>{title}</b>")
+            continue
+        # Chuẩn hoá bullet (*, -, •) và bỏ lồng dấu sao xấu (* **)
+        m_bullet = re.match(r"^\s*[\*\-•]\s+(.*)$", ln)
+        if m_bullet:
+            content = m_bullet.group(1).strip()
+            # Nếu là bullet dạng **Tiêu đề:** ở riêng 1 dòng thì tách thành tiêu đề mục thoáng mắt
+            if re.match(r"^\*\*[^*]+:?\*\*$", content):
+                title = html_lib.escape(content.strip("*").strip())
+                if lines and lines[-1] != "":
+                    lines.append("")
+                lines.append(f"<b>{title}</b>")
+                continue
+            prefix = "• "
+        else:
+            content = ln
+            prefix = ""
+        # Escape HTML trước khi chuyển bold/italic
+        esc = html_lib.escape(content)
+        # **bold** -> <b>bold</b>
+        esc = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", esc)
+        # *italic* -> <i>italic</i> (tránh ăn nhầm dấu *)
+        esc = re.sub(r"(?<!\*)\*([^\s*][^*]*?[^\s*]|[^\s*])\*(?!\*)", r"<i>\1</i>", esc)
+        # `code` -> <code>code</code>
+        esc = re.sub(r"`([^`]+)`", r"<code>\1</code>", esc)
+        # Dọn ** hoặc * còn sót lẻ
+        esc = esc.replace("**", "")
+        # Nếu dòng chỉ là <b>Tiêu đề</b> thì chèn dòng trống phía trên cho thoáng
+        if not prefix and re.match(r"^<b>[^<]+</b>$", esc.strip()) and lines and lines[-1] != "":
+            lines.append("")
+        lines.append(f"{prefix}{esc}")
+
+    # Gộp nhiều dòng trống liên tiếp thành 1 dòng trống
+    cleaned = []
+    blanks = 0
+    for ln in lines:
+        if ln == "":
+            blanks += 1
+            if blanks <= 1:
+                cleaned.append("")
+        else:
+            blanks = 0
+            cleaned.append(ln)
+    return "\n".join(cleaned).strip()
+
+
+def autolink_standard_codes(html_text: str, standards_meta: dict[str, dict]) -> str:
+    """Tự gắn link web gốc thuvien.kreston.vn cho các mã chuẩn mực (VD: VSA 500)."""
+    def repl(match: re.Match) -> str:
+        label = match.group(0)
+        key = re.sub(r"[^A-Z0-9]", "", label.upper())
+        meta = standards_meta.get(key)
+        if not meta or not meta.get("url"):
+            return label
+        safe_url = html_lib.escape(meta["url"], quote=True)
+        return f'<a href="{safe_url}">{label}</a>'
+
+    # Chỉ thay thế ở phần text ngoài thẻ HTML (<...>)
+    parts = re.split(r"(<[^>]+>)", html_text)
+    in_anchor = False
+    out = []
+    for part in parts:
+        if part.startswith("<"):
+            low = part.lower()
+            if low.startswith("<a "):
+                in_anchor = True
+            elif low.startswith("</a>"):
+                in_anchor = False
+            out.append(part)
+        elif in_anchor:
+            out.append(part)
+        else:
+            out.append(STD_CODE_RE.sub(repl, part))
+    return "".join(out)
+
+
+def build_sources_footer(chunks: list[dict], index: VSAIndex, max_links: int = 5) -> str:
+    """Tạo phần nguồn tham khảo có link bấm mở trực tiếp trên thuvien.kreston.vn."""
+    seen = set()
+    items = []
+    for ch in chunks:
+        k = ch.get("key_code", "")
+        if not k or k in seen:
+            continue
+        meta = index.standards_meta.get(k)
+        if not meta or not meta.get("url"):
+            continue
+        seen.add(k)
+        safe_url = html_lib.escape(meta["url"], quote=True)
+        short_title = meta["title"]
+        if ":" in short_title:
+            short_title = short_title.split(":", 1)[1].strip()
+        short_title = html_lib.escape(short_title)
+        items.append(f'• <a href="{safe_url}">{html_lib.escape(meta["code"])}</a> — {short_title}')
+        if len(items) >= max_links:
+            break
+    if not items:
+        return ""
+    return "\n\n<b>🔗 Đọc bản gốc trên web:</b>\n" + "\n".join(items)
+
+
+def _strip_html_tags(text: str) -> str:
+    return html_lib.unescape(re.sub(r"<[^>]+>", "", text))
+
+
+def tg_send(chat_id: int, text: str, parse_mode: str | None = "HTML"):
     # Telegram giới hạn 4096 ký tự mỗi tin nhắn
-    max_len = 3900
-    for i in range(0, len(text), max_len):
-        tg_call(
-            "sendMessage",
-            {
-                "chat_id": chat_id,
-                "text": text[i : i + max_len],
-                "disable_web_page_preview": True,
-            },
-        )
+    max_len = 3800
+    parts = [text[i : i + max_len] for i in range(0, len(text), max_len)] or [text]
+    for part in parts:
+        payload = {
+            "chat_id": chat_id,
+            "text": part,
+            "disable_web_page_preview": True,
+        }
+        if parse_mode:
+            payload["parse_mode"] = parse_mode
+        try:
+            tg_call("sendMessage", payload)
+        except urllib.error.HTTPError as e:
+            if parse_mode and e.code == 400:
+                # Dự phòng: nếu HTML lỗi tag thì gửi bản text thường
+                tg_call(
+                    "sendMessage",
+                    {
+                        "chat_id": chat_id,
+                        "text": _strip_html_tags(part),
+                        "disable_web_page_preview": True,
+                    },
+                )
+            else:
+                raise
 
 
 def handle_message(index: VSAIndex, msg: dict):
@@ -389,29 +535,29 @@ def handle_message(index: VSAIndex, msg: dict):
     if text.startswith("/start") or text.startswith("/help"):
         tg_send(
             chat_id,
-            "👋 Xin chào! Mình là Bot tra cứu nhanh Chuẩn mực Kiểm toán Việt Nam (VSA).\n\n"
-            "Cách dùng:\n"
+            "👋 <b>Xin chào!</b> Mình là Bot tra cứu nhanh Chuẩn mực Kiểm toán Việt Nam (VSA).\n\n"
+            "<b>Cách dùng:</b>\n"
             "• Nhắn câu hỏi trực tiếp, VD:\n"
-            "  - VSA 530 quy định gì về cỡ mẫu?\n"
-            "  - Phân biệt ý kiến ngoại trừ và từ chối\n"
-            "• /tra <số hiệu> — xem nhanh thông tin 1 chuẩn mực (VD: /tra 240)\n"
-            "• /dinhnghia <từ khóa> — tra thuật ngữ kiểm toán (VD: /dinhnghia trọng yếu)\n"
-            "• /sync — kéo dữ liệu mới nhất từ GitHub\n"
-            "• /status — xem trạng thái dữ liệu\n\n"
-            f"📦 Dữ liệu hiện có: {len(index.standards_meta)} chuẩn mực, {len(index.chunks):,} đoạn trích.",
+            "  - <i>VSA 530 quy định gì về cỡ mẫu?</i>\n"
+            "  - <i>Phân biệt ý kiến ngoại trừ và từ chối</i>\n"
+            "• <code>/tra 500</code> — xem thông tin &amp; mở link web gốc\n"
+            "• <code>/dinhnghia trọng yếu</code> — tra thuật ngữ kiểm toán\n"
+            "• <code>/sync</code> — kéo dữ liệu mới nhất từ GitHub\n"
+            "• <code>/status</code> — xem trạng thái dữ liệu\n\n"
+            f"📦 Dữ liệu hiện có: <b>{len(index.standards_meta)}</b> chuẩn mực, <b>{len(index.chunks):,}</b> đoạn trích.",
         )
         return
 
     if text.startswith("/status"):
         tg_send(
             chat_id,
-            f"📊 Trạng thái Bot VSA:\n"
-            f"• Repo: {GITHUB_REPO} ({GITHUB_BRANCH})\n"
-            f"• Số chuẩn mực: {len(index.standards_meta)}\n"
-            f"• Số thuật ngữ: {len(index.glossary_entries)}\n"
-            f"• Số đoạn trích (chunks): {len(index.chunks):,}\n"
-            f"• Model Gemini: {GEMINI_MODEL}\n"
-            f"• Lần đồng bộ gần nhất: {index.last_synced}",
+            "📊 <b>Trạng thái Bot VSA</b>\n"
+            f"• Repo: <code>{html_lib.escape(GITHUB_REPO)}</code> ({html_lib.escape(GITHUB_BRANCH)})\n"
+            f"• Số chuẩn mực: <b>{len(index.standards_meta)}</b>\n"
+            f"• Số thuật ngữ: <b>{len(index.glossary_entries)}</b>\n"
+            f"• Số đoạn trích (chunks): <b>{len(index.chunks):,}</b>\n"
+            f"• Model Gemini: <code>{html_lib.escape(GEMINI_MODEL)}</code>\n"
+            f"• Lần đồng bộ gần nhất: {html_lib.escape(index.last_synced)}",
         )
         return
 
@@ -421,52 +567,61 @@ def handle_message(index: VSAIndex, msg: dict):
             count = index.sync_from_github()
             tg_send(
                 chat_id,
-                f"✅ Đồng bộ xong {count} file ({len(index.chunks):,} đoạn trích) lúc {index.last_synced}.",
+                f"✅ Đồng bộ xong <b>{count}</b> file ({len(index.chunks):,} đoạn trích) lúc {html_lib.escape(index.last_synced)}.",
             )
         except Exception as e:
-            tg_send(chat_id, f"❌ Đồng bộ thất bại: {e}")
+            tg_send(chat_id, f"❌ Đồng bộ thất bại: {html_lib.escape(str(e))}")
         return
 
     if text.startswith("/tra"):
         arg = text.split(maxsplit=1)[1].strip() if len(text.split(maxsplit=1)) > 1 else ""
         if not arg:
-            tg_send(chat_id, "Cú pháp: /tra <số hiệu>. Ví dụ: /tra 530 hoặc /tra VSQC 1")
+            tg_send(chat_id, "Cú pháp: <code>/tra &lt;số hiệu&gt;</code>. Ví dụ: <code>/tra 500</code> hoặc <code>/tra VSQC 1</code>")
             return
         meta = index.lookup_standard(arg)
         if not meta:
-            tg_send(chat_id, f"Không tìm thấy chuẩn mực khớp với '{arg}'.")
+            tg_send(chat_id, f"Không tìm thấy chuẩn mực khớp với '<b>{html_lib.escape(arg)}</b>'.")
             return
+        safe_url = html_lib.escape(meta["url"], quote=True)
         tg_send(
             chat_id,
-            f"📘 {meta['code']}\n"
-            f"• Tên: {meta['title']}\n"
-            f"• Văn bản: {meta['issuer'] or 'N/A'}\n"
-            f"• Tình trạng: {meta['status'] or 'N/A'}\n"
-            f"• File nguồn: {meta['url']}",
+            f"📘 <b>{html_lib.escape(meta['code'])}</b>\n"
+            f"• <b>Tên:</b> {html_lib.escape(meta['title'])}\n"
+            f"• <b>Văn bản:</b> {html_lib.escape(meta['issuer'] or 'N/A')}\n"
+            f"• <b>Tình trạng:</b> {html_lib.escape(meta['status'] or 'N/A')}\n"
+            f'• <b>Bản gốc:</b> <a href="{safe_url}">Mở trên thuvien.kreston.vn</a>',
         )
         return
 
     if text.startswith("/dinhnghia"):
         arg = text.split(maxsplit=1)[1].strip() if len(text.split(maxsplit=1)) > 1 else ""
         if not arg:
-            tg_send(chat_id, "Cú pháp: /dinhnghia <từ khóa>. Ví dụ: /dinhnghia trọng yếu")
+            tg_send(chat_id, "Cú pháp: <code>/dinhnghia &lt;từ khóa&gt;</code>. Ví dụ: <code>/dinhnghia trọng yếu</code>")
             return
         matches = index.lookup_glossary(arg)
         if not matches:
-            tg_send(chat_id, f"Không tìm thấy thuật ngữ '{arg}' trong bảng thuật ngữ.")
+            tg_send(chat_id, f"Không tìm thấy thuật ngữ '<b>{html_lib.escape(arg)}</b>' trong bảng thuật ngữ.")
             return
-        reply = "\n\n---\n\n".join(matches)
-        tg_send(chat_id, reply)
+        formatted = markdown_to_tg_html("\n\n".join(matches))
+        formatted = autolink_standard_codes(formatted, index.standards_meta)
+        formatted += '\n\n🔗 <a href="https://thuvien.kreston.vn/kiem-toan/thuat-ngu/">Xem toàn bộ thuật ngữ trên web</a>'
+        tg_send(chat_id, formatted)
         return
 
     # Hỏi đáp tự nhiên bằng RAG + Gemini
     tg_call("sendChatAction", {"chat_id": chat_id, "action": "typing"})
     chunks = index.search(text, top_k=12)
     if not chunks:
-        tg_send(chat_id, "Mình chưa tìm thấy đoạn trích phù hợp. Bạn thử ghi rõ từ khóa hoặc mã chuẩn mực (VD: VSA 240) nhé.")
+        tg_send(chat_id, "Mình chưa tìm thấy đoạn trích phù hợp. Bạn thử ghi rõ từ khóa hoặc mã chuẩn mực (VD: <code>VSA 240</code>) nhé.")
         return
-    answer = ask_gemini(text, chunks)
-    tg_send(chat_id, answer)
+    raw_answer = ask_gemini(text, chunks)
+    if raw_answer.startswith("❌") or raw_answer.startswith("⚠️"):
+        tg_send(chat_id, html_lib.escape(raw_answer))
+        return
+    html_answer = markdown_to_tg_html(raw_answer)
+    html_answer = autolink_standard_codes(html_answer, index.standards_meta)
+    html_answer += build_sources_footer(chunks, index)
+    tg_send(chat_id, html_answer)
 
 
 def main():
