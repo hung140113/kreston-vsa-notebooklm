@@ -1,0 +1,36 @@
+name: Crawl Kreston VSA Standards
+
+on:
+  workflow_dispatch: # Cho phép bấm chạy thủ công trên GitHub Actions
+  schedule:
+    - cron: "0 2 1 * *" # Chạy tự động 02:00 UTC (09:00 giờ VN) ngày 1 hàng tháng
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run crawler
+        run: python3 crawl_vsa.py
+
+      - name: Commit and push updates (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add individual/ grouped/ 00_MUC_LUC_TONG_HOP.md
+          if git diff --cached --quiet; then
+            echo "Không có thay đổi mới."
+          else
+            git commit -m "chore: update VSA data from thuvien.kreston.vn ($(date -u +%Y-%m-%d))"
+            git push
+          fi
