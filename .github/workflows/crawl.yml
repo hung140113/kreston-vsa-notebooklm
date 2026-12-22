@@ -25,12 +25,12 @@ jobs:
 
       - name: Commit and push only if changed
         run: |
-          if [ -z "$(git status --porcelain individual/ grouped/ 00_MUC_LUC_TONG_HOP.md)" ]; then
+          if [ -z "$(git status --porcelain individual/ grouped/ bundle/ 00_MUC_LUC_TONG_HOP.md)" ]; then
             echo "Không có thay đổi mới — giữ nguyên repo."
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add individual/ grouped/ 00_MUC_LUC_TONG_HOP.md
+            git add individual/ grouped/ bundle/ 00_MUC_LUC_TONG_HOP.md
             git commit -m "chore: update VSA data from thuvien.kreston.vn ($(date -u +%Y-%m-%d))"
             git push
           fi

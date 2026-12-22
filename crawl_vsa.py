@@ -28,6 +28,7 @@ GLOSSARY_URL = f"{BASE_URL}/kiem-toan/thuat-ngu/"
 OUT_DIR = Path(__file__).resolve().parent
 INDIV_DIR = OUT_DIR / "individual"
 GROUP_DIR = OUT_DIR / "grouped"
+BUNDLE_DIR = OUT_DIR / "bundle"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; NotebookLM-StudyCrawler/1.1)"
@@ -537,6 +538,7 @@ def convert_glossary() -> dict:
 def main():
     INDIV_DIR.mkdir(parents=True, exist_ok=True)
     GROUP_DIR.mkdir(parents=True, exist_ok=True)
+    BUNDLE_DIR.mkdir(parents=True, exist_ok=True)
 
     discovered = discover_standard_paths()
     grouped_paths: dict[str, list[str]] = {slug: [] for slug, _ in GROUP_DEFS}
@@ -607,6 +609,39 @@ def main():
     if write_if_changed(g_gloss, glossary["markdown"]):
         changed_files.append("grouped/10_Thuat_ngu_kiem_toan.md")
     group_stats.append(("10_Thuat_ngu_kiem_toan.md", "Thuật ngữ chuẩn mực kiểm toán", 1, glossary["words"]))
+
+    # Build 2 permanent NotebookLM bundle files (each stays under 500,000 words)
+    bundle_specs = [
+        (
+            "PHAN_1_VSQC_va_VSA.md",
+            "Trọn bộ Phần 1: VSQC 1 & Chuẩn mực Kiểm toán Việt Nam (VSA 200–1000+)",
+            [s for s, _ in GROUP_DEFS[:8]],
+            False,
+        ),
+        (
+            "PHAN_2_Chuan_muc_khac_Dao_duc_Thuat_ngu.md",
+            "Trọn bộ Phần 2: Chuẩn mực khác, Đạo đức nghề nghiệp & Thuật ngữ kiểm toán",
+            [GROUP_DEFS[8][0]],
+            True,
+        ),
+    ]
+    bundle_stats = []
+    for b_file, b_title, b_slugs, include_glossary in bundle_specs:
+        b_parts = [f"# {b_title}", "", f"- **Nguồn gốc**: {INDEX_URL}", "", "---", ""]
+        for b_slug in b_slugs:
+            gf = GROUP_DIR / f"{b_slug}.md"
+            if gf.exists():
+                b_parts.append(gf.read_text(encoding="utf-8").strip())
+                b_parts.append("\n\n---\n\n")
+        if include_glossary:
+            b_parts.append(glossary["markdown"].strip())
+        b_text = "\n".join(b_parts).strip() + "\n"
+        b_path = BUNDLE_DIR / b_file
+        if write_if_changed(b_path, b_text):
+            changed_files.append(f"bundle/{b_file}")
+        b_words = len(b_text.split())
+        bundle_stats.append((b_file, b_title, b_words))
+        print(f"  [BUNDLE] {b_file}: {b_words:,} words")
 
     # Build master index
     total_words = sum(r["words"] for r in results.values()) + glossary["words"]
