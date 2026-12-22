@@ -463,6 +463,71 @@ def autolink_standard_codes(html_text: str, standards_meta: dict[str, dict]) -> 
     return "".join(out)
 
 
+def _para_token_to_anchor(token: str) -> str | None:
+    """Chuyển mã đoạn ('03', 'A2', 'A26', '5a', '5(a)') thành anchor Kreston ('doan-3', 'doan-a2', 'doan-5-a')."""
+    t = token.strip().lower().replace("(", "").replace(")", "")
+    # A-paragraph: A2, A02, A26, A26a
+    m_a = re.match(r"^a0*(\d+)([a-z])?$", t)
+    if m_a:
+        num, sub = m_a.group(1), m_a.group(2)
+        return f"doan-a{num}-{sub}" if sub else f"doan-a{num}"
+    # Numbered paragraph: 03, 3, 5a, 11b
+    m_n = re.match(r"^0*(\d+)([a-z])?$", t)
+    if m_n:
+        num, sub = m_n.group(1), m_n.group(2)
+        return f"doan-{num}-{sub}" if sub else f"doan-{num}"
+    return None
+
+
+PARA_GROUP_RE = re.compile(
+    r"(Đoạn\s+)([Aa]?\d+(?:\s*\([a-zA-Z]\)|[a-zA-Z])?(?:\s*(?:,|;|và)\s*[Aa]?\d+(?:\s*\([a-zA-Z]\)|[a-zA-Z])?)*)"
+)
+PARA_ITEM_RE = re.compile(r"[Aa]?\d+(?:\s*\([a-zA-Z]\)|[a-zA-Z])?")
+
+
+def autolink_paragraphs(html_text: str, base_url: str) -> str:
+    """Gắn deep-link trực tiếp tới từng đoạn (#doan-...) trên thuvien.kreston.vn."""
+    if not base_url or not base_url.startswith("https://thuvien.kreston.vn/"):
+        return html_text
+    clean_base = base_url.split("#", 1)[0]
+
+    def repl_group(match: re.Match) -> str:
+        prefix = match.group(1)  # "Đoạn "
+        body = match.group(2)    # "A26, A34" hoặc "03"
+        first_used = False
+
+        def repl_item(im: re.Match) -> str:
+            nonlocal first_used
+            tok = im.group(0)
+            anchor = _para_token_to_anchor(tok)
+            if not anchor:
+                return (prefix + tok) if not first_used else tok
+            safe_url = html_lib.escape(f"{clean_base}#{anchor}", quote=True)
+            if not first_used:
+                first_used = True
+                return f'<a href="{safe_url}">{prefix}{tok}</a>'
+            return f'<a href="{safe_url}">{tok}</a>'
+
+        return PARA_ITEM_RE.sub(repl_item, body)
+
+    parts = re.split(r"(<[^>]+>)", html_text)
+    in_anchor = False
+    out = []
+    for part in parts:
+        if part.startswith("<"):
+            low = part.lower()
+            if low.startswith("<a "):
+                in_anchor = True
+            elif low.startswith("</a>"):
+                in_anchor = False
+            out.append(part)
+        elif in_anchor:
+            out.append(part)
+        else:
+            out.append(PARA_GROUP_RE.sub(repl_group, part))
+    return "".join(out)
+
+
 def build_sources_footer(chunks: list[dict], index: VSAIndex, max_links: int = 5) -> str:
     """Tạo phần nguồn tham khảo có link bấm mở trực tiếp trên thuvien.kreston.vn."""
     seen = set()
@@ -620,6 +685,20 @@ def handle_message(index: VSAIndex, msg: dict):
         return
     html_answer = markdown_to_tg_html(raw_answer)
     html_answer = autolink_standard_codes(html_answer, index.standards_meta)
+    # Xác định URL chuẩn mực chính để gắn deep-link cho (Đoạn 03, A2, A26...)
+    primary_url = ""
+    mentioned = list(STD_CODE_RE.finditer(text))
+    if mentioned:
+        m_key = re.sub(r"[^A-Z0-9]", "", mentioned[0].group(0).upper())
+        primary_url = (index.standards_meta.get(m_key) or {}).get("url", "")
+    if not primary_url:
+        for ch in chunks:
+            u = (index.standards_meta.get(ch.get("key_code", "")) or {}).get("url", "")
+            if u.startswith("https://thuvien.kreston.vn/"):
+                primary_url = u
+                break
+    if primary_url:
+        html_answer = autolink_paragraphs(html_answer, primary_url)
     html_answer += build_sources_footer(chunks, index)
     tg_send(chat_id, html_answer)
 
