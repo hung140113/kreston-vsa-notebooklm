@@ -26,7 +26,7 @@ RAW_BASE = f"https://raw.githubusercontent.com/{GITHUB_REPO}/{GITHUB_BRANCH}"
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
 # Danh sách Telegram user ID được phép dùng (phân tách bằng dấu phẩy). Bỏ trống = cho phép tất cả.
 ALLOWED_USER_IDS = {
@@ -310,7 +310,6 @@ def ask_gemini(question: str, chunks: list[dict]) -> str:
         context_parts.append(f"--- Trích đoạn {i}: {ch['label']} ---\n{ch['text']}")
     context = "\n\n".join(context_parts)
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
         "contents": [
@@ -325,22 +324,36 @@ def ask_gemini(question: str, chunks: list[dict]) -> str:
         ],
         "generationConfig": {
             "temperature": 0.2,
-            "maxOutputTokens": 900,
+            "maxOutputTokens": 1500,
         },
     }
-    try:
-        res = http_post_json(url, payload, timeout=60)
-        candidates = res.get("candidates", [])
-        if not candidates:
-            return "Không nhận được phản hồi từ Gemini (có thể bị giới hạn an toàn hoặc lỗi quota)."
-        parts = candidates[0].get("content", {}).get("parts", [])
-        text = "".join(p.get("text", "") for p in parts).strip()
-        return text or "Gemini trả về nội dung rỗng."
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors="replace")[:300]
-        return f"❌ Lỗi Gemini API ({e.code}): {body}"
-    except Exception as e:
-        return f"❌ Lỗi khi gọi Gemini API: {e}"
+
+    models_to_try = [GEMINI_MODEL]
+    for fb in ("gemini-3.5-flash-lite", "gemini-2.5-flash-lite"):
+        if fb not in models_to_try:
+            models_to_try.append(fb)
+
+    last_error = ""
+    for model_name in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={GEMINI_API_KEY}"
+        try:
+            res = http_post_json(url, payload, timeout=60)
+            candidates = res.get("candidates", [])
+            if not candidates:
+                return "Không nhận được phản hồi từ Gemini (có thể bị giới hạn an toàn hoặc lỗi quota)."
+            parts = candidates[0].get("content", {}).get("parts", [])
+            text = "".join(p.get("text", "") for p in parts).strip()
+            return text or "Gemini trả về nội dung rỗng."
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="replace")[:350]
+            last_error = f"❌ Lỗi Gemini API ({e.code}, model={model_name}): {body}"
+            # Nếu model bị deprecated / không tồn tại (404) thì tự thử model fallback
+            if e.code == 404:
+                continue
+            return last_error
+        except Exception as e:
+            return f"❌ Lỗi khi gọi Gemini API: {e}"
+    return last_error
 
 
 def tg_call(method: str, payload: dict | None = None, timeout: int = 40) -> dict:
@@ -461,7 +474,7 @@ def main():
     global TELEGRAM_BOT_TOKEN, GEMINI_API_KEY, GEMINI_MODEL, ALLOWED_USER_IDS
     TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-    GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
     ALLOWED_USER_IDS = {
         s.strip() for s in os.environ.get("ALLOWED_USER_IDS", "").split(",") if s.strip()
     }
