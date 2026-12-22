@@ -493,6 +493,35 @@ def main():
         print(f"Đã đồng bộ {loaded} file từ GitHub ({len(index.chunks)} chunks).")
 
     print("Bot Telegram VSA đang chạy (long polling)...")
+    port_str = os.environ.get("PORT", "").strip()
+    if port_str.isdigit():
+        import threading
+        from http.server import BaseHTTPRequestHandler, HTTPServer
+
+        class HealthHandler(BaseHTTPRequestHandler):
+            def do_GET(self):
+                body = json.dumps({
+                    "ok": True,
+                    "standards": len(index.standards_meta),
+                    "chunks": len(index.chunks),
+                    "glossary_terms": len(index.glossary_entries),
+                    "last_synced": index.last_synced,
+                }).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+
+            def log_message(self, format, *args):
+                return
+
+        port = int(port_str)
+        srv = HTTPServer(("0.0.0.0", port), HealthHandler)
+        t = threading.Thread(target=srv.serve_forever, daemon=True)
+        t.start()
+        print(f"Health-check server listening on 0.0.0.0:{port}")
+
     offset = 0
     while True:
         try:

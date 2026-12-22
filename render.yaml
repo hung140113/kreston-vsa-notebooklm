@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: vsa-telegram-bot
+    runtime: docker
+    plan: free
+    dockerfilePath: ./bot/Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: ALLOWED_USER_IDS
+        sync: false
+      - key: GITHUB_REPO
+        value: hung140113/kreston-vsa-notebooklm
+      - key: GITHUB_BRANCH
+        value: main
