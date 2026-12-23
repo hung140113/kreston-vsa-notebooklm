@@ -56,12 +56,22 @@ STD_CODE_RE = re.compile(
     r"\b(vsqc|vsa|vsre|vsae|vsrs)\s*[-_]?\s*(\d{1,4})\b", re.IGNORECASE
 )
 WORD_RE = re.compile(r"[a-z0-9_]+")
+VI_WORD_RE = re.compile(r"[^\s\.,;:!?()\[\]{}\"'/\\|]+")
+# Lọc stopword TRƯỚC khi bỏ dấu để không làm mất từ khóa như "cơ" (trong "cơ sở dẫn liệu") vì nhầm với "có"!
+STOPWORDS_ACCENTED = {
+    "là", "và", "của", "cho", "trong", "khi", "với", "như", "các", "những", "một",
+    "có", "không", "được", "theo", "này", "kia", "gì", "nào", "sao", "thế",
+    "về", "từ", "đến", "tại", "để", "ra", "vào", "hay", "hoặc", "nếu", "thì",
+    "mà", "đã", "sẽ", "đang", "còn", "bị", "bởi", "trên", "dưới", "sau", "trước",
+    "bao", "nhiêu", "kể", "tên", "gồm", "mấy", "hỏi", "mình", "em", "anh", "chị",
+    "bạn", "nhé", "vậy", "đi", "ở", "tôi", "t", "m",
+}
 STOPWORDS = {
     "la", "va", "cua", "cho", "trong", "khi", "voi", "nhu", "cac", "nhung", "mot",
-    "co", "khong", "duoc", "theo", "nay", "kia", "that", "gi", "nao", "sao", "the",
-    "ve", "tu", "den", "tai", "de", "ra", "vao", "hay", "hoac", "nhung", "neu", "thi",
-    "ma", "da", "se", "dang", "con", "bi", "boi", "tren", "duoi", "sau", "truoc",
-    "quy", "dinh", "chuan", "muc", "viet", "nam", "hoi", "cho", "minh", "em", "anh",
+    "khong", "duoc", "theo", "nay", "kia", "gi", "nao", "sao", "the", "ve", "tu",
+    "den", "tai", "de", "ra", "vao", "hay", "hoac", "neu", "thi", "ma", "da", "se",
+    "dang", "con", "bi", "boi", "tren", "duoi", "sau", "truoc",
+    "quy", "dinh", "chuan", "muc", "viet", "nam", "hoi", "minh", "em", "anh",
 }
 
 
@@ -86,8 +96,34 @@ def strip_accents(text: str) -> str:
 
 
 def tokenize(text: str) -> list[str]:
-    norm = strip_accents(text.lower())
-    return [t for t in WORD_RE.findall(norm) if len(t) > 1 and t not in STOPWORDS]
+    low = text.lower()
+    out = []
+    for raw_w in VI_WORD_RE.findall(low):
+        if raw_w in STOPWORDS_ACCENTED:
+            continue
+        norm = strip_accents(raw_w)
+        for t in WORD_RE.findall(norm):
+            if len(t) > 1 and t not in STOPWORDS:
+                out.append(t)
+    return out
+
+
+def extract_query_phrases(query: str) -> tuple[list[str], list[str]]:
+    """Tách các cụm từ có dấu & không dấu (2..5 từ) sau khi bỏ stopword câu hỏi."""
+    words = [w for w in VI_WORD_RE.findall(query.lower()) if w and w not in STOPWORDS_ACCENTED]
+    # Bỏ thêm từ nối 'quy', 'định', 'chuẩn', 'mực' khi tạo phrase chỉ mục phụ
+    accented = []
+    unaccented = []
+    max_n = min(5, len(words))
+    for n in range(max_n, 1, -1):
+        for i in range(len(words) - n + 1):
+            ph = " ".join(words[i : i + n])
+            if ph not in accented:
+                accented.append(ph)
+            uph = strip_accents(ph)
+            if uph not in unaccented:
+                unaccented.append(uph)
+    return accented, unaccented
 
 
 def http_get_text(url: str, timeout: int = 30) -> str:
@@ -179,13 +215,18 @@ class VSAIndex:
                 return
             chunk_text = "\n\n".join(buf)
             full_label = f"{header_ctx}" + (f" — {current_heading}" if current_heading else "")
-            tokens = tokenize(full_label + " " + chunk_text)
+            combined = full_label + " " + chunk_text
+            raw_lower = combined.lower()
+            norm_text = strip_accents(raw_lower)
+            tokens = tokenize(combined)
             if tokens:
                 self.chunks.append({
                     "code": norm_code,
                     "key_code": key_code,
                     "label": full_label,
                     "text": chunk_text,
+                    "raw_lower": raw_lower,
+                    "norm_text": norm_text,
                     "tokens": Counter(tokens),
                     "len": len(tokens),
                 })
@@ -199,7 +240,7 @@ class VSAIndex:
                 buf.append(p)
                 buf_len = len(p)
                 continue
-            if buf_len + len(p) > 1600 and buf:
+            if buf_len + len(p) > 2400 and buf:
                 flush()
             buf.append(p)
             buf_len += len(p)
@@ -252,11 +293,14 @@ class VSAIndex:
         self.build_from_docs(docs)
         return len(docs)
 
-    def search(self, query: str, top_k: int = 12) -> list[dict]:
+    def search(self, query: str, top_k: int = 14) -> list[dict]:
         if not self.chunks:
             return []
 
         q_tokens = tokenize(query)
+        accented_phrases, unaccented_phrases = extract_query_phrases(query)
+        q_low = query.lower()
+        is_list_query = any(w in q_low for w in ("nào", "gồm", "những", "phân loại", "kể tên", "loại"))
         mentioned_codes = {
             (m.group(1) + m.group(2)).upper() for m in STD_CODE_RE.finditer(query)
         }
@@ -265,7 +309,7 @@ class VSAIndex:
         b = 0.75
 
         scored = []
-        for ch in self.chunks:
+        for idx, ch in enumerate(self.chunks):
             score = 0.0
             dl = ch["len"]
             tf_map = ch["tokens"]
@@ -278,15 +322,57 @@ class VSAIndex:
                 denom = tf + k1 * (1.0 - b + b * dl / self.avgdl)
                 score += idf * (tf * (k1 + 1.0)) / denom
 
+            raw_l = ch["raw_lower"]
+            norm_t = ch["norm_text"]
+
+            # Ưu tiên RẤT MẠNH cho cụm từ chính xác có dấu tiếng Việt (VD: "cơ sở dẫn liệu")
+            for ph in accented_phrases:
+                w_cnt = len(ph.split())
+                if ph in raw_l:
+                    occ = min(raw_l.count(ph), 5)
+                    score += (w_cnt ** 2) * (4.0 + 1.2 * occ)
+                elif strip_accents(ph) in norm_t:
+                    occ = min(norm_t.count(strip_accents(ph)), 4)
+                    score += (w_cnt ** 2) * (1.5 + 0.4 * occ)
+
+            # Nếu người dùng hỏi liệt kê/phân loại ("có những ... nào"), ưu tiên đoạn liệt kê (a), (i), "chia thành"...
+            if is_list_query and score > 0:
+                if any(m in raw_l for m in ("chia thành", "bao gồm:", "gồm:", "dạng sau:", "sau đây:")):
+                    score += 6.0
+                if "(a)" in raw_l and "(b)" in raw_l:
+                    score += 5.0
+                if "(i)" in raw_l and "(ii)" in raw_l:
+                    score += 5.0
+
             # Ưu tiên mạnh nếu người dùng nhắc đúng mã chuẩn mực (VD: VSA 530)
             if mentioned_codes and ch["key_code"] in mentioned_codes:
                 score = score * 2.5 + 12.0
 
             if score > 0:
-                scored.append((score, ch))
+                scored.append((score, idx, ch))
 
         scored.sort(key=lambda x: x[0], reverse=True)
-        return [ch for _, ch in scored[:top_k]]
+
+        # Lấy top chunks và tự kèm đoạn liền kề (+1) cho 2 kết quả mạnh nhất để không bị cắt mất danh sách dài
+        selected_indices = []
+        seen = set()
+        for _, idx, _ in scored:
+            if idx not in seen:
+                selected_indices.append(idx)
+                seen.add(idx)
+            if len(selected_indices) >= top_k:
+                break
+
+        extras = []
+        for _, idx, ch in scored[:2]:
+            nxt = idx + 1
+            if nxt < len(self.chunks) and nxt not in seen and self.chunks[nxt]["key_code"] == ch["key_code"]:
+                extras.append(nxt)
+                seen.add(nxt)
+
+        # Ghép extra ngay sau top-2 (giữ tổng tối đa top_k + 2)
+        final_indices = selected_indices[:2] + extras + selected_indices[2:]
+        return [self.chunks[i] for i in final_indices[: top_k + 2]]
 
     def lookup_standard(self, raw_code: str) -> dict | None:
         key = re.sub(r"[^A-Z0-9]", "", raw_code.upper())
@@ -675,7 +761,7 @@ def handle_message(index: VSAIndex, msg: dict):
 
     # Hỏi đáp tự nhiên bằng RAG + Gemini
     tg_call("sendChatAction", {"chat_id": chat_id, "action": "typing"})
-    chunks = index.search(text, top_k=12)
+    chunks = index.search(text, top_k=14)
     if not chunks:
         tg_send(chat_id, "Mình chưa tìm thấy đoạn trích phù hợp. Bạn thử ghi rõ từ khóa hoặc mã chuẩn mực (VD: <code>VSA 240</code>) nhé.")
         return
